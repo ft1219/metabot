@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-28 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-28 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-28 21:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 22 | 8/22 | +47.1% | +$51.81 | 8 | 19 | too early |
 | 2 | move_ai | 31 | 10/31 | +40.3% | +$62.43 | 9 | 23 | too early |
-| 3 | sure_thing | 4851 | 4508/4851 | -0.8% | -$197.44 | 22 | 191 | FAIL |
-| 4 | safe_no_week | 1709 | 1599/1709 | -2.3% | -$192.73 | 23 | 511 | FAIL |
-| 5 | follow_move | 853 | 518/853 | -4.0% | -$171.79 | 23 | 201 | FAIL |
-| 6 | fade_move | 946 | 314/946 | -4.3% | -$205.23 | 23 | 218 | FAIL |
-| 7 | follow_move_2 | 422 | 249/422 | -8.9% | -$187.46 | 12 | 198 | too early |
-| 8 | follow_move_big | 357 | 226/357 | -10.2% | -$181.58 | 12 | 120 | too early |
-| 9 | sports_underdog | 3738 | 895/3738 | -11.4% | -$2115.29 | 21 | 78 | FAIL |
-| 10 | follow_move_cheap | 232 | 74/232 | -13.3% | -$154.86 | 12 | 146 | too early |
-| 11 | weather_forecast | 1257 | 653/1257 | -19.1% | -$1183.37 | 21 | 166 | FAIL |
+| 3 | sure_thing | 4874 | 4530/4874 | -0.8% | -$195.78 | 22 | 176 | FAIL |
+| 4 | safe_no_week | 1711 | 1601/1711 | -2.2% | -$192.37 | 23 | 512 | FAIL |
+| 5 | follow_move | 853 | 518/853 | -4.0% | -$171.79 | 23 | 204 | FAIL |
+| 6 | fade_move | 946 | 314/946 | -4.3% | -$205.23 | 23 | 221 | FAIL |
+| 7 | follow_move_2 | 422 | 249/422 | -8.9% | -$187.46 | 12 | 201 | too early |
+| 8 | follow_move_big | 357 | 226/357 | -10.2% | -$181.58 | 12 | 121 | too early |
+| 9 | sports_underdog | 3746 | 897/3746 | -11.3% | -$2107.44 | 21 | 78 | FAIL |
+| 10 | follow_move_cheap | 232 | 74/232 | -13.3% | -$154.86 | 12 | 147 | too early |
+| 11 | weather_forecast | 1259 | 655/1259 | -19.0% | -$1179.61 | 21 | 165 | FAIL |
 | 12 | follow_move_crypto | 145 | 74/145 | -21.6% | -$156.54 | 12 | 46 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5079 | 2516/5079 | -4.8% | -$1211.42 | 23 | 338 | yardstick |
+| 14 | coin_flip | 5103 | 2528/5103 | -4.8% | -$1208.22 | 23 | 322 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-28 |  | -$5.00 | -$8.21 | +$12.76 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$49.49 | -$16.18 | -$62.56 | +$4.46 |  | -$58.26 |
+| 2026-11-28 |  | -$5.00 | -$6.55 | +$13.12 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$41.63 | -$16.18 | -$58.80 | +$4.46 |  | -$55.05 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | -$15.99 | +$17.37 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
 | 2026-11-25 | +$34.67 | +$34.67 | -$12.33 | -$15.90 | -$96.47 | +$107.49 | -$91.89 | -$57.38 | +$17.58 | -$28.35 | -$48.91 | -$16.25 |  | -$14.93 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-28 move_ai_clean: Will the price of Ethereum be above $1,800 on December 4? -> Yes at 0.141 ($5.00)
 - 2026-11-28 move_ai: Will the price of Ethereum be above $1,800 on December 4? -> Yes at 0.141 ($5.00)
-- 2026-11-28 sure_thing: Boise State vs. Colorado State -> Boise State at 0.933 ($5.00)
-- 2026-11-28 safe_no_week: Will the highest temperature in Jeddah be 32°C on November 30? -> No at 0.973 ($5.00)
-- 2026-11-28 follow_move: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? -> Yes at 0.462 ($5.00)
-- 2026-11-28 fade_move: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? -> No at 0.572 ($5.00)
-- 2026-11-28 follow_move_2: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? -> Yes at 0.462 ($5.00)
-- 2026-11-28 follow_move_big: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? -> Yes at 0.462 ($5.00)
-- 2026-11-28 sports_underdog: Will Deportivo Madryn vs. Gimnasia y Esgrima de Jujuy end in a draw? -> Yes at 0.259 ($5.00)
-- 2026-11-28 follow_move_cheap: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? -> Yes at 0.462 ($5.00)
-- 2026-11-28 weather_forecast: Will the lowest temperature in Amsterdam be 2°C on November 29? -> No at 0.652 ($5.00)
+- 2026-11-28 sure_thing: Exact Score: Ulsan HD FC 0 - 0 Jeonbuk Hyundai Motors FC? -> No at 0.962 ($5.00)
+- 2026-11-28 safe_no_week: Will Jensen Huang say "National Security" during his Senate hearing? -> Yes at 0.980 ($5.00)
+- 2026-11-28 follow_move: Will "Thanksgiving / Turkey" be in the headlines on Sunday? -> No at 0.851 ($5.00)
+- 2026-11-28 fade_move: Gold (XAUUSD) Up or Down on November 30? -> Up at 0.522 ($5.00)
+- 2026-11-28 follow_move_2: Gold (XAUUSD) Up or Down on November 30? -> Down at 0.512 ($5.00)
+- 2026-11-28 follow_move_big: Gold (XAUUSD) Up or Down on November 30? -> Down at 0.512 ($5.00)
+- 2026-11-28 sports_underdog: Will Sporting FC vs. Puntarenas FC end in a draw? -> Yes at 0.223 ($5.00)
+- 2026-11-28 follow_move_cheap: Gold (XAUUSD) Up or Down on November 30? -> Down at 0.512 ($5.00)
+- 2026-11-28 weather_forecast: Will the highest temperature in Moscow be -4°C on November 30? -> No at 0.642 ($5.00)
 - 2026-11-28 follow_move_crypto: Will the price of Bitcoin be between $58,000 and $60,000 on December 4? -> No at 0.812 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
@@ -79,7 +79,7 @@ Today: 8 checks, $0.79 of OpenAI credit (limit $1.00 a day). Since the start: 82
 
 ## Price gaps seen today
 
-2 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Elon Musk Net Worth on November 30? (yes), 0.999 for a $1 payout.
+3 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Elon Musk Net Worth on November 30? (yes), 0.999 for a $1 payout.
 
-Runs in the last 24 hours: 37 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 21 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
