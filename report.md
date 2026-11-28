@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-28 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-28 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-28 14:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 22 | 8/22 | +47.1% | +$51.81 | 8 | 18 | too early |
 | 2 | move_ai | 30 | 10/30 | +45.0% | +$67.43 | 8 | 23 | too early |
-| 3 | sure_thing | 4654 | 4321/4654 | -0.9% | -$200.69 | 22 | 300 | FAIL |
-| 4 | safe_no_week | 1661 | 1552/1661 | -2.4% | -$198.72 | 23 | 542 | FAIL |
+| 3 | sure_thing | 4665 | 4330/4665 | -0.9% | -$208.11 | 22 | 297 | FAIL |
+| 4 | safe_no_week | 1661 | 1552/1661 | -2.4% | -$198.72 | 23 | 545 | FAIL |
 | 5 | fade_move | 919 | 308/919 | -2.8% | -$129.45 | 23 | 234 | FAIL |
 | 6 | follow_move | 832 | 504/832 | -4.1% | -$172.02 | 23 | 210 | FAIL |
 | 7 | follow_move_2 | 401 | 235/401 | -9.4% | -$187.70 | 12 | 207 | too early |
-| 8 | follow_move_big | 345 | 216/345 | -10.9% | -$188.06 | 12 | 128 | too early |
-| 9 | sports_underdog | 3645 | 870/3645 | -11.6% | -$2110.31 | 21 | 83 | FAIL |
+| 8 | follow_move_big | 345 | 216/345 | -10.9% | -$188.06 | 12 | 129 | too early |
+| 9 | sports_underdog | 3654 | 871/3654 | -11.8% | -$2140.20 | 21 | 82 | FAIL |
 | 10 | follow_move_cheap | 219 | 70/219 | -14.0% | -$153.68 | 12 | 152 | too early |
-| 11 | weather_forecast | 1230 | 638/1230 | -19.1% | -$1157.86 | 21 | 185 | FAIL |
+| 11 | weather_forecast | 1230 | 638/1230 | -19.1% | -$1157.86 | 21 | 187 | FAIL |
 | 12 | follow_move_crypto | 133 | 65/133 | -24.2% | -$161.00 | 11 | 51 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 4893 | 2430/4893 | -4.6% | -$1108.10 | 23 | 436 | yardstick |
+| 14 | coin_flip | 4903 | 2436/4903 | -4.5% | -$1096.94 | 23 | 434 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | fade_move | follow_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-28 |  |  | -$11.46 | +$6.77 | -$15.00 | -$1.21 | -$1.21 | +$7.37 | -$44.51 | -$15.00 | -$37.05 |  |  | +$45.07 |
+| 2026-11-28 |  |  | -$18.89 | +$6.77 | -$15.00 | -$1.21 | -$1.21 | +$7.37 | -$74.40 | -$15.00 | -$37.05 |  |  | +$56.22 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$33.01 | -$25.26 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | +$17.37 | -$15.99 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
 | 2026-11-25 | +$34.67 | +$34.67 | -$12.33 | -$15.90 | +$107.49 | -$96.47 | -$91.89 | -$57.38 | +$17.58 | -$28.35 | -$48.91 | -$16.25 |  | -$14.93 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-28 move_ai_clean: Will the price of Ethereum be above $1,600 on November 30? -> No at 0.242 ($5.00)
 - 2026-11-28 move_ai: Will the price of Ethereum be above $1,600 on November 30? -> No at 0.242 ($5.00)
-- 2026-11-28 sure_thing: Exact Score: East Bengal FC 0 - 0 Mohun Bagan Super Giant? -> No at 0.962 ($5.00)
-- 2026-11-28 safe_no_week: Will the highest temperature in Toronto be 9°C on November 30? -> No at 0.921 ($5.00)
+- 2026-11-28 sure_thing: Exact Score: SBV Excelsior 0 - 0 Telstar 1963? -> No at 0.945 ($5.00)
+- 2026-11-28 safe_no_week: Will the highest temperature in Warsaw be 0°C on November 30? -> No at 0.980 ($5.00)
 - 2026-11-28 fade_move: Will Sprinklr (CXM) beat quarterly earnings? -> No at 0.312 ($5.00)
 - 2026-11-28 follow_move: Will there be between 25 and 29 average daily transits of the Bab el-Mandeb Strait on November 30? -> Yes at 0.820 ($5.00)
 - 2026-11-28 follow_move_2: Will Sprinklr (CXM) beat quarterly earnings? -> Yes at 0.712 ($5.00)
-- 2026-11-28 follow_move_big: Will the 7-day average ship traffic through the Suez Canal be 48+ on November 30? -> Yes at 0.292 ($5.00)
-- 2026-11-28 sports_underdog: Will Altrincham FC vs. Worthing FC end in a draw? -> Yes at 0.249 ($5.00)
+- 2026-11-28 follow_move_big: Will there be fewer than 3 ChatGPT outages in November 2026? -> Yes at 0.798 ($5.00)
+- 2026-11-28 sports_underdog: Will COD Meknès vs. RCA Zemamra end in a draw? -> Yes at 0.331 ($5.00)
 - 2026-11-28 follow_move_cheap: Will Canada’s November 2026 unemployment rate be 6.7%? -> Yes at 0.232 ($5.00)
-- 2026-11-28 weather_forecast: Will the highest temperature in Manila be 28°C on November 30? -> No at 0.794 ($5.00)
+- 2026-11-28 weather_forecast: Will the highest temperature in Atlanta be between 56-57°F on November 30? -> No at 0.592 ($5.00)
 - 2026-11-28 follow_move_crypto: Will the price of XRP be above $0.90 on December 2? -> No at 0.312 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
