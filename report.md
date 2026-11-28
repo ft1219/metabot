@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-28 22:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-28 23:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-28 22:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 22 | 8/22 | +47.1% | +$51.81 | 8 | 19 | too early |
 | 2 | move_ai | 31 | 10/31 | +40.3% | +$62.43 | 9 | 23 | too early |
-| 3 | sure_thing | 4886 | 4541/4886 | -0.8% | -$197.26 | 22 | 172 | FAIL |
-| 4 | safe_no_week | 1714 | 1604/1714 | -2.2% | -$191.53 | 23 | 509 | FAIL |
+| 3 | sure_thing | 4894 | 4547/4894 | -0.8% | -$205.48 | 22 | 172 | FAIL |
+| 4 | safe_no_week | 1718 | 1608/1718 | -2.2% | -$190.83 | 23 | 506 | FAIL |
 | 5 | follow_move | 853 | 518/853 | -4.0% | -$171.79 | 23 | 204 | FAIL |
 | 6 | fade_move | 946 | 314/946 | -4.3% | -$205.23 | 23 | 221 | FAIL |
 | 7 | follow_move_2 | 422 | 249/422 | -8.9% | -$187.46 | 12 | 201 | too early |
 | 8 | follow_move_big | 357 | 226/357 | -10.2% | -$181.58 | 12 | 121 | too early |
-| 9 | sports_underdog | 3752 | 897/3752 | -11.5% | -$2137.44 | 21 | 80 | FAIL |
+| 9 | sports_underdog | 3760 | 900/3760 | -11.3% | -$2121.32 | 21 | 80 | FAIL |
 | 10 | follow_move_cheap | 232 | 74/232 | -13.3% | -$154.86 | 12 | 147 | too early |
-| 11 | weather_forecast | 1264 | 658/1264 | -19.0% | -$1181.68 | 21 | 160 | FAIL |
+| 11 | weather_forecast | 1270 | 661/1270 | -19.0% | -$1191.29 | 21 | 155 | FAIL |
 | 12 | follow_move_crypto | 145 | 74/145 | -21.6% | -$156.54 | 12 | 46 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5119 | 2534/5119 | -4.8% | -$1216.24 | 23 | 314 | yardstick |
+| 14 | coin_flip | 5132 | 2542/5132 | -4.8% | -$1213.45 | 23 | 309 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-28 |  | -$5.00 | -$8.04 | +$13.96 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$71.63 | -$16.18 | -$60.88 | +$4.46 |  | -$63.08 |
+| 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | -$15.99 | +$17.37 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
 | 2026-11-25 | +$34.67 | +$34.67 | -$12.33 | -$15.90 | -$96.47 | +$107.49 | -$91.89 | -$57.38 | +$17.58 | -$28.35 | -$48.91 | -$16.25 |  | -$14.93 |
@@ -59,27 +59,27 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-28 move_ai_clean: Will the price of Ethereum be above $1,800 on December 4? -> Yes at 0.141 ($5.00)
 - 2026-11-28 move_ai: Will the price of Ethereum be above $1,800 on December 4? -> Yes at 0.141 ($5.00)
-- 2026-11-28 sure_thing: Exact Score: TSG 1899 Hoffenheim 1 - 0 FC Augsburg? -> No at 0.955 ($5.00)
-- 2026-11-28 safe_no_week: Will Jensen Huang say "National Security" during his Senate hearing? -> Yes at 0.980 ($5.00)
+- 2026-11-28 sure_thing: Vasteraas SK leading at halftime? -> No at 0.924 ($5.00)
+- 2026-11-28 safe_no_week: Will the price of Bitcoin be above $50,000 on December 5? -> Yes at 0.980 ($5.00)
 - 2026-11-28 follow_move: Will "Thanksgiving / Turkey" be in the headlines on Sunday? -> No at 0.851 ($5.00)
 - 2026-11-28 fade_move: Gold (XAUUSD) Up or Down on November 30? -> Up at 0.522 ($5.00)
 - 2026-11-28 follow_move_2: Gold (XAUUSD) Up or Down on November 30? -> Down at 0.512 ($5.00)
 - 2026-11-28 follow_move_big: Gold (XAUUSD) Up or Down on November 30? -> Down at 0.512 ($5.00)
-- 2026-11-28 sports_underdog: Spread: CA River Plate (-1.5) -> CA River Plate at 0.229 ($5.00)
+- 2026-11-28 sports_underdog: Washington vs. Oregon -> Washington at 0.187 ($5.00)
 - 2026-11-28 follow_move_cheap: Gold (XAUUSD) Up or Down on November 30? -> Down at 0.512 ($5.00)
-- 2026-11-28 weather_forecast: Will the highest temperature in Moscow be -4°C on November 30? -> No at 0.642 ($5.00)
+- 2026-11-28 weather_forecast: Will the lowest temperature in Madrid be 3°C on November 30? -> No at 0.784 ($5.00)
 - 2026-11-28 follow_move_crypto: Will the price of Bitcoin be between $58,000 and $60,000 on December 4? -> No at 0.812 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 8 checks, $0.79 of OpenAI credit (limit $1.00 a day). Since the start: 82 checks ($8.32 spent in all); on 54 the AI beat the price by 5c or more and 54 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 21 of the 82 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 9 checks, $0.88 of OpenAI credit (limit $1.00 a day). Since the start: 83 checks ($8.41 spent in all); on 54 the AI beat the price by 5c or more and 54 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 21 of the 83 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 48 with a result: AI error 0.274, market price 0.240 (lower is better; always saying 50% scores 0.250); the AI was closer on 16.
 - Checks where it saw no betting odds, 35 with a result: AI error 0.256, market price 0.224 (lower is better; always saying 50% scores 0.250); the AI was closer on 12.
-34 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+35 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
-4 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Elon Musk Net Worth on November 30? (yes), 0.999 for a $1 payout.
+5 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Elon Musk Net Worth on November 30? (yes), 0.999 for a $1 payout.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 21 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
