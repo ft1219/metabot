@@ -7,12 +7,12 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: What cron-job.org recorded for the timer jobs
-        run: python3 -u probe/cron_history.py
+      - name: Does GPT-6 know the real date
+        run: python3 -u probe/openai_date.py
         env:
-          CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
