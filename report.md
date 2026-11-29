@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-29 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-29 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-29 21:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 21 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 25 | too early |
-| 3 | sure_thing | 5172 | 4800/5172 | -1.0% | -$250.18 | 23 | 157 | FAIL |
-| 4 | safe_no_week | 1780 | 1670/1780 | -2.0% | -$175.67 | 24 | 532 | FAIL |
-| 5 | fade_move | 964 | 321/964 | -4.7% | -$225.67 | 24 | 236 | FAIL |
-| 6 | follow_move | 871 | 526/871 | -4.8% | -$208.47 | 24 | 210 | FAIL |
-| 7 | follow_move_2 | 440 | 257/440 | -10.2% | -$224.07 | 13 | 207 | too early |
-| 8 | follow_move_big | 372 | 234/372 | -10.4% | -$193.37 | 13 | 126 | too early |
-| 9 | sports_underdog | 4016 | 960/4016 | -11.6% | -$2316.86 | 22 | 78 | FAIL |
-| 10 | follow_move_cheap | 243 | 75/243 | -16.1% | -$196.06 | 13 | 155 | too early |
-| 11 | weather_forecast | 1330 | 693/1330 | -19.2% | -$1261.99 | 22 | 168 | FAIL |
-| 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 45 | too early |
+| 3 | sure_thing | 5186 | 4811/5186 | -1.0% | -$262.09 | 23 | 151 | FAIL |
+| 4 | safe_no_week | 1782 | 1672/1782 | -2.0% | -$175.20 | 24 | 532 | FAIL |
+| 5 | fade_move | 964 | 321/964 | -4.7% | -$225.67 | 24 | 240 | FAIL |
+| 6 | follow_move | 871 | 526/871 | -4.8% | -$208.47 | 24 | 214 | FAIL |
+| 7 | follow_move_2 | 440 | 257/440 | -10.2% | -$224.07 | 13 | 211 | too early |
+| 8 | follow_move_big | 372 | 234/372 | -10.4% | -$193.37 | 13 | 129 | too early |
+| 9 | sports_underdog | 4022 | 963/4022 | -11.5% | -$2294.13 | 22 | 80 | FAIL |
+| 10 | follow_move_cheap | 243 | 75/243 | -16.1% | -$196.06 | 13 | 157 | too early |
+| 11 | weather_forecast | 1333 | 695/1333 | -19.2% | -$1262.86 | 22 | 165 | FAIL |
+| 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 47 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5479 | 2713/5479 | -4.6% | -$1246.08 | 24 | 226 | yardstick |
+| 14 | coin_flip | 5496 | 2724/5496 | -4.5% | -$1228.67 | 24 | 217 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | fade_move | follow_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | -$3.35 | -$8.35 | -$44.70 | +$15.17 | -$20.44 | -$36.68 | -$36.61 | -$11.79 | -$195.54 | -$41.20 | -$70.70 | -$26.01 |  | -$32.62 |
+| 2026-11-29 | -$3.35 | -$8.35 | -$56.61 | +$15.64 | -$20.44 | -$36.68 | -$36.61 | -$11.79 | -$172.80 | -$41.20 | -$71.57 | -$26.01 |  | -$15.21 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$90.78 | -$0.98 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$33.01 | -$25.26 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | +$17.37 | -$15.99 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
@@ -59,16 +59,16 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-29 move_ai_clean: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
 - 2026-11-29 move_ai: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
-- 2026-11-29 sure_thing: Suns vs. Jazz: O/U 202.5 -> Over at 0.904 ($5.00)
-- 2026-11-29 safe_no_week: Will the price of Ethereum be between $1,300 and $1,400 on December 6? -> No at 0.980 ($5.00)
-- 2026-11-29 fade_move: Ethereum Up or Down on November 30? -> Up at 0.402 ($5.00)
-- 2026-11-29 follow_move: Ethereum Up or Down on November 30? -> Down at 0.622 ($5.00)
-- 2026-11-29 follow_move_2: XRP Up or Down on November 30? -> Down at 0.682 ($5.00)
-- 2026-11-29 follow_move_big: Will BNG win exactly 2 seats in the 2026 Spanish general election? -> Yes at 0.856 ($5.00)
-- 2026-11-29 sports_underdog: Pelicans vs. Trail Blazers -> Pelicans at 0.198 ($5.00)
-- 2026-11-29 follow_move_cheap: Will ERC win 12-13 seats in the 2026 Spanish general election? -> Yes at 0.321 ($5.00)
+- 2026-11-29 sure_thing: Exact Score: Mushuc Runa SC 0 - 0 CD Tecnico Universitario? -> No at 0.914 ($5.00)
+- 2026-11-29 safe_no_week: Will the price of XRP be between $1.10 and $1.20 on December 6? -> No at 0.980 ($5.00)
+- 2026-11-29 fade_move: Will the price of XRP be between $0.90 and $1.00 on December 2? -> No at 0.482 ($5.00)
+- 2026-11-29 follow_move: Will the price of XRP be above $0.90 on December 5? -> Yes at 0.662 ($5.00)
+- 2026-11-29 follow_move_2: Will the price of XRP be above $0.90 on December 5? -> Yes at 0.662 ($5.00)
+- 2026-11-29 follow_move_big: Solana Up or Down on November 30? -> Down at 0.762 ($5.00)
+- 2026-11-29 sports_underdog: Spread: Washington Huskies (-34.5) -> Washington Huskies at 0.198 ($5.00)
+- 2026-11-29 follow_move_cheap: Will the price of Solana be between $60 and $70 on December 2? -> Yes at 0.452 ($5.00)
 - 2026-11-29 weather_forecast: Will the lowest temperature in Moscow be -8°C on December 1? -> No at 0.735 ($5.00)
-- 2026-11-29 follow_move_crypto: Solana Up or Down on November 30? -> Down at 0.702 ($5.00)
+- 2026-11-29 follow_move_crypto: Will the price of XRP be above $0.90 on December 5? -> Yes at 0.662 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
