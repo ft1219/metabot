@@ -45,3 +45,8 @@ def test_four_setups_differ_only_in_news():
     t = run.texts_for(r)
     assert t["both"] == t["both_again"] == r.text
     assert t["asknews"] == "A" and t["chatgpt"].endswith("\nB") and set(t) == set(run.ARMS)
+
+
+def test_forecasts_that_call_the_outcome_past_are_still_read():
+    # GPT-6 knows the real date, so forecasts made now may call the outcome past.
+    assert run.bot.FallTemplateBot2026._create_resolved_question_parsing_message(None) == ""

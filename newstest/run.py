@@ -104,6 +104,15 @@ class _AsOf(datetime):
 
 bot.datetime = _AsOf  # main.py's own name for datetime; nothing else is touched
 
+# OpenAI tells GPT-6 the real date whatever the prompt says: a probe on 29 Nov
+# found "Today is 2026-11-17" overridden by the real date in a user, system or
+# developer message alike. So a forecast made now of a question that has since
+# resolved often calls its outcome past, and the bot's rule that throws away a
+# forecast for a question that already resolved threw away forecasts here
+# (5 of the first 11 questions lost a setup). Every question in this test has
+# resolved, so the rule only loses forecasts; it is off for the test alone.
+bot.FallTemplateBot2026._create_resolved_question_parsing_message = lambda self: ""
+
 
 def _when(iso: str) -> datetime:
     """GitHub's "2026-11-17T15:28:29.2498404Z" (or an ISO time) as an aware UTC datetime."""
