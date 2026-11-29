@@ -1,2 +1,2 @@
 # Options for the next run (lines starting with # are ignored). Pushing a change here starts a run.
-# (none: score newly resolved questions)
+# (none: score newly resolved questions; checkpoint 29 Nov)
