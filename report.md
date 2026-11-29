@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-29 18:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-29 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-29 18:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 21 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 25 | too early |
-| 3 | sure_thing | 5103 | 4739/5103 | -0.9% | -$233.15 | 23 | 194 | FAIL |
-| 4 | safe_no_week | 1774 | 1664/1774 | -2.0% | -$176.97 | 24 | 519 | FAIL |
-| 5 | fade_move | 962 | 321/962 | -4.5% | -$215.67 | 24 | 227 | FAIL |
-| 6 | follow_move | 868 | 525/868 | -4.6% | -$200.90 | 24 | 206 | FAIL |
-| 7 | follow_move_2 | 437 | 256/437 | -9.9% | -$216.51 | 13 | 203 | too early |
-| 8 | follow_move_big | 371 | 233/371 | -10.5% | -$194.77 | 13 | 123 | too early |
-| 9 | sports_underdog | 3984 | 952/3984 | -11.6% | -$2296.38 | 22 | 78 | FAIL |
-| 10 | follow_move_cheap | 241 | 75/241 | -15.4% | -$186.06 | 13 | 157 | too early |
-| 11 | weather_forecast | 1323 | 691/1323 | -19.0% | -$1238.82 | 22 | 172 | FAIL |
+| 3 | sure_thing | 5125 | 4755/5125 | -1.0% | -$257.49 | 23 | 180 | FAIL |
+| 4 | safe_no_week | 1777 | 1667/1777 | -2.0% | -$176.35 | 24 | 518 | FAIL |
+| 5 | fade_move | 963 | 321/963 | -4.6% | -$220.67 | 24 | 226 | FAIL |
+| 6 | follow_move | 869 | 525/869 | -4.7% | -$205.90 | 24 | 205 | FAIL |
+| 7 | follow_move_2 | 438 | 256/438 | -10.1% | -$221.51 | 13 | 202 | too early |
+| 8 | follow_move_big | 372 | 234/372 | -10.4% | -$193.37 | 13 | 122 | too early |
+| 9 | sports_underdog | 3990 | 955/3990 | -11.4% | -$2271.84 | 22 | 80 | FAIL |
+| 10 | follow_move_cheap | 242 | 75/242 | -15.8% | -$191.06 | 13 | 156 | too early |
+| 11 | weather_forecast | 1326 | 692/1326 | -19.1% | -$1247.66 | 22 | 170 | FAIL |
 | 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 38 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5418 | 2685/5418 | -4.5% | -$1197.70 | 24 | 255 | yardstick |
+| 14 | coin_flip | 5433 | 2695/5433 | -4.4% | -$1174.68 | 24 | 248 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | fade_move | follow_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | -$3.35 | -$8.35 | -$27.67 | +$13.87 | -$10.44 | -$29.12 | -$29.05 | -$13.18 | -$175.06 | -$31.20 | -$47.53 | -$26.01 |  | +$15.75 |
+| 2026-11-29 | -$3.35 | -$8.35 | -$52.00 | +$14.48 | -$15.44 | -$34.12 | -$34.05 | -$11.79 | -$150.51 | -$36.20 | -$56.37 | -$26.01 |  | +$38.77 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$90.78 | -$0.98 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$33.01 | -$25.26 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | +$17.37 | -$15.99 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-29 move_ai_clean: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
 - 2026-11-29 move_ai: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
-- 2026-11-29 sure_thing: Ian Thomas: Anytime Touchdown -> No at 0.960 ($5.00)
-- 2026-11-29 safe_no_week: Will the lowest temperature in Madrid be 3°C on December 1? -> No at 0.921 ($5.00)
+- 2026-11-29 sure_thing: Will Podemos win exactly 1 seat in the 2026 Spanish general election? -> No at 0.914 ($5.00)
+- 2026-11-29 safe_no_week: Will the highest temperature in Karachi be 28°C on December 1? -> No at 0.976 ($5.00)
 - 2026-11-29 fade_move: Bitcoin Up or Down on November 30? -> Down at 0.392 ($5.00)
 - 2026-11-29 follow_move: Bitcoin Up or Down on November 30? -> Up at 0.632 ($5.00)
 - 2026-11-29 follow_move_2: Bitcoin Up or Down on November 30? -> Up at 0.632 ($5.00)
 - 2026-11-29 follow_move_big: Will "Rockin' Around The Christmas Tree - Brenda Lee" be the #1 US song this week? -> Yes at 0.812 ($5.00)
-- 2026-11-29 sports_underdog: Spread: Jagiellonia Bialystok (-1.5) -> Jagiellonia Bialystok at 0.351 ($5.00)
+- 2026-11-29 sports_underdog: Will Como 1907 vs. Juventus FC end in a draw? -> Yes at 0.290 ($5.00)
 - 2026-11-29 follow_move_cheap: Will ERC win 12-13 seats in the 2026 Spanish general election? -> Yes at 0.321 ($5.00)
-- 2026-11-29 weather_forecast: Will the highest temperature in Manila be 32°C on December 1? -> No at 0.792 ($5.00)
+- 2026-11-29 weather_forecast: Will the highest temperature in Milan be 8°C on December 1? -> No at 0.742 ($5.00)
 - 2026-11-29 follow_move_crypto: Bitcoin Up or Down on November 30? -> Up at 0.632 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
@@ -81,5 +81,5 @@ Today: 6 checks, $0.69 of OpenAI credit (limit $1.00 a day). Since the start: 89
 
 4 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Santos FC vs. Botafogo FR (yes), 1.001 for a $1 payout.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
