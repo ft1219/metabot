@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-29 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-29 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-29 17:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 21 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 25 | too early |
-| 3 | sure_thing | 5061 | 4704/5061 | -0.8% | -$207.77 | 23 | 220 | FAIL |
-| 4 | safe_no_week | 1774 | 1664/1774 | -2.0% | -$176.97 | 24 | 515 | FAIL |
-| 5 | fade_move | 962 | 321/962 | -4.5% | -$215.67 | 24 | 225 | FAIL |
-| 6 | follow_move | 868 | 525/868 | -4.6% | -$200.90 | 24 | 203 | FAIL |
-| 7 | follow_move_2 | 437 | 256/437 | -9.9% | -$216.51 | 13 | 200 | too early |
+| 3 | sure_thing | 5096 | 4734/5096 | -0.9% | -$224.75 | 23 | 193 | FAIL |
+| 4 | safe_no_week | 1774 | 1664/1774 | -2.0% | -$176.97 | 24 | 516 | FAIL |
+| 5 | fade_move | 962 | 321/962 | -4.5% | -$215.67 | 24 | 226 | FAIL |
+| 6 | follow_move | 868 | 525/868 | -4.6% | -$200.90 | 24 | 204 | FAIL |
+| 7 | follow_move_2 | 437 | 256/437 | -9.9% | -$216.51 | 13 | 201 | too early |
 | 8 | follow_move_big | 371 | 233/371 | -10.5% | -$194.77 | 13 | 122 | too early |
-| 9 | sports_underdog | 3967 | 950/3967 | -11.4% | -$2243.28 | 22 | 79 | FAIL |
+| 9 | sports_underdog | 3981 | 952/3981 | -11.5% | -$2281.38 | 22 | 73 | FAIL |
 | 10 | follow_move_cheap | 241 | 75/241 | -15.4% | -$186.06 | 13 | 156 | too early |
-| 11 | weather_forecast | 1323 | 691/1323 | -19.0% | -$1238.82 | 22 | 171 | FAIL |
+| 11 | weather_forecast | 1323 | 691/1323 | -19.0% | -$1238.82 | 22 | 172 | FAIL |
 | 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 37 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5377 | 2661/5377 | -4.6% | -$1227.67 | 24 | 280 | yardstick |
+| 14 | coin_flip | 5404 | 2678/5404 | -4.4% | -$1187.34 | 24 | 261 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | fade_move | follow_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | -$3.35 | -$8.35 | -$2.29 | +$13.87 | -$10.44 | -$29.12 | -$29.05 | -$13.18 | -$121.95 | -$31.20 | -$47.53 | -$26.01 |  | -$14.21 |
+| 2026-11-29 | -$3.35 | -$8.35 | -$19.26 | +$13.87 | -$10.44 | -$29.12 | -$29.05 | -$13.18 | -$160.06 | -$31.20 | -$47.53 | -$26.01 |  | +$26.11 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$90.78 | -$0.98 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$33.01 | -$25.26 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | +$17.37 | -$15.99 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-29 move_ai_clean: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
 - 2026-11-29 move_ai: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
-- 2026-11-29 sure_thing: Will Horoya AC win on 2026-11-29? -> No at 0.952 ($5.00)
-- 2026-11-29 safe_no_week: Will the highest temperature in Qingdao be 16°C on December 1? -> No at 0.973 ($5.00)
-- 2026-11-29 fade_move: Will the price of Bitcoin be between $54,000 and $56,000 on December 5? -> Yes at 0.112 ($5.00)
-- 2026-11-29 follow_move: Will the price of Bitcoin be between $60,000 and $62,000 on December 5? -> No at 0.821 ($5.00)
-- 2026-11-29 follow_move_2: Will Elon Musk post 40-64 tweets from November 30 to December 2, 2026? -> No at 0.812 ($5.00)
+- 2026-11-29 sure_thing: AL Hilal (SDN) vs. Horoya AC: O/U 0.5 -> Over at 0.924 ($5.00)
+- 2026-11-29 safe_no_week: Will the highest temperature in Houston be between 70-71°F on December 1? -> No at 0.950 ($5.00)
+- 2026-11-29 fade_move: Will PP win the most seats in Jaén in the 2026 Spanish general election? -> No at 0.187 ($5.00)
+- 2026-11-29 follow_move: Will PP win the most seats in Jaén in the 2026 Spanish general election? -> Yes at 0.837 ($5.00)
+- 2026-11-29 follow_move_2: Will PP win the most seats in Jaén in the 2026 Spanish general election? -> Yes at 0.837 ($5.00)
 - 2026-11-29 follow_move_big: Will the price of Bitcoin be above $56,000 on December 5? -> Yes at 0.851 ($5.00)
-- 2026-11-29 sports_underdog: NJIT Highlanders vs. Sacred Heart Pioneers -> NJIT Highlanders at 0.300 ($5.00)
+- 2026-11-29 sports_underdog: Will CD Concepción win on 2026-11-29? -> Yes at 0.239 ($5.00)
 - 2026-11-29 follow_move_cheap: Spain General Election: PP + Vox get 50%+ of Vote? -> Yes at 0.432 ($5.00)
-- 2026-11-29 weather_forecast: Will the highest temperature in Ankara be 6°C on November 30? -> No at 0.662 ($5.00)
+- 2026-11-29 weather_forecast: Will the highest temperature in Manila be 32°C on December 1? -> No at 0.792 ($5.00)
 - 2026-11-29 follow_move_crypto: Will the price of Ethereum be above $1,600 on December 5? -> Yes at 0.682 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
@@ -79,7 +79,7 @@ Today: 6 checks, $0.69 of OpenAI credit (limit $1.00 a day). Since the start: 89
 
 ## Price gaps seen today
 
-2 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Santos FC vs. Botafogo FR (yes), 1.001 for a $1 payout.
+3 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Santos FC vs. Botafogo FR (yes), 1.001 for a $1 payout.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
