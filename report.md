@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-29 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-29 22:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-29 22:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 21 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 25 | too early |
-| 3 | sure_thing | 5186 | 4811/5186 | -1.0% | -$262.09 | 23 | 151 | FAIL |
-| 4 | safe_no_week | 1782 | 1672/1782 | -2.0% | -$175.20 | 24 | 532 | FAIL |
-| 5 | fade_move | 964 | 321/964 | -4.7% | -$225.67 | 24 | 240 | FAIL |
-| 6 | follow_move | 871 | 526/871 | -4.8% | -$208.47 | 24 | 214 | FAIL |
-| 7 | follow_move_2 | 440 | 257/440 | -10.2% | -$224.07 | 13 | 211 | too early |
-| 8 | follow_move_big | 372 | 234/372 | -10.4% | -$193.37 | 13 | 129 | too early |
-| 9 | sports_underdog | 4022 | 963/4022 | -11.5% | -$2294.13 | 22 | 80 | FAIL |
-| 10 | follow_move_cheap | 243 | 75/243 | -16.1% | -$196.06 | 13 | 157 | too early |
-| 11 | weather_forecast | 1333 | 695/1333 | -19.2% | -$1262.86 | 22 | 165 | FAIL |
+| 3 | sure_thing | 5195 | 4820/5195 | -1.0% | -$259.66 | 23 | 150 | FAIL |
+| 4 | safe_no_week | 1786 | 1676/1786 | -2.0% | -$174.48 | 24 | 531 | FAIL |
+| 5 | follow_move | 872 | 527/872 | -4.7% | -$205.43 | 24 | 213 | FAIL |
+| 6 | fade_move | 965 | 321/965 | -4.8% | -$230.67 | 24 | 240 | FAIL |
+| 7 | follow_move_2 | 441 | 258/441 | -10.0% | -$221.04 | 13 | 210 | too early |
+| 8 | follow_move_big | 374 | 236/374 | -10.1% | -$188.34 | 13 | 128 | too early |
+| 9 | sports_underdog | 4029 | 964/4029 | -11.5% | -$2306.22 | 22 | 81 | FAIL |
+| 10 | follow_move_cheap | 244 | 75/244 | -16.5% | -$201.06 | 13 | 156 | too early |
+| 11 | weather_forecast | 1337 | 697/1337 | -19.2% | -$1269.20 | 22 | 161 | FAIL |
 | 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 47 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5496 | 2724/5496 | -4.5% | -$1228.67 | 24 | 217 | yardstick |
+| 14 | coin_flip | 5506 | 2727/5506 | -4.5% | -$1242.71 | 24 | 215 | yardstick |
 
 What each one does:
 
@@ -27,8 +27,8 @@ What each one does:
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **sure_thing**: Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **safe_no_week**: Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
-- **fade_move**: After a traded 10c+ move in a day, buy the side that went down.
 - **follow_move**: After a traded 10c+ move in a day, buy the side that went up.
+- **fade_move**: After a traded 10c+ move in a day, buy the side that went down.
 - **follow_move_2**: Same as follow_move, restarted on 17 Nov so it is judged on new trades only.
 - **follow_move_big**: follow_move, only after a 20c+ move in a day (from 17 Nov).
 - **sports_underdog**: Buy the cheap side (15-35c) of sports games in the 3 hours before kick-off (history says this loses; kept as a check).
@@ -42,44 +42,44 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai_clean | move_ai | sure_thing | safe_no_week | fade_move | follow_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
+| Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 | -$3.35 | -$8.35 | -$56.61 | +$15.64 | -$20.44 | -$36.68 | -$36.61 | -$11.79 | -$172.80 | -$41.20 | -$71.57 | -$26.01 |  | -$15.21 |
-| 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$90.78 | -$0.98 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
-| 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$33.01 | -$25.26 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
-| 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | +$17.37 | -$15.99 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
-| 2026-11-25 | +$34.67 | +$34.67 | -$12.33 | -$15.90 | +$107.49 | -$96.47 | -$91.89 | -$57.38 | +$17.58 | -$28.35 | -$48.91 | -$16.25 |  | -$14.93 |
-| 2026-11-24 | -$2.27 | -$13.69 | -$4.80 | -$6.58 | -$37.61 | +$6.07 | +$7.51 | +$3.56 | -$39.07 | -$20.06 | -$86.80 | +$4.91 |  | -$24.16 |
-| 2026-11-23 | -$15.00 | -$25.00 | +$27.45 | +$2.47 | -$110.21 | -$41.97 | -$47.22 | +$1.85 | -$59.98 | -$19.72 | -$91.52 | -$38.17 |  | +$82.59 |
-| 2026-11-22 | -$3.95 | -$3.95 | -$14.57 | +$9.81 | +$42.30 | -$13.59 | -$3.52 | -$26.18 | -$172.97 | -$13.94 | -$59.01 | -$8.55 |  | -$214.44 |
-| 2026-11-21 | +$7.00 | +$7.00 | -$28.79 | -$3.69 | +$37.86 | -$10.88 | +$11.35 | -$13.12 | -$332.62 | +$19.46 | -$52.17 | -$8.79 |  | -$197.98 |
-| 2026-11-20 | +$19.22 | +$61.26 | -$19.18 | -$1.99 | +$18.12 | +$40.01 | +$49.66 | +$26.21 | -$79.83 | +$30.74 | -$72.63 | -$28.74 |  | -$51.48 |
+| 2026-11-29 | -$3.35 | -$8.35 | -$54.17 | +$16.36 | -$33.65 | -$25.44 | -$33.57 | -$6.76 | -$184.90 | -$46.20 | -$77.91 | -$26.01 |  | -$29.25 |
+| 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
+| 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
+| 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | -$15.99 | +$17.37 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
+| 2026-11-25 | +$34.67 | +$34.67 | -$12.33 | -$15.90 | -$96.47 | +$107.49 | -$91.89 | -$57.38 | +$17.58 | -$28.35 | -$48.91 | -$16.25 |  | -$14.93 |
+| 2026-11-24 | -$2.27 | -$13.69 | -$4.80 | -$6.58 | +$6.07 | -$37.61 | +$7.51 | +$3.56 | -$39.07 | -$20.06 | -$86.80 | +$4.91 |  | -$24.16 |
+| 2026-11-23 | -$15.00 | -$25.00 | +$27.45 | +$2.47 | -$41.97 | -$110.21 | -$47.22 | +$1.85 | -$59.98 | -$19.72 | -$91.52 | -$38.17 |  | +$82.59 |
+| 2026-11-22 | -$3.95 | -$3.95 | -$14.57 | +$9.81 | -$13.59 | +$42.30 | -$3.52 | -$26.18 | -$172.97 | -$13.94 | -$59.01 | -$8.55 |  | -$214.44 |
+| 2026-11-21 | +$7.00 | +$7.00 | -$28.79 | -$3.69 | -$10.88 | +$37.86 | +$11.35 | -$13.12 | -$332.62 | +$19.46 | -$52.17 | -$8.79 |  | -$197.98 |
+| 2026-11-20 | +$19.22 | +$61.26 | -$19.18 | -$1.99 | +$40.01 | +$18.12 | +$49.66 | +$26.21 | -$79.83 | +$30.74 | -$72.63 | -$28.74 |  | -$51.48 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-11-29 move_ai_clean: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
 - 2026-11-29 move_ai: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
-- 2026-11-29 sure_thing: Exact Score: Mushuc Runa SC 0 - 0 CD Tecnico Universitario? -> No at 0.914 ($5.00)
-- 2026-11-29 safe_no_week: Will the price of XRP be between $1.10 and $1.20 on December 6? -> No at 0.980 ($5.00)
-- 2026-11-29 fade_move: Will the price of XRP be between $0.90 and $1.00 on December 2? -> No at 0.482 ($5.00)
+- 2026-11-29 sure_thing: FK Kudrivka vs. FK Kharkiv: O/U 0.5 -> Over at 0.971 ($5.00)
+- 2026-11-29 safe_no_week: Will Lando Norris finish third in the 2026 F1 Drivers' Championship? -> No at 0.952 ($5.00)
 - 2026-11-29 follow_move: Will the price of XRP be above $0.90 on December 5? -> Yes at 0.662 ($5.00)
+- 2026-11-29 fade_move: Will Lando Norris finish third in the 2026 F1 Drivers' Championship? -> Yes at 0.121 ($5.00)
 - 2026-11-29 follow_move_2: Will the price of XRP be above $0.90 on December 5? -> Yes at 0.662 ($5.00)
-- 2026-11-29 follow_move_big: Solana Up or Down on November 30? -> Down at 0.762 ($5.00)
-- 2026-11-29 sports_underdog: Spread: Washington Huskies (-34.5) -> Washington Huskies at 0.198 ($5.00)
+- 2026-11-29 follow_move_big: Will Jensen Huang say "China" 5+ times during his Senate hearing? -> Yes at 0.841 ($5.00)
+- 2026-11-29 sports_underdog: Spread: Audax CS Italiano (-1.5) -> Audax CS Italiano at 0.205 ($5.00)
 - 2026-11-29 follow_move_cheap: Will the price of Solana be between $60 and $70 on December 2? -> Yes at 0.452 ($5.00)
 - 2026-11-29 weather_forecast: Will the lowest temperature in Moscow be -8°C on December 1? -> No at 0.735 ($5.00)
 - 2026-11-29 follow_move_crypto: Will the price of XRP be above $0.90 on December 5? -> Yes at 0.662 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 7 checks, $0.76 of OpenAI credit (limit $1.00 a day). Since the start: 90 checks ($9.17 spent in all); on 59 the AI beat the price by 5c or more and 59 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 23 of the 90 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 8 checks, $0.89 of OpenAI credit (limit $1.00 a day). Since the start: 91 checks ($9.30 spent in all); on 59 the AI beat the price by 5c or more and 59 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 24 of the 91 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 53 with a result: AI error 0.270, market price 0.236 (lower is better; always saying 50% scores 0.250); the AI was closer on 18.
 - Checks where it saw no betting odds, 37 with a result: AI error 0.243, market price 0.214 (lower is better; always saying 50% scores 0.250); the AI was closer on 13.
-37 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+38 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
 4 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Santos FC vs. Botafogo FR (yes), 1.001 for a $1 payout.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
