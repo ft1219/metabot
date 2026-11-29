@@ -1,106 +1,113 @@
 {
-  "questions": 6,
+  "questions": 11,
   "min_questions_for_a_verdict": 30,
   "model": "openai/gpt-6-sol",
   "predictions_per_setup": 3,
   "note": "Covers only questions where both news sources worked, forecast again with openai/gpt-6-sol; questions that resolved soon after their forecast come first.",
   "setups": {
     "both": {
-      "mean": 14.03241432012919,
-      "median": 11.355099364195048,
-      "mean_brier_binary": 0.21126666666666669
+      "mean": 17.084216645833866,
+      "median": 17.051845891753345,
+      "mean_brier_binary": 0.174075
     },
     "asknews": {
-      "mean": 9.973322658749153,
-      "median": 12.426741806933949,
-      "mean_brier_binary": 0.2281666666666667
+      "mean": 17.672870544721576,
+      "median": 13.750352374993502,
+      "mean_brier_binary": 0.18675000000000003
     },
     "chatgpt": {
-      "mean": 26.493801013666403,
-      "median": 32.68894452916085,
-      "mean_brier_binary": 0.14093333333333333
+      "mean": 25.844938176527133,
+      "median": 30.209321298999146,
+      "mean_brier_binary": 0.11779999999999999
     },
     "both_again": {
-      "mean": 17.58863570550835,
-      "median": 14.909453507066093,
-      "mean_brier_binary": 0.18576666666666666
+      "mean": 19.53922632370487,
+      "median": 21.412480535284732,
+      "mean_brier_binary": 0.15495
     }
   },
   "pairs": {
     "asknews vs both": {
-      "n": 6,
-      "mean": -4.059091661380037,
-      "median": 0.37767230975528854,
-      "a_better": 4,
+      "n": 11,
+      "mean": 0.5886538988877091,
+      "median": 0.7553446195104208,
+      "a_better": 7,
       "b_better": 2,
-      "sign_p": 0.6875,
-      "sd": 11.059085318074626,
-      "low": -15.075332188863092,
-      "high": 6.957148866103017,
-      "trimmed_mean": -4.059091661380037,
+      "sign_p": 0.1796875,
+      "sd": 10.76558623999384,
+      "low": -6.552428142366802,
+      "high": 7.72973594014222,
+      "trimmed_mean": 1.199917498696012,
       "verdict": "too few questions yet"
     },
     "chatgpt vs both": {
-      "n": 6,
-      "mean": 12.461386693537213,
-      "median": 5.345760195825591,
-      "a_better": 3,
-      "b_better": 2,
-      "sign_p": 1.0,
-      "sd": 22.743883998269727,
-      "low": -10.194383602819732,
-      "high": 35.117156989894156,
-      "trimmed_mean": 12.461386693537213,
+      "n": 11,
+      "mean": 8.760721530693262,
+      "median": 5.201003882116488,
+      "a_better": 6,
+      "b_better": 3,
+      "sign_p": 0.5078125,
+      "sd": 17.904554477983368,
+      "low": -3.1158163176964226,
+      "high": 20.63725937908295,
+      "trimmed_mean": 5.7907803636207165,
       "verdict": "too few questions yet"
     },
     "asknews vs chatgpt": {
-      "n": 6,
-      "mean": -16.52047835491725,
-      "median": -13.888694291176627,
-      "a_better": 2,
-      "b_better": 4,
-      "sign_p": 0.6875,
-      "sd": 23.202573698000435,
-      "low": -39.63316130854919,
-      "high": 6.592204598714698,
-      "trimmed_mean": -16.52047835491725,
+      "n": 11,
+      "mean": -8.172067631805554,
+      "median": -6.714628852932947e-13,
+      "a_better": 3,
+      "b_better": 6,
+      "sign_p": 0.5078125,
+      "sd": 19.617412017344897,
+      "low": -21.18478663567396,
+      "high": 4.840651372062851,
+      "trimmed_mean": -6.059020990358063,
       "verdict": "too few questions yet"
     },
     "both_again vs both": {
-      "n": 6,
-      "mean": 3.556221385379159,
-      "median": 3.731603215031984,
-      "a_better": 4,
+      "n": 11,
+      "mean": 2.4550096778710038,
+      "median": 2.368879778086308,
+      "a_better": 7,
       "b_better": 2,
-      "sign_p": 0.6875,
-      "sd": 15.843249321716577,
-      "low": -12.225648475020705,
-      "high": 19.338091245779022,
-      "trimmed_mean": 3.556221385379159,
+      "sign_p": 0.1796875,
+      "sd": 11.301473414705335,
+      "low": -5.041539701079838,
+      "high": 9.951559056821846,
+      "trimmed_mean": 1.1077372354755333,
       "verdict": "too few questions yet"
     }
   },
   "by_type": {
     "binary": {
-      "n": 3,
-      "both": 11.52759378410033,
-      "asknews": 6.32137156950368,
-      "chatgpt": 32.8539002337408,
-      "both_again": 18.707449199170522
+      "n": 4,
+      "both": 23.269757856104153,
+      "asknews": 19.365091195156666,
+      "chatgpt": 40.67907590249369,
+      "both_again": 28.654649417406798
+    },
+    "discrete": {
+      "n": 1,
+      "both": 43.944366580085756,
+      "asknews": 43.944366580085756,
+      "chatgpt": 43.944366580085756,
+      "both_again": 43.944366580085756
     },
     "multiple_choice": {
-      "n": 2,
-      "both": 7.551069655480079,
-      "asknews": 3.183127993234863,
-      "chatgpt": 17.07182228441149,
-      "both_again": 5.092384295085639
+      "n": 3,
+      "both": 2.031006085792605,
+      "asknews": 1.0697095189788068,
+      "chatgpt": 5.3660127076699515,
+      "both_again": 0.64779360094748
     },
     "numeric": {
-      "n": 1,
-      "both": 34.50956525751399,
-      "asknews": 34.50956525751415,
-      "chatgpt": 26.25746081195303,
-      "both_again": 39.224698045367255
+      "n": 3,
+      "both": 14.936655614097448,
+      "asknews": 23.262572024762832,
+      "chatgpt": 20.51187054290935,
+      "both_again": 18.14171483606606
     }
   },
   "news_sources_seen": {
@@ -118,7 +125,7 @@
     "chatgpt": 3,
     "both_again": 1
   },
-  "edited_after_forecast": 6,
+  "edited_after_forecast": 11,
   "waiting": [
     {
       "post_id": 46619,
@@ -349,7 +356,7 @@
       "scheduled": "2027-01-05T00:00:00+00:00"
     }
   ],
-  "updated": "2026-11-29T02:10:55+00:00",
-  "cost_this_run": "AI cost this run: $2.9767 (OpenAI $2.9767) over 424 call(s) (limit $10.00)",
-  "spent_in_total_usd": 2.9767
+  "updated": "2026-11-29T02:17:30+00:00",
+  "cost_this_run": "AI cost this run: $1.3843 (OpenAI $1.3843) over 180 call(s) (limit $10.00)",
+  "spent_in_total_usd": 4.361
 }

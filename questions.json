@@ -1,14 +1,14 @@
 {
  "46608": {
   "status": "resolved",
-  "checked": "2026-11-29T02:06:10+00:00",
+  "checked": "2026-11-29T02:16:15+00:00",
   "scheduled": "2026-11-28T00:00:00+00:00",
   "title": "Will at least one of the two Ir-192 sources stolen from the Rivers State radiography facility be publicly confirmed recovered by 28 November 2026?",
   "type": "binary"
  },
  "46609": {
   "status": "resolved",
-  "checked": "2026-11-29T02:06:10+00:00",
+  "checked": "2026-11-29T02:16:15+00:00",
   "scheduled": "2026-11-27T18:00:00+00:00",
   "title": "How many confirmed U.S. measles cases for 2026 will CDC report in its November 27, 2026 update?",
   "type": "numeric"
@@ -57,7 +57,7 @@
  },
  "46615": {
   "status": "resolved",
-  "checked": "2026-11-29T02:06:10+00:00",
+  "checked": "2026-11-29T02:16:15+00:00",
   "scheduled": "2026-11-27T23:00:00+00:00",
   "title": "On Black Friday (November 27, 2026), what will be the deepest percentage-off discount advertised on the childrensplace.com homepage?",
   "type": "discrete"
@@ -85,7 +85,7 @@
  },
  "46617": {
   "status": "resolved",
-  "checked": "2026-11-29T02:06:10+00:00",
+  "checked": "2026-11-29T02:16:15+00:00",
   "scheduled": "2026-11-28T05:00:00+00:00",
   "title": "What 2026 cumulative dengue case count will Colombia's INS report in the latest weekly epidemiological bulletin published on or before 27 November 2026?",
   "type": "numeric"
@@ -113,14 +113,14 @@
  },
  "46618": {
   "status": "open",
-  "checked": "2026-11-29T02:06:10+00:00",
+  "checked": "2026-11-29T02:16:15+00:00",
   "scheduled": "2026-11-28T23:59:00+00:00",
   "title": "How many storms will the UK–Ireland–Netherlands storm-naming group have named by the end of 28 November 2026?",
   "type": "discrete"
  },
  "46619": {
   "status": "open",
-  "checked": "2026-11-29T02:06:10+00:00",
+  "checked": "2026-11-29T02:16:15+00:00",
   "scheduled": "2026-11-28T18:00:00+00:00",
   "title": "What will be the highest observed water level (ft above MLLW) at NOAA's La Jolla, CA tide gauge (station 9410230) on November 26-27, 2026?",
   "type": "numeric"
@@ -134,14 +134,14 @@
  },
  "46621": {
   "status": "resolved",
-  "checked": "2026-11-29T02:06:10+00:00",
+  "checked": "2026-11-29T02:16:15+00:00",
   "scheduled": "2026-11-29T00:00:00+00:00",
   "title": "Which film will win the Étoile d’Or at the 2026 Marrakech International Film Festival?",
   "type": "multiple_choice"
  },
  "46622": {
   "status": "open",
-  "checked": "2026-11-29T02:06:10+00:00",
+  "checked": "2026-11-29T02:16:15+00:00",
   "scheduled": "2026-12-02T00:00:00+00:00",
   "title": "What will the first reported revenues after October 2026 be for Snowflake?",
   "type": "multiple_choice"
