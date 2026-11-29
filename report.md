@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-29 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-29 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-29 13:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 22 | 8/22 | +47.1% | +$51.81 | 8 | 22 | too early |
 | 2 | move_ai | 31 | 10/31 | +40.3% | +$62.43 | 9 | 27 | too early |
-| 3 | sure_thing | 4986 | 4635/4986 | -0.8% | -$198.43 | 23 | 247 | FAIL |
+| 3 | sure_thing | 4988 | 4637/4988 | -0.8% | -$197.96 | 23 | 253 | FAIL |
 | 4 | safe_no_week | 1747 | 1637/1747 | -2.1% | -$183.82 | 24 | 530 | FAIL |
-| 5 | follow_move | 855 | 520/855 | -4.0% | -$169.90 | 24 | 210 | FAIL |
-| 6 | fade_move | 949 | 314/949 | -4.6% | -$220.23 | 24 | 228 | FAIL |
-| 7 | follow_move_2 | 424 | 251/424 | -8.8% | -$185.50 | 13 | 207 | too early |
-| 8 | follow_move_big | 359 | 228/359 | -9.9% | -$178.37 | 13 | 129 | too early |
-| 9 | sports_underdog | 3911 | 935/3911 | -11.4% | -$2208.35 | 22 | 87 | FAIL |
-| 10 | follow_move_cheap | 232 | 74/232 | -13.3% | -$154.86 | 12 | 160 | too early |
-| 11 | weather_forecast | 1302 | 678/1302 | -19.2% | -$1229.98 | 22 | 186 | FAIL |
+| 5 | follow_move | 855 | 520/855 | -4.0% | -$169.90 | 24 | 211 | FAIL |
+| 6 | fade_move | 949 | 314/949 | -4.6% | -$220.23 | 24 | 230 | FAIL |
+| 7 | follow_move_2 | 424 | 251/424 | -8.8% | -$185.50 | 13 | 208 | too early |
+| 8 | follow_move_big | 359 | 228/359 | -9.9% | -$178.37 | 13 | 131 | too early |
+| 9 | sports_underdog | 3919 | 935/3919 | -11.5% | -$2248.35 | 22 | 87 | FAIL |
+| 10 | follow_move_cheap | 232 | 74/232 | -13.3% | -$154.86 | 12 | 162 | too early |
+| 11 | weather_forecast | 1302 | 678/1302 | -19.2% | -$1229.98 | 22 | 187 | FAIL |
 | 12 | follow_move_crypto | 145 | 74/145 | -21.6% | -$156.54 | 12 | 46 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5287 | 2618/5287 | -4.7% | -$1233.60 | 24 | 322 | yardstick |
+| 14 | coin_flip | 5291 | 2619/5291 | -4.7% | -$1243.85 | 24 | 326 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 |  |  | +$7.06 | +$7.01 | +$1.89 | -$15.00 | +$1.96 | +$3.21 | -$87.03 |  | -$38.69 |  |  | -$20.15 |
+| 2026-11-29 |  |  | +$7.52 | +$7.01 | +$1.89 | -$15.00 | +$1.96 | +$3.21 | -$127.03 |  | -$38.69 |  |  | -$30.39 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | -$15.99 | +$17.37 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-29 move_ai_clean: Will PSOE receive between 28% and 30% of the vote in the 2026 Spanish general election? -> No at 0.612 ($5.00)
 - 2026-11-29 move_ai: Will Donald Trump post 60-79 Truth Social posts from November 24 to December 1, 2026? -> Yes at 0.502 ($5.00)
-- 2026-11-29 sure_thing: Will FK Kudrivka win on 2026-11-30? -> No at 0.933 ($5.00)
+- 2026-11-29 sure_thing: Spread: FC Botoşani (-1.5) -> FC Rapid 1923 at 0.971 ($5.00)
 - 2026-11-29 safe_no_week: Will the highest temperature in San Francisco be between 64-65°F on December 1? -> No at 0.921 ($5.00)
-- 2026-11-29 follow_move: Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? -> No at 0.732 ($5.00)
-- 2026-11-29 fade_move: Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? -> Yes at 0.302 ($5.00)
-- 2026-11-29 follow_move_2: Will "Violent Night 2" Opening Weekend Box Office be between 10m and 12m? -> No at 0.732 ($5.00)
-- 2026-11-29 follow_move_big: Will the lowest Baton Rouge river level be 6.00 ft or more by November 30? -> Yes at 0.604 ($5.00)
-- 2026-11-29 sports_underdog: Spread: Celtic FC (-1.5) -> Celtic FC at 0.300 ($5.00)
-- 2026-11-29 follow_move_cheap: Will it rain in Philadelphia, PA on November 29? -> Yes at 0.232 ($5.00)
-- 2026-11-29 weather_forecast: Will the highest temperature in Seattle be between 50-51°F on December 1? -> No at 0.522 ($5.00)
+- 2026-11-29 follow_move: Democratic 2028 presidential odds up or down this week? -> Up at 0.432 ($5.00)
+- 2026-11-29 fade_move: Democratic 2028 presidential odds up or down this week? -> Down at 0.602 ($5.00)
+- 2026-11-29 follow_move_2: Democratic 2028 presidential odds up or down this week? -> Up at 0.432 ($5.00)
+- 2026-11-29 follow_move_big: Will Donald Trump post 60-79 Truth Social posts from November 24 to December 1, 2026? -> Yes at 0.522 ($5.00)
+- 2026-11-29 sports_underdog: Chisinau Indoors: S Mert Ozdemir vs Luka Talan Lopatic -> S Mert Ozdemir at 0.218 ($5.00)
+- 2026-11-29 follow_move_cheap: Will Adelante Andalucía win the most seats in Cádiz in the 2026 Spanish general election? -> Yes at 0.143 ($5.00)
+- 2026-11-29 weather_forecast: Will the highest temperature in Los Angeles be between 64-65°F on December 1? -> No at 0.652 ($5.00)
 - 2026-11-28 follow_move_crypto: Will the price of Bitcoin be between $58,000 and $60,000 on December 4? -> No at 0.812 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
