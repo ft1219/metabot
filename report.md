@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-29 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-29 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-29 06:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 22 | 8/22 | +47.1% | +$51.81 | 8 | 21 | too early |
 | 2 | move_ai | 31 | 10/31 | +40.3% | +$62.43 | 9 | 25 | too early |
-| 3 | sure_thing | 4951 | 4602/4951 | -0.8% | -$198.24 | 23 | 194 | FAIL |
-| 4 | safe_no_week | 1728 | 1618/1728 | -2.2% | -$188.35 | 24 | 512 | FAIL |
+| 3 | sure_thing | 4953 | 4603/4953 | -0.8% | -$203.09 | 23 | 200 | FAIL |
+| 4 | safe_no_week | 1733 | 1623/1733 | -2.2% | -$187.17 | 24 | 511 | FAIL |
 | 5 | follow_move | 854 | 519/854 | -4.0% | -$170.91 | 24 | 208 | FAIL |
 | 6 | fade_move | 948 | 314/948 | -4.5% | -$215.23 | 24 | 225 | FAIL |
 | 7 | follow_move_2 | 423 | 250/423 | -8.8% | -$186.59 | 13 | 205 | too early |
 | 8 | follow_move_big | 357 | 226/357 | -10.2% | -$181.58 | 12 | 125 | too early |
-| 9 | sports_underdog | 3843 | 921/3843 | -11.1% | -$2127.77 | 22 | 76 | FAIL |
+| 9 | sports_underdog | 3848 | 924/3848 | -10.9% | -$2086.85 | 22 | 71 | FAIL |
 | 10 | follow_move_cheap | 232 | 74/232 | -13.3% | -$154.86 | 12 | 152 | too early |
-| 11 | weather_forecast | 1282 | 666/1282 | -19.2% | -$1214.29 | 22 | 165 | FAIL |
+| 11 | weather_forecast | 1287 | 668/1287 | -19.3% | -$1224.26 | 22 | 168 | FAIL |
 | 12 | follow_move_crypto | 145 | 74/145 | -21.6% | -$156.54 | 12 | 46 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5214 | 2587/5214 | -4.6% | -$1183.76 | 24 | 307 | yardstick |
+| 14 | coin_flip | 5221 | 2588/5221 | -4.7% | -$1206.63 | 24 | 308 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 |  |  | +$7.25 | +$2.48 | +$0.87 | -$10.00 | +$0.87 |  | -$6.44 |  | -$23.00 |  |  | +$29.69 |
+| 2026-11-29 |  |  | +$2.39 | +$3.66 | +$0.87 | -$10.00 | +$0.87 |  | +$34.47 |  | -$32.97 |  |  | +$6.83 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | -$15.99 | +$17.37 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-29 move_ai_clean: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? -> No at 0.151 ($5.00)
 - 2026-11-29 move_ai: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 song this week? -> No at 0.151 ($5.00)
-- 2026-11-29 sure_thing: Spread: FC Südtirol (-2.5) -> Mantova 1911 at 0.962 ($5.00)
-- 2026-11-29 safe_no_week: Will S&P 500 (SPY) hit (HIGH) $765 Week of November 30 2026? -> No at 0.943 ($5.00)
+- 2026-11-29 sure_thing: Will FC Nantes win on 2026-11-28? -> Yes at 0.924 ($5.00)
+- 2026-11-29 safe_no_week: Will the highest temperature in Manila be 29°C on December 1? -> No at 0.960 ($5.00)
 - 2026-11-29 follow_move: Will TikTok Pro - Events be #1 Free App in the US Apple App Store on December 4? -> Yes at 0.772 ($5.00)
 - 2026-11-29 fade_move: Will TikTok Pro - Events be #1 Free App in the US Apple App Store on December 4? -> No at 0.242 ($5.00)
 - 2026-11-29 follow_move_2: Will TikTok Pro - Events be #1 Free App in the US Apple App Store on December 4? -> Yes at 0.772 ($5.00)
 - 2026-11-29 follow_move_big: Will TikTok Pro - Events be #1 Free App in the US Apple App Store on December 4? -> Yes at 0.772 ($5.00)
 - 2026-11-29 sports_underdog: Will Arema FC win on 2026-11-29? -> Yes at 0.290 ($5.00)
 - 2026-11-29 follow_move_cheap: Will Trump's approval rating be at least 38.0 on December 4, 2026? -> Yes at 0.342 ($5.00)
-- 2026-11-29 weather_forecast: Will the lowest temperature in Shanghai be 12°C on December 1? -> No at 0.682 ($5.00)
+- 2026-11-29 weather_forecast: Will the highest temperature in Cape Town be 24°C on December 1? -> No at 0.562 ($5.00)
 - 2026-11-28 follow_move_crypto: Will the price of Bitcoin be between $58,000 and $60,000 on December 4? -> No at 0.812 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
@@ -81,5 +81,5 @@ Today: 3 checks, $0.36 of OpenAI credit (limit $1.00 a day). Since the start: 86
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
