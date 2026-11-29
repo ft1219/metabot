@@ -113,14 +113,14 @@
  },
  "46618": {
   "status": "open",
-  "checked": "2026-11-29T02:16:15+00:00",
+  "checked": "2026-11-29T02:19:00+00:00",
   "scheduled": "2026-11-28T23:59:00+00:00",
   "title": "How many storms will the UK–Ireland–Netherlands storm-naming group have named by the end of 28 November 2026?",
   "type": "discrete"
  },
  "46619": {
   "status": "open",
-  "checked": "2026-11-29T02:16:15+00:00",
+  "checked": "2026-11-29T02:19:00+00:00",
   "scheduled": "2026-11-28T18:00:00+00:00",
   "title": "What will be the highest observed water level (ft above MLLW) at NOAA's La Jolla, CA tide gauge (station 9410230) on November 26-27, 2026?",
   "type": "numeric"
@@ -141,7 +141,7 @@
  },
  "46622": {
   "status": "open",
-  "checked": "2026-11-29T02:16:15+00:00",
+  "checked": "2026-11-29T02:19:00+00:00",
   "scheduled": "2026-12-02T00:00:00+00:00",
   "title": "What will the first reported revenues after October 2026 be for Snowflake?",
   "type": "multiple_choice"

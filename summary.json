@@ -356,7 +356,7 @@
       "scheduled": "2027-01-05T00:00:00+00:00"
     }
   ],
-  "updated": "2026-11-29T02:17:30+00:00",
-  "cost_this_run": "AI cost this run: $1.3843 (OpenAI $1.3843) over 180 call(s) (limit $10.00)",
+  "updated": "2026-11-29T02:19:14+00:00",
+  "cost_this_run": "AI cost this run: $0.0000 over 0 call(s) (limit $10.00)",
   "spent_in_total_usd": 4.361
 }
