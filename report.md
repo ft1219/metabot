@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-29 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-29 02:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-29 01:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 22 | 8/22 | +47.1% | +$51.81 | 8 | 20 | too early |
 | 2 | move_ai | 31 | 10/31 | +40.3% | +$62.43 | 9 | 24 | too early |
-| 3 | sure_thing | 4917 | 4570/4917 | -0.8% | -$198.36 | 23 | 173 | FAIL |
-| 4 | safe_no_week | 1725 | 1615/1725 | -2.2% | -$189.14 | 24 | 503 | FAIL |
-| 5 | follow_move | 853 | 518/853 | -4.0% | -$171.79 | 23 | 206 | FAIL |
-| 6 | fade_move | 947 | 314/947 | -4.4% | -$210.23 | 24 | 222 | FAIL |
-| 7 | follow_move_2 | 422 | 249/422 | -8.9% | -$187.46 | 12 | 203 | too early |
+| 3 | sure_thing | 4924 | 4576/4924 | -0.8% | -$201.36 | 23 | 174 | FAIL |
+| 4 | safe_no_week | 1725 | 1615/1725 | -2.2% | -$189.14 | 24 | 504 | FAIL |
+| 5 | follow_move | 853 | 518/853 | -4.0% | -$171.79 | 23 | 207 | FAIL |
+| 6 | fade_move | 947 | 314/947 | -4.4% | -$210.23 | 24 | 223 | FAIL |
+| 7 | follow_move_2 | 422 | 249/422 | -8.9% | -$187.46 | 12 | 204 | too early |
 | 8 | follow_move_big | 357 | 226/357 | -10.2% | -$181.58 | 12 | 121 | too early |
-| 9 | sports_underdog | 3789 | 907/3789 | -11.4% | -$2145.65 | 22 | 75 | FAIL |
-| 10 | follow_move_cheap | 232 | 74/232 | -13.3% | -$154.86 | 12 | 148 | too early |
+| 9 | sports_underdog | 3797 | 909/3797 | -11.4% | -$2152.90 | 22 | 75 | FAIL |
+| 10 | follow_move_cheap | 232 | 74/232 | -13.3% | -$154.86 | 12 | 149 | too early |
 | 11 | weather_forecast | 1278 | 665/1278 | -19.1% | -$1200.69 | 22 | 150 | FAIL |
 | 12 | follow_move_crypto | 145 | 74/145 | -21.6% | -$156.54 | 12 | 46 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5165 | 2558/5165 | -4.8% | -$1221.64 | 24 | 300 | yardstick |
+| 14 | coin_flip | 5171 | 2563/5171 | -4.7% | -$1199.34 | 24 | 302 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 |  |  | +$7.12 | +$1.70 |  | -$5.00 |  |  | -$24.33 |  | -$9.40 |  |  | -$8.19 |
+| 2026-11-29 |  |  | +$4.12 | +$1.70 |  | -$5.00 |  |  | -$31.58 |  | -$9.40 |  |  | +$14.11 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
 | 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | -$15.99 | +$17.37 | -$15.99 | -$13.20 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
@@ -59,14 +59,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-29 move_ai_clean: Will there be fewer than 3 ChatGPT outages in November 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-29 move_ai: Will there be fewer than 3 ChatGPT outages in November 2026? -> Yes at 0.769 ($5.00)
-- 2026-11-29 sure_thing: Will Kamatamare Sanuki win on 2026-11-29? -> No at 0.924 ($5.00)
-- 2026-11-29 safe_no_week: Will the price of Solana be above $60 on December 5? -> Yes at 0.960 ($5.00)
-- 2026-11-29 follow_move: Will "Rockin' Around The Christmas Tree - Brenda Lee" be the #1 US song this week? -> Yes at 0.792 ($5.00)
-- 2026-11-29 fade_move: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.101 ($5.00)
-- 2026-11-29 follow_move_2: Will "Rockin' Around The Christmas Tree - Brenda Lee" be the #1 US song this week? -> Yes at 0.792 ($5.00)
+- 2026-11-29 sure_thing: Exact Score: NEC 0 - 1 FC Twente? -> No at 0.962 ($5.00)
+- 2026-11-29 safe_no_week: Will the price of Ethereum be above $1,300 on December 5? -> Yes at 0.984 ($5.00)
+- 2026-11-29 follow_move: Will Donald Trump post 60-79 Truth Social posts from November 27 to December 4, 2026? -> Yes at 0.312 ($5.00)
+- 2026-11-29 fade_move: Will Donald Trump post 60-79 Truth Social posts from November 27 to December 4, 2026? -> No at 0.712 ($5.00)
+- 2026-11-29 follow_move_2: Will Donald Trump post 60-79 Truth Social posts from November 27 to December 4, 2026? -> Yes at 0.312 ($5.00)
 - 2026-11-28 follow_move_big: Gold (XAUUSD) Up or Down on November 30? -> Down at 0.512 ($5.00)
-- 2026-11-29 sports_underdog: Will Portland Timbers vs. FC Dallas end in a draw? -> Yes at 0.259 ($5.00)
-- 2026-11-29 follow_move_cheap: Will Broad Front (FA) win 15-17 seats in the 2026 Spanish general election? -> Yes at 0.247 ($5.00)
+- 2026-11-29 sports_underdog: Spread: Júbilo Iwata (-2.5) -> Júbilo Iwata at 0.206 ($5.00)
+- 2026-11-29 follow_move_cheap: Will Donald Trump post 60-79 Truth Social posts from November 27 to December 4, 2026? -> Yes at 0.312 ($5.00)
 - 2026-11-29 weather_forecast: Will the lowest temperature in Sao Paulo be 19°C on November 29? -> No at 0.422 ($5.00)
 - 2026-11-28 follow_move_crypto: Will the price of Bitcoin be between $58,000 and $60,000 on December 4? -> No at 0.812 ($5.00)
 
