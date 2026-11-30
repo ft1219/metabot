@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-30 18:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-30 18:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 27 | 9/27 | +28.6% | +$37.35 | 10 | 19 | too early |
 | 2 | move_ai | 37 | 11/37 | +23.8% | +$42.98 | 11 | 26 | too early |
-| 3 | sure_thing | 5360 | 4970/5360 | -1.0% | -$271.84 | 24 | 198 | FAIL |
-| 4 | safe_no_week | 1922 | 1808/1922 | -1.7% | -$165.20 | 25 | 503 | FAIL |
-| 5 | fade_move | 1018 | 342/1018 | -5.1% | -$257.59 | 25 | 251 | FAIL |
-| 6 | follow_move | 921 | 548/921 | -6.4% | -$294.43 | 25 | 222 | FAIL |
-| 7 | follow_move_big | 398 | 252/398 | -9.6% | -$189.98 | 14 | 142 | too early |
-| 8 | sports_underdog | 4152 | 996/4152 | -11.4% | -$2358.56 | 23 | 68 | FAIL |
-| 9 | follow_move_2 | 489 | 278/489 | -12.7% | -$311.05 | 14 | 220 | too early |
-| 10 | weather_forecast | 1392 | 725/1392 | -19.1% | -$1307.77 | 23 | 170 | FAIL |
-| 11 | follow_move_cheap | 283 | 82/283 | -20.7% | -$293.07 | 14 | 157 | too early |
-| 12 | follow_move_crypto | 171 | 87/171 | -22.9% | -$195.85 | 14 | 46 | too early |
+| 3 | sure_thing | 5368 | 4976/5368 | -1.0% | -$280.48 | 24 | 198 | FAIL |
+| 4 | safe_no_week | 1951 | 1837/1951 | -1.6% | -$158.99 | 25 | 474 | FAIL |
+| 5 | fade_move | 1023 | 342/1023 | -5.5% | -$282.59 | 25 | 247 | FAIL |
+| 6 | follow_move | 924 | 551/924 | -6.3% | -$290.13 | 25 | 220 | FAIL |
+| 7 | follow_move_big | 400 | 254/400 | -9.3% | -$186.46 | 14 | 141 | too early |
+| 8 | sports_underdog | 4154 | 996/4154 | -11.5% | -$2368.56 | 23 | 67 | FAIL |
+| 9 | follow_move_2 | 492 | 281/492 | -12.5% | -$306.75 | 14 | 218 | too early |
+| 10 | weather_forecast | 1395 | 727/1395 | -19.0% | -$1309.37 | 23 | 168 | FAIL |
+| 11 | follow_move_cheap | 284 | 82/284 | -21.0% | -$298.07 | 14 | 159 | too early |
+| 12 | follow_move_crypto | 171 | 87/171 | -22.9% | -$195.85 | 14 | 47 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5723 | 2840/5723 | -4.4% | -$1244.31 | 25 | 238 | yardstick |
+| 14 | coin_flip | 5728 | 2843/5728 | -4.4% | -$1240.23 | 25 | 241 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | fade_move | follow_move | follow_move_big | sports_underdog | follow_move_2 | weather_forecast | follow_move_cheap | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 | -$11.11 | -$11.11 | -$5.88 | +$8.44 | -$31.01 | -$84.00 | -$1.64 | -$22.39 | -$85.01 | -$34.59 | -$87.01 | -$13.30 |  | -$9.37 |
+| 2026-11-30 | -$11.11 | -$11.11 | -$14.52 | +$14.65 | -$56.01 | -$79.70 | +$1.88 | -$32.39 | -$80.71 | -$36.20 | -$92.01 | -$13.30 |  | -$5.28 |
 | 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$21.35 | -$38.65 | -$6.76 | -$214.85 | -$38.57 | -$81.88 | -$51.20 | -$26.01 |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$90.78 | -$0.98 | +$13.85 | -$55.52 | -$0.98 | -$70.48 | -$16.18 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$33.01 | -$25.26 | -$40.43 | -$79.67 | +$3.17 | -$70.09 | -$43.18 | -$20.34 |  | -$42.01 |
@@ -59,23 +59,23 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai_clean: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
 - 2026-11-30 move_ai: Will Bitcoin dip to $57,500 in November? -> Yes at 0.282 ($5.00)
-- 2026-11-30 sure_thing: Will Palantir Technologies Inc. (PLTR) hit (HIGH) $186 in November? -> No at 0.971 ($5.00)
+- 2026-11-30 sure_thing: Spread: RKC Waalwijk (-2.5) -> SC Cambuur-Leeuwarden at 0.943 ($5.00)
 - 2026-11-30 safe_no_week: Will the price of XRP be above $1.10 on December 7? -> No at 0.970 ($5.00)
-- 2026-11-30 fade_move: Bitcoin Up or Down on December 1? -> Up at 0.392 ($5.00)
-- 2026-11-30 follow_move: Bitcoin Up or Down on December 1? -> Down at 0.642 ($5.00)
-- 2026-11-30 follow_move_big: Will 6+ ships transit the Strait of Hormuz on any day week of November 30? -> No at 0.782 ($5.00)
-- 2026-11-30 sports_underdog: Spread: SC Braga (-2.5) -> SC Braga at 0.198 ($5.00)
-- 2026-11-30 follow_move_2: Bitcoin Up or Down on December 1? -> Down at 0.642 ($5.00)
-- 2026-11-30 weather_forecast: Will the highest temperature in San Francisco be between 64-65°F on December 2? -> No at 0.632 ($5.00)
-- 2026-11-30 follow_move_cheap: Will the price of XRP be between $0.80 and $0.90 on December 2? -> Yes at 0.362 ($5.00)
-- 2026-11-30 follow_move_crypto: Bitcoin Up or Down on December 1? -> Down at 0.642 ($5.00)
+- 2026-11-30 fade_move: Will the price of XRP be above $0.90 on December 6? -> Yes at 0.632 ($5.00)
+- 2026-11-30 follow_move: Will the price of XRP be above $0.90 on December 6? -> No at 0.415 ($5.00)
+- 2026-11-30 follow_move_big: Will Coinbase Global, Inc. (COIN) hit (LOW) $102.50 Week of November 30 2026? -> Yes at 0.808 ($5.00)
+- 2026-11-30 sports_underdog: Hampton Pirates vs. Winthrop Eagles (W) -> Hampton Pirates at 0.351 ($1.76)
+- 2026-11-30 follow_move_2: Will the price of XRP be above $0.90 on December 6? -> No at 0.415 ($5.00)
+- 2026-11-30 weather_forecast: Will the highest temperature in Istanbul be 6°C on December 2? -> No at 0.782 ($5.00)
+- 2026-11-30 follow_move_cheap: Will the price of XRP be above $0.90 on December 6? -> No at 0.415 ($5.00)
+- 2026-11-30 follow_move_crypto: Will the price of XRP be above $0.90 on December 6? -> No at 0.415 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 7 checks, $0.66 of OpenAI credit (limit $1.00 a day). Since the start: 98 checks ($9.96 spent in all); on 63 the AI beat the price by 5c or more and 63 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 27 of the 98 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 8 checks, $0.78 of OpenAI credit (limit $1.00 a day). Since the start: 99 checks ($10.08 spent in all); on 63 the AI beat the price by 5c or more and 63 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 27 of the 99 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 64 with a result: AI error 0.236, market price 0.207 (lower is better; always saying 50% scores 0.250); the AI was closer on 21.
 - Checks where it saw no betting odds, 46 with a result: AI error 0.208, market price 0.183 (lower is better; always saying 50% scores 0.250); the AI was closer on 16.
-34 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+35 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
