@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-30 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-30 00:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 21 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 25 | too early |
-| 3 | sure_thing | 5226 | 4847/5226 | -1.0% | -$270.16 | 24 | 140 | FAIL |
-| 4 | safe_no_week | 1795 | 1685/1795 | -1.9% | -$172.49 | 25 | 530 | FAIL |
-| 5 | follow_move | 874 | 528/874 | -4.8% | -$208.78 | 25 | 215 | FAIL |
-| 6 | fade_move | 967 | 322/967 | -4.8% | -$231.58 | 25 | 242 | FAIL |
-| 7 | follow_move_big | 375 | 237/375 | -10.0% | -$187.03 | 14 | 129 | too early |
-| 8 | follow_move_2 | 443 | 259/443 | -10.1% | -$224.39 | 14 | 212 | too early |
-| 9 | sports_underdog | 4055 | 970/4055 | -11.6% | -$2343.73 | 23 | 58 | FAIL |
-| 10 | follow_move_cheap | 246 | 76/246 | -15.7% | -$192.51 | 14 | 158 | too early |
-| 11 | weather_forecast | 1349 | 704/1349 | -19.2% | -$1275.28 | 23 | 151 | FAIL |
+| 3 | sure_thing | 5233 | 4854/5233 | -1.0% | -$268.15 | 24 | 140 | FAIL |
+| 4 | safe_no_week | 1801 | 1691/1801 | -1.9% | -$171.34 | 25 | 524 | FAIL |
+| 5 | follow_move | 874 | 528/874 | -4.8% | -$208.78 | 25 | 217 | FAIL |
+| 6 | fade_move | 967 | 322/967 | -4.8% | -$231.58 | 25 | 244 | FAIL |
+| 7 | follow_move_big | 375 | 237/375 | -10.0% | -$187.03 | 14 | 131 | too early |
+| 8 | follow_move_2 | 443 | 259/443 | -10.1% | -$224.39 | 14 | 214 | too early |
+| 9 | sports_underdog | 4066 | 972/4066 | -11.7% | -$2362.80 | 23 | 47 | FAIL |
+| 10 | follow_move_cheap | 247 | 76/247 | -16.0% | -$197.51 | 14 | 158 | too early |
+| 11 | weather_forecast | 1349 | 704/1349 | -19.2% | -$1275.28 | 23 | 152 | FAIL |
 | 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 47 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5542 | 2747/5542 | -4.5% | -$1235.36 | 25 | 203 | yardstick |
+| 14 | coin_flip | 5558 | 2754/5558 | -4.5% | -$1247.34 | 25 | 195 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | follow_move_2 | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 |  |  | -$4.20 | +$1.14 | +$1.65 | -$5.00 | +$1.32 | +$1.65 | -$7.56 | +$13.54 | -$2.11 |  |  | -$0.41 |
+| 2026-11-30 |  |  | -$2.19 | +$2.30 | +$1.65 | -$5.00 | +$1.32 | +$1.65 | -$26.63 | +$8.54 | -$2.11 |  |  | -$12.39 |
 | 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$38.57 | -$214.85 | -$51.20 | -$81.88 | -$26.01 |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$0.98 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | -$40.43 | +$3.17 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-29 move_ai_clean: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
 - 2026-11-29 move_ai: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
-- 2026-11-30 sure_thing: Will Tesla (TSLA) close above $380 end of November? -> Yes at 0.971 ($5.00)
+- 2026-11-30 sure_thing: Cagliari Calcio vs. AC Milan: Neither team to score first? -> No at 0.943 ($5.00)
 - 2026-11-30 safe_no_week: Will the highest temperature in Warsaw be 2°C on December 1? -> No at 0.931 ($5.00)
-- 2026-11-30 follow_move: Will Gold (XAUUSD) hit (HIGH) $3,800 Week of November 30 2026? -> Yes at 0.422 ($5.00)
-- 2026-11-30 fade_move: Will NVIDIA (NVDA) hit (LOW) $148 Week of November 30 2026? -> Yes at 0.856 ($5.00)
-- 2026-11-29 follow_move_big: Ethereum Up or Down on November 30? -> Down at 0.732 ($5.00)
-- 2026-11-30 follow_move_2: Will NVIDIA (NVDA) hit (LOW) $148 Week of November 30 2026? -> No at 0.220 ($5.00)
+- 2026-11-30 follow_move: S&P 500 (SPY) closes above $735 on November 30? -> Yes at 0.412 ($5.00)
+- 2026-11-30 fade_move: S&P 500 (SPY) closes above $735 on November 30? -> No at 0.671 ($5.00)
+- 2026-11-30 follow_move_big: Will Gold (XAUUSD) hit (HIGH) $3,800 Week of November 30 2026? -> Yes at 0.492 ($5.00)
+- 2026-11-30 follow_move_2: S&P 500 (SPY) closes above $735 on November 30? -> Yes at 0.412 ($5.00)
 - 2026-11-30 sports_underdog: Will CF Cruz Azul vs. Club León FC end in a draw? -> Yes at 0.259 ($5.00)
-- 2026-11-30 follow_move_cheap: Will NVIDIA (NVDA) hit (LOW) $148 Week of November 30 2026? -> No at 0.220 ($5.00)
-- 2026-11-30 weather_forecast: Will the highest temperature in Warsaw be 1°C on December 1? -> No at 0.572 ($5.00)
+- 2026-11-30 follow_move_cheap: S&P 500 (SPY) closes above $735 on November 30? -> Yes at 0.412 ($5.00)
+- 2026-11-30 weather_forecast: Will the lowest temperature in Seattle be between 44-45°F on December 1? -> No at 0.666 ($5.00)
 - 2026-11-29 follow_move_crypto: Will the price of XRP be above $0.90 on December 5? -> Yes at 0.662 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
@@ -81,5 +81,5 @@ Today: 1 checks, $0.13 of OpenAI credit (limit $1.00 a day). Since the start: 92
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
