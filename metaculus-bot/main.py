@@ -1297,6 +1297,9 @@ if __name__ == "__main__":
         # What goes into this month's count: also replies that were charged
         # but gave no forecast (refusals, answers cut off, timeouts).
         print(f"🧮  Claude API credit counted toward this month: ${credit_used:.4f}")
+    cache_line = claude_api.cache_line()
+    if cache_line:
+        print(f"🗄️  {cache_line}")
     # The Claude API being down, or some forecasts redone on OpenRouter, shows
     # as a warning on the run's page; the run still passes if they worked.
     claude_api_note = claude_api.annotation()
