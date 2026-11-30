@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-30 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-30 04:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 22 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 26 | too early |
-| 3 | sure_thing | 5276 | 4894/5276 | -1.0% | -$269.13 | 24 | 134 | FAIL |
-| 4 | safe_no_week | 1829 | 1718/1829 | -1.9% | -$169.99 | 25 | 501 | FAIL |
-| 5 | follow_move | 879 | 530/879 | -4.9% | -$216.05 | 25 | 217 | FAIL |
-| 6 | fade_move | 973 | 324/973 | -5.1% | -$247.09 | 25 | 243 | FAIL |
-| 7 | follow_move_big | 377 | 238/377 | -10.1% | -$190.86 | 14 | 134 | too early |
-| 8 | follow_move_2 | 448 | 261/448 | -10.3% | -$231.65 | 14 | 214 | too early |
-| 9 | sports_underdog | 4101 | 981/4101 | -11.7% | -$2377.79 | 23 | 17 | FAIL |
-| 10 | follow_move_cheap | 252 | 78/252 | -15.1% | -$190.87 | 14 | 158 | too early |
-| 11 | weather_forecast | 1352 | 705/1352 | -19.2% | -$1281.39 | 23 | 149 | FAIL |
-| 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 48 | too early |
+| 3 | sure_thing | 5288 | 4906/5288 | -1.0% | -$265.74 | 24 | 130 | FAIL |
+| 4 | safe_no_week | 1840 | 1729/1840 | -1.8% | -$168.06 | 25 | 497 | FAIL |
+| 5 | follow_move | 883 | 532/883 | -5.1% | -$223.07 | 25 | 217 | FAIL |
+| 6 | fade_move | 976 | 324/976 | -5.4% | -$262.09 | 25 | 244 | FAIL |
+| 7 | follow_move_big | 378 | 239/378 | -10.1% | -$189.99 | 14 | 134 | too early |
+| 8 | follow_move_2 | 451 | 262/451 | -10.6% | -$239.61 | 14 | 215 | too early |
+| 9 | sports_underdog | 4104 | 982/4104 | -11.7% | -$2378.95 | 23 | 17 | FAIL |
+| 10 | follow_move_cheap | 256 | 78/256 | -16.5% | -$210.87 | 14 | 155 | too early |
+| 11 | weather_forecast | 1353 | 705/1353 | -19.3% | -$1286.39 | 23 | 156 | FAIL |
+| 12 | follow_move_crypto | 159 | 79/159 | -24.2% | -$192.55 | 14 | 47 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5599 | 2777/5599 | -4.5% | -$1238.85 | 25 | 194 | yardstick |
+| 14 | coin_flip | 5605 | 2779/5605 | -4.5% | -$1248.83 | 25 | 196 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | follow_move_2 | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 |  |  | -$3.18 | +$3.64 | -$5.61 | -$20.51 | -$2.52 | -$5.61 | -$41.62 | +$15.19 | -$8.22 |  |  | -$3.91 |
+| 2026-11-30 |  |  | +$0.22 | +$5.58 | -$12.63 | -$35.51 | -$1.65 | -$13.58 | -$42.78 | -$4.81 | -$13.22 | -$10.00 |  | -$13.88 |
 | 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$38.57 | -$214.85 | -$51.20 | -$81.88 | -$26.01 |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$0.98 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | -$40.43 | +$3.17 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
@@ -59,27 +59,27 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai_clean: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
 - 2026-11-30 move_ai: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
-- 2026-11-30 sure_thing: Will Meta (META) close above $610 on November 30? -> Yes at 0.971 ($5.00)
-- 2026-11-30 safe_no_week: Will Adama Barrow win the 2026 Gambian presidential election? -> Yes at 0.924 ($5.00)
-- 2026-11-30 follow_move: Will the price of Solana be between $60 and $70 on December 4? -> No at 0.662 ($5.00)
-- 2026-11-30 fade_move: Will the price of Solana be between $60 and $70 on December 4? -> Yes at 0.372 ($5.00)
-- 2026-11-30 follow_move_big: S&P 500 (SPX) Up or Down on November 30? -> Up at 0.779 ($5.00)
-- 2026-11-30 follow_move_2: Will there be 2 earthquakes of 6.5 or above magnitude worldwide? -> Yes at 0.352 ($5.00)
-- 2026-11-30 sports_underdog: M15 Gwalior: Debasis Sahoo vs Mayand Tewary -> Mayand Tewary at 0.280 ($5.00)
-- 2026-11-30 follow_move_cheap: Will there be 2 earthquakes of 6.5 or above magnitude worldwide? -> Yes at 0.352 ($5.00)
-- 2026-11-30 weather_forecast: Will the lowest temperature in Seattle be between 44-45°F on December 1? -> No at 0.666 ($5.00)
-- 2026-11-30 follow_move_crypto: Will the price of Solana be between $60 and $70 on December 4? -> No at 0.662 ($5.00)
+- 2026-11-30 sure_thing: AWS service disrupted by November 30? -> No at 0.971 ($5.00)
+- 2026-11-30 safe_no_week: Will Ethereum reach $2,100 November 30-December 6? -> No at 0.980 ($5.00)
+- 2026-11-30 follow_move: Will 6+ ships transit the Strait of Hormuz on any day week of November 30? -> No at 0.821 ($5.00)
+- 2026-11-30 fade_move: Will 1450+ ships transit the Malacca Strait week of November 30? -> No at 0.212 ($5.00)
+- 2026-11-30 follow_move_big: Will 1450+ ships transit the Malacca Strait week of November 30? -> Yes at 0.831 ($5.00)
+- 2026-11-30 follow_move_2: Will 320+ ships transit the Suez Canal week of November 30? -> No at 0.722 ($5.00)
+- 2026-11-30 sports_underdog: W50 Selva Gardena: Enola Chiesa vs Maddalena Giordano -> Maddalena Giordano at 0.156 ($5.00)
+- 2026-11-30 follow_move_cheap: Will the price of XRP be between $0.90 and $1.00 on December 4? -> Yes at 0.482 ($5.00)
+- 2026-11-30 weather_forecast: Will the highest temperature in Tokyo be 17°C on December 2? -> No at 0.692 ($5.00)
+- 2026-11-30 follow_move_crypto: Will the price of XRP be between $0.90 and $1.00 on December 4? -> Yes at 0.482 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 2 checks, $0.26 of OpenAI credit (limit $1.00 a day). Since the start: 93 checks ($9.56 spent in all); on 60 the AI beat the price by 5c or more and 60 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 24 of the 93 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 54 with a result: AI error 0.265, market price 0.232 (lower is better; always saying 50% scores 0.250); the AI was closer on 19.
-- Checks where it saw no betting odds, 38 with a result: AI error 0.237, market price 0.209 (lower is better; always saying 50% scores 0.250); the AI was closer on 14.
-39 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+- All checked markets, 55 with a result: AI error 0.261, market price 0.230 (lower is better; always saying 50% scores 0.250); the AI was closer on 20.
+- Checks where it saw no betting odds, 39 with a result: AI error 0.231, market price 0.206 (lower is better; always saying 50% scores 0.250); the AI was closer on 15.
+38 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
 No near-gaps today.
 
 Runs in the last 24 hours: 36 (0 with a problem).
-18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+19 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
