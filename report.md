@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-30 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 08:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-30 07:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 22 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 26 | too early |
-| 3 | sure_thing | 5306 | 4921/5306 | -1.0% | -$268.66 | 24 | 134 | FAIL |
-| 4 | safe_no_week | 1881 | 1769/1881 | -1.8% | -$164.93 | 25 | 472 | FAIL |
-| 5 | follow_move | 899 | 538/899 | -5.7% | -$257.01 | 25 | 212 | FAIL |
-| 6 | fade_move | 994 | 331/994 | -6.1% | -$303.36 | 25 | 238 | FAIL |
-| 7 | follow_move_big | 379 | 240/379 | -9.9% | -$187.49 | 14 | 139 | too early |
-| 8 | sports_underdog | 4106 | 983/4106 | -11.6% | -$2369.68 | 23 | 20 | FAIL |
-| 9 | follow_move_2 | 467 | 268/467 | -11.7% | -$273.55 | 14 | 210 | too early |
-| 10 | follow_move_cheap | 268 | 79/268 | -19.1% | -$255.76 | 14 | 145 | too early |
-| 11 | weather_forecast | 1364 | 710/1364 | -19.4% | -$1301.50 | 23 | 166 | FAIL |
-| 12 | follow_move_crypto | 159 | 79/159 | -24.2% | -$192.55 | 14 | 49 | too early |
+| 3 | sure_thing | 5306 | 4921/5306 | -1.0% | -$268.66 | 24 | 142 | FAIL |
+| 4 | safe_no_week | 1881 | 1769/1881 | -1.8% | -$164.93 | 25 | 480 | FAIL |
+| 5 | follow_move | 899 | 538/899 | -5.7% | -$257.01 | 25 | 216 | FAIL |
+| 6 | fade_move | 994 | 331/994 | -6.1% | -$303.36 | 25 | 242 | FAIL |
+| 7 | follow_move_big | 379 | 240/379 | -9.9% | -$187.49 | 14 | 140 | too early |
+| 8 | sports_underdog | 4107 | 983/4107 | -11.6% | -$2374.68 | 23 | 27 | FAIL |
+| 9 | follow_move_2 | 467 | 268/467 | -11.7% | -$273.55 | 14 | 214 | too early |
+| 10 | follow_move_cheap | 268 | 79/268 | -19.1% | -$255.76 | 14 | 147 | too early |
+| 11 | weather_forecast | 1364 | 710/1364 | -19.4% | -$1301.50 | 23 | 172 | FAIL |
+| 12 | follow_move_crypto | 159 | 79/159 | -24.2% | -$192.55 | 14 | 52 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5625 | 2790/5625 | -4.4% | -$1242.46 | 25 | 200 | yardstick |
+| 14 | coin_flip | 5628 | 2793/5628 | -4.4% | -$1228.19 | 25 | 205 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | sports_underdog | follow_move_2 | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 |  |  | -$2.70 | +$8.71 | -$46.57 | -$76.78 | +$0.85 | -$33.50 | -$47.52 | -$49.70 | -$28.33 | -$10.00 |  | -$7.51 |
+| 2026-11-30 |  |  | -$2.70 | +$8.71 | -$46.57 | -$76.78 | +$0.85 | -$38.50 | -$47.52 | -$49.70 | -$28.33 | -$10.00 |  | +$6.76 |
 | 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$214.85 | -$38.57 | -$51.20 | -$81.88 | -$26.01 |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$55.52 | -$0.98 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | -$40.43 | -$79.67 | +$3.17 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
@@ -59,16 +59,16 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai_clean: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
 - 2026-11-30 move_ai: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
-- 2026-11-30 sure_thing: US Lecce vs. Atalanta BC: Neither team to score first? -> No at 0.960 ($5.00)
-- 2026-11-30 safe_no_week: Will the highest temperature in Chongqing be 17°C on December 2? -> No at 0.970 ($5.00)
-- 2026-11-30 follow_move: Netflix (NFLX) Up or Down on November 30? -> Up at 0.602 ($5.00)
-- 2026-11-30 fade_move: S&P 500 (SPX) Opens Up or Down on November 30? -> Down at 0.136 ($5.00)
-- 2026-11-30 follow_move_big: Will the price of Ethereum be between $1,500 and $1,600 on December 2? -> No at 0.831 ($5.00)
-- 2026-11-30 sports_underdog: M15 Heraklion: Andre Megrabian vs Stylianos Christodoulou -> Andre Megrabian at 0.167 ($1.98)
-- 2026-11-30 follow_move_2: Netflix (NFLX) Up or Down on November 30? -> Up at 0.602 ($5.00)
-- 2026-11-30 follow_move_cheap: Will 36+ ships transit the Bab el-Mandeb Strait on any day week of November 30? -> Yes at 0.442 ($5.00)
-- 2026-11-30 weather_forecast: Will the lowest temperature in New York City be between 38-39°F on December 2? -> No at 0.722 ($5.00)
-- 2026-11-30 follow_move_crypto: Will the price of Ethereum be between $1,500 and $1,600 on December 3? -> No at 0.821 ($5.00)
+- 2026-11-30 sure_thing: Will Alibaba have the best Chinese AI model at the end of November 2026? -> No at 0.971 ($5.00)
+- 2026-11-30 safe_no_week: Will the highest temperature in Madrid be 10°C on December 2? -> No at 0.960 ($5.00)
+- 2026-11-30 follow_move: Will the price of Solana be above $75 on December 5? -> Yes at 0.332 ($5.00)
+- 2026-11-30 fade_move: Will the price of Solana be above $75 on December 4? -> No at 0.712 ($5.00)
+- 2026-11-30 follow_move_big: Will the price of XRP be between $0.80 and $0.90 on December 2? -> No at 0.821 ($5.00)
+- 2026-11-30 sports_underdog: W15 Gurugram: Amodini Naik vs Anjali Rathi -> Amodini Naik at 0.257 ($5.00)
+- 2026-11-30 follow_move_2: SpaceX (SPCX) Up or Down on November 30? -> Up at 0.602 ($5.00)
+- 2026-11-30 follow_move_cheap: Will the price of Solana be above $75 on December 4? -> Yes at 0.322 ($5.00)
+- 2026-11-30 weather_forecast: Will the lowest temperature in Karachi be 15°C or below on December 2? -> No at 0.794 ($5.00)
+- 2026-11-30 follow_move_crypto: Will the price of Solana be above $75 on December 5? -> Yes at 0.332 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
