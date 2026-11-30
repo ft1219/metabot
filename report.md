@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-30 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-30 10:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 22 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 26 | too early |
-| 3 | sure_thing | 5312 | 4927/5312 | -1.0% | -$266.05 | 24 | 157 | FAIL |
-| 4 | safe_no_week | 1887 | 1775/1887 | -1.7% | -$163.41 | 25 | 482 | FAIL |
-| 5 | follow_move | 900 | 539/900 | -5.7% | -$255.89 | 25 | 217 | FAIL |
-| 6 | fade_move | 995 | 331/995 | -6.2% | -$308.36 | 25 | 244 | FAIL |
-| 7 | follow_move_big | 379 | 240/379 | -9.9% | -$187.49 | 14 | 142 | too early |
-| 8 | follow_move_2 | 468 | 269/468 | -11.6% | -$272.44 | 14 | 215 | too early |
-| 9 | sports_underdog | 4110 | 983/4110 | -11.7% | -$2389.68 | 23 | 41 | FAIL |
-| 10 | follow_move_cheap | 269 | 79/269 | -19.4% | -$260.76 | 14 | 149 | too early |
-| 11 | weather_forecast | 1370 | 712/1370 | -19.5% | -$1317.09 | 23 | 174 | FAIL |
-| 12 | follow_move_crypto | 159 | 79/159 | -24.2% | -$192.55 | 14 | 52 | too early |
+| 3 | sure_thing | 5317 | 4932/5317 | -1.0% | -$264.44 | 24 | 156 | FAIL |
+| 4 | safe_no_week | 1887 | 1775/1887 | -1.7% | -$163.41 | 25 | 484 | FAIL |
+| 5 | follow_move | 900 | 539/900 | -5.7% | -$255.89 | 25 | 222 | FAIL |
+| 6 | fade_move | 995 | 331/995 | -6.2% | -$308.36 | 25 | 249 | FAIL |
+| 7 | follow_move_big | 379 | 240/379 | -9.9% | -$187.49 | 14 | 144 | too early |
+| 8 | follow_move_2 | 468 | 269/468 | -11.6% | -$272.44 | 14 | 220 | too early |
+| 9 | sports_underdog | 4113 | 983/4113 | -11.8% | -$2404.68 | 23 | 40 | FAIL |
+| 10 | follow_move_cheap | 269 | 79/269 | -19.4% | -$260.76 | 14 | 154 | too early |
+| 11 | weather_forecast | 1370 | 712/1370 | -19.5% | -$1317.09 | 23 | 176 | FAIL |
+| 12 | follow_move_crypto | 159 | 79/159 | -24.2% | -$192.55 | 14 | 54 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5641 | 2799/5641 | -4.4% | -$1234.84 | 25 | 216 | yardstick |
+| 14 | coin_flip | 5649 | 2804/5649 | -4.4% | -$1226.25 | 25 | 216 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | follow_move_2 | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 |  |  | -$0.09 | +$10.22 | -$45.46 | -$81.78 | +$0.85 | -$46.40 | -$53.50 | -$54.70 | -$43.92 | -$10.00 |  | +$0.11 |
+| 2026-11-30 |  |  | +$1.51 | +$10.22 | -$45.46 | -$81.78 | +$0.85 | -$46.40 | -$68.50 | -$54.70 | -$43.92 | -$10.00 |  | +$8.70 |
 | 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$38.57 | -$214.85 | -$51.20 | -$81.88 | -$26.01 |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$0.98 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | -$40.43 | +$3.17 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
@@ -59,16 +59,16 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai_clean: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
 - 2026-11-30 move_ai: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
-- 2026-11-30 sure_thing: Silver Up or Down - November 30, 5:00AM-5:15AM ET -> Up at 0.881 ($5.00)
-- 2026-11-30 safe_no_week: Will the highest temperature in Seattle be between 48-49°F on December 1? -> No at 0.922 ($5.00)
-- 2026-11-30 follow_move: Will Palantir Technologies Inc. (PLTR) hit (LOW) $168 Week of November 30 2026? -> No at 0.402 ($5.00)
-- 2026-11-30 fade_move: Will Adama Barrow win the 2026 Gambian presidential election? -> No at 0.104 ($5.00)
-- 2026-11-30 follow_move_big: Will the price of Solana be above $70 on December 3? -> Yes at 0.622 ($5.00)
-- 2026-11-30 follow_move_2: Will Micron Technology, Inc. (MU) hit (HIGH) $750 Week of November 30 2026? -> Yes at 0.412 ($5.00)
-- 2026-11-30 sports_underdog: FC Adhyaksa Bekasi vs. Semen Padang FC: O/U 3.5 -> Over at 0.300 ($5.00)
-- 2026-11-30 follow_move_cheap: Will "Violent Night 2" Opening Weekend Box Office be at least 16m? -> Yes at 0.200 ($5.00)
-- 2026-11-30 weather_forecast: Will the highest temperature in Los Angeles be between 70-71°F on December 2? -> No at 0.652 ($5.00)
-- 2026-11-30 follow_move_crypto: Will the price of Solana be above $75 on December 5? -> Yes at 0.332 ($5.00)
+- 2026-11-30 sure_thing: Will Epic Games' valuation hit (HIGH) $8.2B by November 30? -> No at 0.963 ($5.00)
+- 2026-11-30 safe_no_week: Will the highest temperature in Hong Kong be 28°C on December 2? -> No at 0.921 ($5.00)
+- 2026-11-30 follow_move: Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $58 Week of November 30 2026? -> Yes at 0.392 ($5.00)
+- 2026-11-30 fade_move: Will the price of XRP be between $0.90 and $1.00 on December 5? -> No at 0.582 ($5.00)
+- 2026-11-30 follow_move_big: Will S&P 500 (SPY) hit (HIGH) $740 Week of November 30 2026? -> Yes at 0.711 ($5.00)
+- 2026-11-30 follow_move_2: Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $58 Week of November 30 2026? -> Yes at 0.392 ($5.00)
+- 2026-11-30 sports_underdog: W50 Heraklion: Gina Marie Dittmann vs Marta Lombardini -> Gina Marie Dittmann at 0.229 ($5.00)
+- 2026-11-30 follow_move_cheap: Will Coinbase Global, Inc. (COIN) hit (LOW) $102.50 Week of November 30 2026? -> No at 0.392 ($5.00)
+- 2026-11-30 weather_forecast: Will the highest temperature in Buenos Aires be 23°C on December 2? -> No at 0.702 ($5.00)
+- 2026-11-30 follow_move_crypto: Will the price of XRP be above $0.90 on December 4? -> Yes at 0.732 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
