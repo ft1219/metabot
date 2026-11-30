@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-29 23:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-29 23:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 21 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 25 | too early |
-| 3 | sure_thing | 5208 | 4831/5208 | -1.0% | -$265.95 | 23 | 144 | FAIL |
-| 4 | safe_no_week | 1790 | 1680/1790 | -1.9% | -$173.64 | 24 | 530 | FAIL |
-| 5 | fade_move | 966 | 322/966 | -4.7% | -$226.58 | 24 | 240 | FAIL |
-| 6 | follow_move | 873 | 527/873 | -4.8% | -$210.43 | 24 | 213 | FAIL |
+| 3 | sure_thing | 5219 | 4841/5219 | -1.0% | -$267.53 | 24 | 139 | FAIL |
+| 4 | safe_no_week | 1793 | 1683/1793 | -1.9% | -$172.75 | 25 | 529 | FAIL |
+| 5 | fade_move | 966 | 322/966 | -4.7% | -$226.58 | 24 | 241 | FAIL |
+| 6 | follow_move | 873 | 527/873 | -4.8% | -$210.43 | 24 | 214 | FAIL |
 | 7 | follow_move_big | 374 | 236/374 | -10.1% | -$188.34 | 13 | 130 | too early |
-| 8 | follow_move_2 | 442 | 258/442 | -10.2% | -$226.04 | 13 | 210 | too early |
-| 9 | sports_underdog | 4044 | 967/4044 | -11.6% | -$2336.17 | 22 | 67 | FAIL |
-| 10 | follow_move_cheap | 245 | 75/245 | -16.8% | -$206.06 | 13 | 156 | too early |
-| 11 | weather_forecast | 1342 | 700/1342 | -19.2% | -$1273.17 | 22 | 157 | FAIL |
+| 8 | follow_move_2 | 442 | 258/442 | -10.2% | -$226.04 | 13 | 211 | too early |
+| 9 | sports_underdog | 4051 | 968/4051 | -11.7% | -$2356.94 | 23 | 62 | FAIL |
+| 10 | follow_move_cheap | 246 | 76/246 | -15.7% | -$192.51 | 14 | 156 | too early |
+| 11 | weather_forecast | 1347 | 702/1347 | -19.3% | -$1285.21 | 23 | 153 | FAIL |
 | 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 47 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5525 | 2738/5525 | -4.5% | -$1234.95 | 24 | 204 | yardstick |
+| 14 | coin_flip | 5534 | 2742/5534 | -4.5% | -$1244.45 | 25 | 203 | yardstick |
 
 What each one does:
 
@@ -44,6 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | fade_move | follow_move | follow_move_big | follow_move_2 | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-11-30 |  |  | -$1.57 | +$0.89 |  |  |  |  | -$20.76 | +$13.54 | -$12.04 |  |  | -$9.50 |
 | 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$21.35 | -$38.65 | -$6.76 | -$38.57 | -$214.85 | -$51.20 | -$81.88 | -$26.01 |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$90.78 | -$0.98 | +$13.85 | -$0.98 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$33.01 | -$25.26 | -$40.43 | +$3.17 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
@@ -53,33 +54,32 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 | 2026-11-23 | -$15.00 | -$25.00 | +$27.45 | +$2.47 | -$110.21 | -$41.97 | +$1.85 | -$47.22 | -$59.98 | -$19.72 | -$91.52 | -$38.17 |  | +$82.59 |
 | 2026-11-22 | -$3.95 | -$3.95 | -$14.57 | +$9.81 | +$42.30 | -$13.59 | -$26.18 | -$3.52 | -$172.97 | -$13.94 | -$59.01 | -$8.55 |  | -$214.44 |
 | 2026-11-21 | +$7.00 | +$7.00 | -$28.79 | -$3.69 | +$37.86 | -$10.88 | -$13.12 | +$11.35 | -$332.62 | +$19.46 | -$52.17 | -$8.79 |  | -$197.98 |
-| 2026-11-20 | +$19.22 | +$61.26 | -$19.18 | -$1.99 | +$18.12 | +$40.01 | +$26.21 | +$49.66 | -$79.83 | +$30.74 | -$72.63 | -$28.74 |  | -$51.48 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-11-29 move_ai_clean: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
 - 2026-11-29 move_ai: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
-- 2026-11-29 sure_thing: Exact Score: Maccabi Netanya FC 0 - 0 Hapoel Be`er Sheva FC? -> No at 0.962 ($5.00)
-- 2026-11-29 safe_no_week: Will the price of XRP be between $1.00 and $1.10 on December 2? -> No at 0.921 ($5.00)
-- 2026-11-29 fade_move: SPY (SPY) Up or Down on November 30? -> Down at 0.382 ($5.00)
-- 2026-11-29 follow_move: SPY (SPY) Up or Down on November 30? -> Up at 0.671 ($5.00)
+- 2026-11-30 sure_thing: Spread: AS Ostiamare (-1.5) -> Reggiana 1919 at 0.952 ($5.00)
+- 2026-11-30 safe_no_week: Will there be 10 earthquakes of 5.5 or above magnitude worldwide? -> No at 0.921 ($5.00)
+- 2026-11-30 fade_move: Will Trump say "Manufacture" during his Reagan National Defense Forum keynote? -> No at 0.672 ($5.00)
+- 2026-11-30 follow_move: Will Trump say "Manufacture" during his Reagan National Defense Forum keynote? -> Yes at 0.382 ($5.00)
 - 2026-11-29 follow_move_big: Ethereum Up or Down on November 30? -> Down at 0.732 ($5.00)
-- 2026-11-29 follow_move_2: SPY (SPY) Up or Down on November 30? -> Up at 0.671 ($5.00)
-- 2026-11-29 sports_underdog: Timberwolves vs. Kings -> Kings at 0.249 ($5.00)
-- 2026-11-29 follow_move_cheap: Will the price of XRP be between $0.90 and $1.00 on December 3? -> Yes at 0.502 ($5.00)
-- 2026-11-29 weather_forecast: Will the lowest temperature in Helsinki be 3°C on December 1? -> No at 0.552 ($5.00)
+- 2026-11-30 follow_move_2: Will Trump say "Manufacture" during his Reagan National Defense Forum keynote? -> Yes at 0.382 ($5.00)
+- 2026-11-30 sports_underdog: Will CF Cruz Azul vs. Club León FC end in a draw? -> Yes at 0.259 ($5.00)
+- 2026-11-30 follow_move_cheap: Will Trump say "Manufacture" during his Reagan National Defense Forum keynote? -> Yes at 0.382 ($5.00)
+- 2026-11-30 weather_forecast: Will the highest temperature in Warsaw be 1°C on December 1? -> No at 0.572 ($5.00)
 - 2026-11-29 follow_move_crypto: Will the price of XRP be above $0.90 on December 5? -> Yes at 0.662 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 8 checks, $0.89 of OpenAI credit (limit $1.00 a day). Since the start: 91 checks ($9.30 spent in all); on 59 the AI beat the price by 5c or more and 59 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 24 of the 91 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 1 checks, $0.13 of OpenAI credit (limit $1.00 a day). Since the start: 92 checks ($9.43 spent in all); on 59 the AI beat the price by 5c or more and 59 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 24 of the 92 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 53 with a result: AI error 0.270, market price 0.236 (lower is better; always saying 50% scores 0.250); the AI was closer on 18.
 - Checks where it saw no betting odds, 37 with a result: AI error 0.243, market price 0.214 (lower is better; always saying 50% scores 0.250); the AI was closer on 13.
-38 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+39 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
-4 near-gaps recorded (full sets within a few cents of their payout). Cheapest: Santos FC vs. Botafogo FR (yes), 1.001 for a $1 payout.
+No near-gaps today.
 
-Runs in the last 24 hours: 37 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
