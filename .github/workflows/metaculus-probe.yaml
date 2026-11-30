@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Does GPT-6 know the real date
-        run: python3 -u probe/openai_date.py
+      - name: Reference-bot ranks and model prices
+        run: python3 -u probe/model_board.py
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
