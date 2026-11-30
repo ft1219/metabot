@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-30 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 02:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-30 01:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 21 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 25 | too early |
-| 3 | sure_thing | 5233 | 4854/5233 | -1.0% | -$268.15 | 24 | 140 | FAIL |
-| 4 | safe_no_week | 1801 | 1691/1801 | -1.9% | -$171.34 | 25 | 524 | FAIL |
-| 5 | follow_move | 874 | 528/874 | -4.8% | -$208.78 | 25 | 217 | FAIL |
-| 6 | fade_move | 967 | 322/967 | -4.8% | -$231.58 | 25 | 244 | FAIL |
-| 7 | follow_move_big | 375 | 237/375 | -10.0% | -$187.03 | 14 | 131 | too early |
-| 8 | follow_move_2 | 443 | 259/443 | -10.1% | -$224.39 | 14 | 214 | too early |
-| 9 | sports_underdog | 4066 | 972/4066 | -11.7% | -$2362.80 | 23 | 47 | FAIL |
-| 10 | follow_move_cheap | 247 | 76/247 | -16.0% | -$197.51 | 14 | 158 | too early |
+| 3 | sure_thing | 5246 | 4867/5246 | -1.0% | -$263.51 | 24 | 135 | FAIL |
+| 4 | safe_no_week | 1805 | 1695/1805 | -1.9% | -$170.31 | 25 | 521 | FAIL |
+| 5 | fade_move | 969 | 323/969 | -4.8% | -$232.99 | 25 | 244 | FAIL |
+| 6 | follow_move | 876 | 529/876 | -4.9% | -$212.84 | 25 | 217 | FAIL |
+| 7 | follow_move_big | 376 | 238/376 | -9.9% | -$185.86 | 14 | 131 | too early |
+| 8 | follow_move_2 | 445 | 260/445 | -10.3% | -$228.44 | 14 | 214 | too early |
+| 9 | sports_underdog | 4073 | 975/4073 | -11.6% | -$2343.58 | 23 | 40 | FAIL |
+| 10 | follow_move_cheap | 249 | 77/249 | -15.1% | -$187.66 | 14 | 156 | too early |
 | 11 | weather_forecast | 1349 | 704/1349 | -19.2% | -$1275.28 | 23 | 152 | FAIL |
 | 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 47 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5558 | 2754/5558 | -4.5% | -$1247.34 | 25 | 195 | yardstick |
+| 14 | coin_flip | 5569 | 2757/5569 | -4.6% | -$1273.07 | 25 | 192 | yardstick |
 
 What each one does:
 
@@ -27,8 +27,8 @@ What each one does:
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **sure_thing**: Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **safe_no_week**: Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
-- **follow_move**: After a traded 10c+ move in a day, buy the side that went up.
 - **fade_move**: After a traded 10c+ move in a day, buy the side that went down.
+- **follow_move**: After a traded 10c+ move in a day, buy the side that went up.
 - **follow_move_big**: follow_move, only after a 20c+ move in a day (from 17 Nov).
 - **follow_move_2**: Same as follow_move, restarted on 17 Nov so it is judged on new trades only.
 - **sports_underdog**: Buy the cheap side (15-35c) of sports games in the 3 hours before kick-off (history says this loses; kept as a check).
@@ -42,29 +42,29 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | follow_move_2 | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
+| Day | move_ai_clean | move_ai | sure_thing | safe_no_week | fade_move | follow_move | follow_move_big | follow_move_2 | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 |  |  | -$2.19 | +$2.30 | +$1.65 | -$5.00 | +$1.32 | +$1.65 | -$26.63 | +$8.54 | -$2.11 |  |  | -$12.39 |
-| 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$38.57 | -$214.85 | -$51.20 | -$81.88 | -$26.01 |  | -$21.49 |
-| 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$0.98 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
-| 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | -$40.43 | +$3.17 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
-| 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | -$15.99 | +$17.37 | -$13.20 | -$15.99 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
-| 2026-11-25 | +$34.67 | +$34.67 | -$12.33 | -$15.90 | -$96.47 | +$107.49 | -$57.38 | -$91.89 | +$17.58 | -$28.35 | -$48.91 | -$16.25 |  | -$14.93 |
-| 2026-11-24 | -$2.27 | -$13.69 | -$4.80 | -$6.58 | +$6.07 | -$37.61 | +$3.56 | +$7.51 | -$39.07 | -$20.06 | -$86.80 | +$4.91 |  | -$24.16 |
-| 2026-11-23 | -$15.00 | -$25.00 | +$27.45 | +$2.47 | -$41.97 | -$110.21 | +$1.85 | -$47.22 | -$59.98 | -$19.72 | -$91.52 | -$38.17 |  | +$82.59 |
-| 2026-11-22 | -$3.95 | -$3.95 | -$14.57 | +$9.81 | -$13.59 | +$42.30 | -$26.18 | -$3.52 | -$172.97 | -$13.94 | -$59.01 | -$8.55 |  | -$214.44 |
-| 2026-11-21 | +$7.00 | +$7.00 | -$28.79 | -$3.69 | -$10.88 | +$37.86 | -$13.12 | +$11.35 | -$332.62 | +$19.46 | -$52.17 | -$8.79 |  | -$197.98 |
+| 2026-11-30 |  |  | +$2.45 | +$3.32 | -$6.42 | -$2.41 | +$2.48 | -$2.41 | -$7.41 | +$18.40 | -$2.11 |  |  | -$38.12 |
+| 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$21.35 | -$38.65 | -$6.76 | -$38.57 | -$214.85 | -$51.20 | -$81.88 | -$26.01 |  | -$21.49 |
+| 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$90.78 | -$0.98 | +$13.85 | -$0.98 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
+| 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$33.01 | -$25.26 | -$40.43 | +$3.17 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
+| 2026-11-26 | -$15.00 | -$15.00 | -$40.62 | -$0.57 | +$17.37 | -$15.99 | -$13.20 | -$15.99 | -$106.69 | -$35.00 | -$37.54 | -$18.70 |  | -$41.54 |
+| 2026-11-25 | +$34.67 | +$34.67 | -$12.33 | -$15.90 | +$107.49 | -$96.47 | -$57.38 | -$91.89 | +$17.58 | -$28.35 | -$48.91 | -$16.25 |  | -$14.93 |
+| 2026-11-24 | -$2.27 | -$13.69 | -$4.80 | -$6.58 | -$37.61 | +$6.07 | +$3.56 | +$7.51 | -$39.07 | -$20.06 | -$86.80 | +$4.91 |  | -$24.16 |
+| 2026-11-23 | -$15.00 | -$25.00 | +$27.45 | +$2.47 | -$110.21 | -$41.97 | +$1.85 | -$47.22 | -$59.98 | -$19.72 | -$91.52 | -$38.17 |  | +$82.59 |
+| 2026-11-22 | -$3.95 | -$3.95 | -$14.57 | +$9.81 | +$42.30 | -$13.59 | -$26.18 | -$3.52 | -$172.97 | -$13.94 | -$59.01 | -$8.55 |  | -$214.44 |
+| 2026-11-21 | +$7.00 | +$7.00 | -$28.79 | -$3.69 | +$37.86 | -$10.88 | -$13.12 | +$11.35 | -$332.62 | +$19.46 | -$52.17 | -$8.79 |  | -$197.98 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-11-29 move_ai_clean: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
 - 2026-11-29 move_ai: Will ERC win 8-9 seats in the 2026 Spanish general election? -> Yes at 0.136 ($5.00)
-- 2026-11-30 sure_thing: Cagliari Calcio vs. AC Milan: Neither team to score first? -> No at 0.943 ($5.00)
-- 2026-11-30 safe_no_week: Will the highest temperature in Warsaw be 2°C on December 1? -> No at 0.931 ($5.00)
-- 2026-11-30 follow_move: S&P 500 (SPY) closes above $735 on November 30? -> Yes at 0.412 ($5.00)
-- 2026-11-30 fade_move: S&P 500 (SPY) closes above $735 on November 30? -> No at 0.671 ($5.00)
-- 2026-11-30 follow_move_big: Will Gold (XAUUSD) hit (HIGH) $3,800 Week of November 30 2026? -> Yes at 0.492 ($5.00)
-- 2026-11-30 follow_move_2: S&P 500 (SPY) closes above $735 on November 30? -> Yes at 0.412 ($5.00)
+- 2026-11-30 sure_thing: Will the US national average gas price be between $3.5000 and $3.5099 on November 30? -> Yes at 0.970 ($5.00)
+- 2026-11-30 safe_no_week: Will the highest temperature in Los Angeles be between 60-61°F on December 1? -> No at 0.979 ($5.00)
+- 2026-11-30 fade_move: NVIDIA (NVDA) Up or Down on November 30? -> Up at 0.462 ($5.00)
+- 2026-11-30 follow_move: NVIDIA (NVDA) Up or Down on November 30? -> Down at 0.602 ($5.00)
+- 2026-11-30 follow_move_big: S&P 500 (SPY) closes above $730 on November 30? -> Yes at 0.661 ($5.00)
+- 2026-11-30 follow_move_2: Will S&P 500 (SPY) hit (LOW) $715 Week of November 30 2026? -> No at 0.642 ($5.00)
 - 2026-11-30 sports_underdog: Will CF Cruz Azul vs. Club León FC end in a draw? -> Yes at 0.259 ($5.00)
 - 2026-11-30 follow_move_cheap: S&P 500 (SPY) closes above $735 on November 30? -> Yes at 0.412 ($5.00)
 - 2026-11-30 weather_forecast: Will the lowest temperature in Seattle be between 44-45°F on December 1? -> No at 0.666 ($5.00)
@@ -73,9 +73,9 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 1 checks, $0.13 of OpenAI credit (limit $1.00 a day). Since the start: 92 checks ($9.43 spent in all); on 59 the AI beat the price by 5c or more and 59 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 24 of the 92 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 53 with a result: AI error 0.270, market price 0.236 (lower is better; always saying 50% scores 0.250); the AI was closer on 18.
-- Checks where it saw no betting odds, 37 with a result: AI error 0.243, market price 0.214 (lower is better; always saying 50% scores 0.250); the AI was closer on 13.
-39 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+- All checked markets, 54 with a result: AI error 0.265, market price 0.232 (lower is better; always saying 50% scores 0.250); the AI was closer on 19.
+- Checks where it saw no betting odds, 38 with a result: AI error 0.237, market price 0.209 (lower is better; always saying 50% scores 0.250); the AI was closer on 14.
+38 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
