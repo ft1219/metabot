@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-30 02:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 03:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-30 02:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 22 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 26 | too early |
-| 3 | sure_thing | 5253 | 4872/5253 | -1.0% | -$271.69 | 24 | 136 | FAIL |
-| 4 | safe_no_week | 1807 | 1697/1807 | -1.9% | -$169.97 | 25 | 521 | FAIL |
+| 3 | sure_thing | 5259 | 4878/5259 | -1.0% | -$269.78 | 24 | 137 | FAIL |
+| 4 | safe_no_week | 1821 | 1710/1821 | -1.9% | -$171.86 | 25 | 509 | FAIL |
 | 5 | follow_move | 877 | 530/877 | -4.7% | -$206.05 | 25 | 216 | FAIL |
-| 6 | fade_move | 970 | 323/970 | -4.9% | -$237.99 | 25 | 243 | FAIL |
+| 6 | fade_move | 970 | 323/970 | -4.9% | -$237.99 | 25 | 244 | FAIL |
 | 7 | follow_move_2 | 446 | 261/446 | -9.9% | -$221.65 | 14 | 213 | too early |
-| 8 | follow_move_big | 377 | 238/377 | -10.1% | -$190.86 | 14 | 130 | too early |
-| 9 | sports_underdog | 4080 | 976/4080 | -11.6% | -$2362.15 | 23 | 33 | FAIL |
+| 8 | follow_move_big | 377 | 238/377 | -10.1% | -$190.86 | 14 | 131 | too early |
+| 9 | sports_underdog | 4085 | 978/4085 | -11.5% | -$2345.28 | 23 | 28 | FAIL |
 | 10 | follow_move_cheap | 250 | 78/250 | -14.5% | -$180.87 | 14 | 157 | too early |
-| 11 | weather_forecast | 1349 | 704/1349 | -19.2% | -$1275.28 | 23 | 152 | FAIL |
+| 11 | weather_forecast | 1352 | 705/1352 | -19.2% | -$1281.39 | 23 | 149 | FAIL |
 | 12 | follow_move_crypto | 157 | 79/157 | -23.3% | -$182.55 | 13 | 47 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5575 | 2761/5575 | -4.6% | -$1267.05 | 25 | 194 | yardstick |
+| 14 | coin_flip | 5582 | 2766/5582 | -4.5% | -$1256.64 | 25 | 195 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_2 | follow_move_big | sports_underdog | follow_move_cheap | weather_forecast | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 |  |  | -$5.74 | +$3.66 | +$4.39 | -$11.42 | +$4.39 | -$2.52 | -$25.98 | +$25.19 | -$2.11 |  |  | -$32.10 |
+| 2026-11-30 |  |  | -$3.83 | +$1.78 | +$4.39 | -$11.42 | +$4.39 | -$2.52 | -$9.11 | +$25.19 | -$8.22 |  |  | -$21.69 |
 | 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$38.57 | -$6.76 | -$214.85 | -$51.20 | -$81.88 | -$26.01 |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | -$0.98 | +$13.85 | -$55.52 | -$16.18 | -$70.48 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | +$3.17 | -$40.43 | -$79.67 | -$43.18 | -$70.09 | -$20.34 |  | -$42.01 |
@@ -59,12 +59,12 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai_clean: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
 - 2026-11-30 move_ai: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
-- 2026-11-30 sure_thing: Bryce Young: Anytime Touchdown -> No at 0.914 ($5.00)
-- 2026-11-30 safe_no_week: Will Alphabet Inc. (GOOGL) hit (LOW) $250 Week of November 30 2026? -> No at 0.952 ($5.00)
+- 2026-11-30 sure_thing: Blue Jackets vs. Penguins: O/U 9.5 -> Under at 0.924 ($5.00)
+- 2026-11-30 safe_no_week: Will Adama Barrow win the 2026 Gambian presidential election? -> Yes at 0.924 ($5.00)
 - 2026-11-30 follow_move: NVIDIA (NVDA) Up or Down on November 30? -> Down at 0.602 ($5.00)
-- 2026-11-30 fade_move: NVIDIA (NVDA) Up or Down on November 30? -> Up at 0.462 ($5.00)
+- 2026-11-30 fade_move: Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide? -> Yes at 0.151 ($5.00)
 - 2026-11-30 follow_move_2: Will S&P 500 (SPY) hit (LOW) $715 Week of November 30 2026? -> No at 0.642 ($5.00)
-- 2026-11-30 follow_move_big: S&P 500 (SPY) closes above $730 on November 30? -> Yes at 0.661 ($5.00)
+- 2026-11-30 follow_move_big: SPY (SPY) Up or Down on November 30? -> Up at 0.730 ($5.00)
 - 2026-11-30 sports_underdog: Will CF Cruz Azul vs. Club León FC end in a draw? -> Yes at 0.259 ($5.00)
 - 2026-11-30 follow_move_cheap: Will S&P 500 (SPY) hit (LOW) $720 Week of November 30 2026? -> No at 0.492 ($5.00)
 - 2026-11-30 weather_forecast: Will the lowest temperature in Seattle be between 44-45°F on December 1? -> No at 0.666 ($5.00)
