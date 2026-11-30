@@ -280,10 +280,11 @@ class ClaudeApiStatus:
         return None
 
 
-def _price_per_token(model: str, kind: str) -> float:
+def _price_per_token(model: str, field: str) -> float:
+    """A price from litellm's list: "input_cost_per_token" or another field."""
     entry = litellm.model_cost.get(model) or litellm.model_cost.get(model.split("/", 1)[-1]) or {}
     try:
-        return float(entry.get(f"{kind}_cost_per_token") or 0.0)
+        return float(entry.get(field) or 0.0)
     except (TypeError, ValueError):
         return 0.0
 
@@ -308,8 +309,9 @@ class ClaudeApiLlm(BudgetedLlm):
         super().__init__(*args, allowed_tries=1, cache_control=dict(CACHE_CONTROL), **kwargs)
         self.status = status
         self.fallback = fallback
-        # One per prompt this run: set when the first call for it ends.
-        self._first_calls: dict[str, asyncio.Event] = {}
+        # One per prompt this run: an event set when the first call for it
+        # ends, and when its head start ends (event-loop time).
+        self._first_calls: dict[str, tuple[asyncio.Event, float]] = {}
 
     async def invoke(self, prompt, system_prompt: str | None = None) -> str:
         if self.fallback is None:
@@ -338,23 +340,29 @@ class ClaudeApiLlm(BudgetedLlm):
     async def _first_call_ahead(self, prompt, system_prompt: str | None):
         """
         The first call for a prompt goes at once; a later call with the same
-        prompt waits until the first one ends, or CACHE_HEAD_START_SECONDS,
-        so that it reads the prompt from the cache the first one wrote. The
-        first call's end includes a failure: the others then go ahead (and
-        follow the usual rules) without waiting any longer.
+        prompt waits until the first one ends, or until CACHE_HEAD_START_SECONDS
+        after the first one started, so that it reads the prompt from the cache
+        the first one wrote. The first call's end includes a failure: the
+        others then go ahead (and follow the usual rules) without waiting any
+        longer. A call that comes along after the head start has passed (the
+        second step of a conditional question, say) does not wait at all.
         """
         key = hashlib.sha256(repr((system_prompt, prompt)).encode()).hexdigest()
-        first_call_done = self._first_calls.get(key)
-        if first_call_done is None:
-            first_call_done = self._first_calls[key] = asyncio.Event()
+        loop = asyncio.get_running_loop()
+        first_call = self._first_calls.get(key)
+        if first_call is None:
+            done = asyncio.Event()
+            self._first_calls[key] = (done, loop.time() + CACHE_HEAD_START_SECONDS)
             try:
                 yield
             finally:
-                first_call_done.set()
+                done.set()
         else:
-            if not first_call_done.is_set():
+            done, head_start_ends = first_call
+            wait = head_start_ends - loop.time()
+            if wait > 0 and not done.is_set():
                 try:
-                    await asyncio.wait_for(first_call_done.wait(), CACHE_HEAD_START_SECONDS)
+                    await asyncio.wait_for(done.wait(), wait)
                 except asyncio.TimeoutError:
                     pass
             yield
@@ -378,12 +386,20 @@ class ClaudeApiLlm(BudgetedLlm):
                 attempt += 1
 
     def _most_a_call_can_cost(self, prompt) -> float:
-        """A timed-out call's worst case: its prompt plus max_tokens written."""
+        """
+        A timed-out call's worst case: its prompt plus max_tokens written. The
+        prompt is priced as a cache write (1.25 times the input price), since
+        the first call for a prompt writes it to the cache.
+        """
         max_tokens = int(self.litellm_kwargs.get("max_tokens") or 16000)
         prompt_tokens = len(str(prompt)) // 3  # about 4 characters a token; rounded up
+        prompt_price = max(
+            _price_per_token(self.model, "input_cost_per_token"),
+            _price_per_token(self.model, "cache_creation_input_token_cost"),
+        )
         return (
-            prompt_tokens * _price_per_token(self.model, "input")
-            + max_tokens * _price_per_token(self.model, "output")
+            prompt_tokens * prompt_price
+            + max_tokens * _price_per_token(self.model, "output_cost_per_token")
         )
 
     def _counts_as_a_call(self, error: Exception) -> bool:

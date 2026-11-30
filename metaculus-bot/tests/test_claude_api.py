@@ -730,3 +730,51 @@ def test_without_a_fallback_the_others_still_wait_for_the_first(servers):
     _watch_claude_api_calls(llm, events)
     assert _same_prompt_five_times(llm) == [CLAUDE_ANSWER] * 5
     assert events[:2] == [("start", "Will it rain?", 0), ("end", "Will it rain?", 0)]
+
+
+def test_a_call_after_the_head_start_has_passed_does_not_wait(servers, monkeypatch):
+    # A conditional question's second step reaches the same prompt at
+    # different times; a forecast that gets there after the first call's
+    # head start has passed goes at once, even while the first is running.
+    monkeypatch.setattr(claude_api, "CACHE_HEAD_START_SECONDS", 0.2)
+    llm, run_budget, status = _forecaster()
+    events, held = [], {}
+    _watch_claude_api_calls(llm, events, hold=lambda: held.setdefault("first", asyncio.Event()))
+
+    async def go():
+        first = asyncio.create_task(llm.invoke("Will it rain?"))
+        await asyncio.sleep(0.3)
+        # A fresh head start would take 0.2 s.
+        assert await asyncio.wait_for(llm.invoke("Will it rain?"), 0.15) == CLAUDE_ANSWER
+        assert not first.done()
+        held["first"].set()
+        return await first
+
+    assert asyncio.run(asyncio.wait_for(go(), 5)) == CLAUDE_ANSWER
+
+
+def test_without_a_fallback_a_failed_first_call_lets_the_others_go_at_once(servers, monkeypatch):
+    # The first call's error is raised through the head-start block; the
+    # other four still go at once instead of waiting out the head start.
+    monkeypatch.setattr(claude_api, "CACHE_HEAD_START_SECONDS", 60)
+    servers.replies = [error(400, "invalid_request_error", "messages: something unexpected"), reply()]
+    settings = load_settings({"ANTHROPIC_API_KEY": KEY})
+    llm = main.build_forecaster(settings, RunBudget(10.0, 100), CLAUDE_API_MODEL, claude_api.ClaudeApiStatus())
+    llm.fallback = None
+
+    async def go():
+        return await asyncio.gather(*(llm.invoke("q") for _ in range(5)), return_exceptions=True)
+
+    answers = asyncio.run(asyncio.wait_for(go(), 5))
+    assert isinstance(answers[0], litellm.BadRequestError)
+    assert answers[1:] == [CLAUDE_ANSWER] * 4
+
+
+def test_a_timed_out_call_counts_its_prompt_at_the_cache_write_price(servers):
+    # The first call for a prompt writes it to the cache, at $10/M on Claude
+    # Fable 5.2 rather than $8/M; a 3,000-character prompt is counted as
+    # 1,000 tokens, plus 16,000 tokens out at $40/M.
+    servers.replies = [httpx.ReadTimeout("no answer in 300 s")]
+    llm, run_budget, status = _forecaster()
+    asyncio.run(llm.invoke("x" * 3000))
+    assert status.timeouts_worst_usd == pytest.approx(1000 * 10 / 1e6 + 0.64)
