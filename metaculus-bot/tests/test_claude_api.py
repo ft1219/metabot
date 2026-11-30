@@ -33,7 +33,7 @@ CLAUDE_ANSWER = "Claude API says... Probability: 37%"
 OPENROUTER_ANSWER = "OpenRouter says... Probability: 41%"
 
 
-def reply(text=CLAUDE_ANSWER, stop_reason="end_turn", content=None, cache_read=0):
+def reply(text=CLAUDE_ANSWER, stop_reason="end_turn", content=None, cache_read=0, cache_write=0):
     blocks = [{"type": "thinking", "thinking": "", "signature": "sig"}, {"type": "text", "text": text}]
     return 200, {
         "id": "msg_1",
@@ -44,7 +44,7 @@ def reply(text=CLAUDE_ANSWER, stop_reason="end_turn", content=None, cache_read=0
         "stop_reason": stop_reason,
         "stop_sequence": None,
         "usage": {"input_tokens": 7000, "output_tokens": 8000, "cache_read_input_tokens": cache_read,
-                  "cache_creation_input_tokens": 0},
+                  "cache_creation_input_tokens": cache_write},
     }, {}
 
 
@@ -138,11 +138,13 @@ def test_request_body_has_no_sampling_or_thinking_fields(servers):
     # The whole body: no temperature/top_p/top_k (400 on Claude Fable 5.2 and
     # Sonnet 5.5), no thinking (left out, Claude thinks adaptively), no effort
     # (high is Fable's default; setting it adds a beta header), no reasoning
-    # or output_config fields from extra_body.
+    # or output_config fields from extra_body. The top-level cache_control
+    # asks for automatic prompt caching, which needs no beta header.
     assert json.loads(request.content) == {
         "model": "claude-fable-5-2",
         "messages": [{"role": "user", "content": [{"type": "text", "text": "Will it rain?"}]}],
         "max_tokens": 16000,
+        "cache_control": {"type": "ephemeral"},
     }
     # What GeneralLlm hands litellm carries nothing litellm could turn into
     # those fields.
@@ -188,6 +190,7 @@ def test_other_claude_api_models_are_asked_for_effort_high(servers):
         "messages": [{"role": "user", "content": [{"type": "text", "text": "Will it rain?"}]}],
         "max_tokens": 16000,
         "output_config": {"effort": "high"},
+        "cache_control": {"type": "ephemeral"},
     }]
 
 
@@ -529,9 +532,10 @@ def test_no_question_is_missed_when_the_claude_api_credit_runs_out(servers, monk
     reports, held, status, run_budget = _run(settings, _questions(2), _money(40.0), monkeypatch)
     assert [r.prediction for r in reports] == [0.37, 0.37] and held == []
     assert not [r for r in reports if isinstance(r, BaseException)]
-    # The five forecasts of each question start together, so several may
-    # meet the Claude API before it is marked down; all are redone.
-    assert 1 <= len(servers.claude_requests) <= 10
+    # The first forecast of each question goes ahead of the other four, so
+    # only the two questions' first forecasts meet the Claude API before it
+    # is marked down; all are redone.
+    assert 1 <= len(servers.claude_requests) <= 2
     assert len(servers.openrouter_calls) == 10 and status.redone == 10
     assert "Claude API credit used up" in status.annotation()
     assert "Claude API $0.0000, OpenRouter $0.1000" in run_budget.cost_line()
@@ -605,3 +609,172 @@ def test_a_claude_api_parser_adds_no_openrouter_fallback():
         "anthropic/claude-haiku-4-5",
         settings.forecast_model,
     ]
+
+
+# Prompt caching: the 5 forecasts of a question send the same prompt.
+
+
+def _same_prompt_five_times(llm, prompt="Will it rain?"):
+    async def go():
+        return await asyncio.gather(*(llm.invoke(prompt) for _ in range(5)))
+
+    return asyncio.run(asyncio.wait_for(go(), 5))
+
+
+def _watch_claude_api_calls(llm, events, hold=None):
+    """Record when each Claude API call starts and ends; `hold` (an
+    asyncio.Event made inside the loop, fetched by a callable) keeps the first
+    call waiting until it is set."""
+    real = llm._invoke_on_claude_api
+    seen = []
+
+    async def watched(prompt, system_prompt):
+        n = len(seen)
+        seen.append(prompt)
+        events.append(("start", prompt, n))
+        try:
+            if hold and n == 0:
+                await hold().wait()
+            return await real(prompt, system_prompt)
+        finally:
+            events.append(("end", prompt, n))
+
+    llm._invoke_on_claude_api = watched
+
+
+def test_the_other_forecasts_read_the_prompt_the_first_one_cached(servers):
+    # The first forecast writes the prompt (8,500 tokens) to the cache; the
+    # other four start after it has answered, and read it back.
+    servers.replies = [reply(cache_write=8500), reply(cache_read=8500)]
+    llm, run_budget, status = _forecaster()
+    events = []
+    _watch_claude_api_calls(llm, events)
+    assert _same_prompt_five_times(llm) == [CLAUDE_ANSWER] * 5
+    assert events[:2] == [("start", "Will it rain?", 0), ("end", "Will it rain?", 0)]
+    assert len(servers.claude_requests) == 5
+    assert all(body["cache_control"] == {"type": "ephemeral"} for body in servers.bodies())
+    assert all("anthropic-beta" not in r.headers for r in servers.claude_requests)
+    assert status.cache_line() == "Claude API prompt cache: 4 of 5 replies read the prompt from the cache."
+    # Each call: 7,000 in at $8/M and 8,000 out at $40/M ($0.376); plus the
+    # 8,500 cached tokens, written once at $10/M and read four times at $0.20/M.
+    cost = 5 * 0.376 + 8500 * 10 / 1e6 + 4 * 8500 * 0.20 / 1e6
+    assert run_budget.spent_usd == pytest.approx(cost)
+    assert status.credit_used_usd() == pytest.approx(cost)
+
+
+def test_the_others_wait_no_longer_than_the_head_start(servers, monkeypatch):
+    # A first call still waiting for its answer holds the others back only
+    # for CACHE_HEAD_START_SECONDS: Claude has cached the prompt by then.
+    monkeypatch.setattr(claude_api, "CACHE_HEAD_START_SECONDS", 0.05)
+    llm, run_budget, status = _forecaster()
+    events, held = [], {}
+    _watch_claude_api_calls(llm, events, hold=lambda: held.setdefault("first", asyncio.Event()))
+
+    async def go():
+        tasks = [asyncio.create_task(llm.invoke("Will it rain?")) for _ in range(5)]
+        while not all(t.done() for t in tasks[1:]):
+            await asyncio.sleep(0.01)
+        # The other four were answered while the first one still waited.
+        assert not tasks[0].done() and len(servers.claude_requests) == 4
+        held["first"].set()
+        return await asyncio.gather(*tasks)
+
+    assert asyncio.run(asyncio.wait_for(go(), 5)) == [CLAUDE_ANSWER] * 5
+    assert events[0] == ("start", "Will it rain?", 0) and events[-1] == ("end", "Will it rain?", 0)
+
+
+def test_different_prompts_do_not_wait_for_each_other(servers, monkeypatch):
+    monkeypatch.setattr(claude_api, "CACHE_HEAD_START_SECONDS", 60)
+    llm, run_budget, status = _forecaster()
+    events, held = [], {}
+    _watch_claude_api_calls(llm, events, hold=lambda: held.setdefault("first", asyncio.Event()))
+
+    async def go():
+        first = asyncio.create_task(llm.invoke("Question one?"))
+        await asyncio.sleep(0.01)
+        # Another question's forecast goes at once and is answered while the
+        # first question's first forecast is still waiting.
+        assert await llm.invoke("Question two?") == CLAUDE_ANSWER
+        assert not first.done()
+        held["first"].set()
+        return await first
+
+    assert asyncio.run(asyncio.wait_for(go(), 5)) == CLAUDE_ANSWER
+
+
+def test_a_first_call_that_fails_lets_the_others_go_at_once(servers, monkeypatch):
+    # The first forecast is declined and redone on OpenRouter; the other four
+    # do not wait out the head start, and are answered on the Claude API.
+    monkeypatch.setattr(claude_api, "CACHE_HEAD_START_SECONDS", 60)
+    servers.replies = [reply(text="I can't help with", stop_reason="refusal"), reply()]
+    llm, run_budget, status = _forecaster()
+    answers = _same_prompt_five_times(llm)
+    assert sorted(answers) == [CLAUDE_ANSWER] * 4 + [OPENROUTER_ANSWER]
+    assert len(servers.claude_requests) == 5 and len(servers.openrouter_calls) == 1
+
+
+def test_when_the_first_call_finds_the_claude_api_down_the_others_go_to_openrouter(servers):
+    servers.replies = [ACCOUNT_PROBLEMS["credit used up"][0]]
+    llm, run_budget, status = _forecaster()
+    assert _same_prompt_five_times(llm) == [OPENROUTER_ANSWER] * 5
+    assert len(servers.claude_requests) == 1
+    assert status.redone == 5 and status.cache_line() is None
+
+
+def test_without_a_fallback_the_others_still_wait_for_the_first(servers):
+    settings = load_settings({"ANTHROPIC_API_KEY": KEY})
+    status = claude_api.ClaudeApiStatus()
+    llm = main.build_forecaster(settings, RunBudget(10.0, 100), CLAUDE_API_MODEL, status)
+    llm.fallback = None
+    events = []
+    _watch_claude_api_calls(llm, events)
+    assert _same_prompt_five_times(llm) == [CLAUDE_ANSWER] * 5
+    assert events[:2] == [("start", "Will it rain?", 0), ("end", "Will it rain?", 0)]
+
+
+def test_a_call_after_the_head_start_has_passed_does_not_wait(servers, monkeypatch):
+    # A conditional question's second step reaches the same prompt at
+    # different times; a forecast that gets there after the first call's
+    # head start has passed goes at once, even while the first is running.
+    monkeypatch.setattr(claude_api, "CACHE_HEAD_START_SECONDS", 0.2)
+    llm, run_budget, status = _forecaster()
+    events, held = [], {}
+    _watch_claude_api_calls(llm, events, hold=lambda: held.setdefault("first", asyncio.Event()))
+
+    async def go():
+        first = asyncio.create_task(llm.invoke("Will it rain?"))
+        await asyncio.sleep(0.3)
+        # A fresh head start would take 0.2 s.
+        assert await asyncio.wait_for(llm.invoke("Will it rain?"), 0.15) == CLAUDE_ANSWER
+        assert not first.done()
+        held["first"].set()
+        return await first
+
+    assert asyncio.run(asyncio.wait_for(go(), 5)) == CLAUDE_ANSWER
+
+
+def test_without_a_fallback_a_failed_first_call_lets_the_others_go_at_once(servers, monkeypatch):
+    # The first call's error is raised through the head-start block; the
+    # other four still go at once instead of waiting out the head start.
+    monkeypatch.setattr(claude_api, "CACHE_HEAD_START_SECONDS", 60)
+    servers.replies = [error(400, "invalid_request_error", "messages: something unexpected"), reply()]
+    settings = load_settings({"ANTHROPIC_API_KEY": KEY})
+    llm = main.build_forecaster(settings, RunBudget(10.0, 100), CLAUDE_API_MODEL, claude_api.ClaudeApiStatus())
+    llm.fallback = None
+
+    async def go():
+        return await asyncio.gather(*(llm.invoke("q") for _ in range(5)), return_exceptions=True)
+
+    answers = asyncio.run(asyncio.wait_for(go(), 5))
+    assert isinstance(answers[0], litellm.BadRequestError)
+    assert answers[1:] == [CLAUDE_ANSWER] * 4
+
+
+def test_a_timed_out_call_counts_its_prompt_at_the_cache_write_price(servers):
+    # The first call for a prompt writes it to the cache, at $10/M on Claude
+    # Fable 5.2 rather than $8/M; a 3,000-character prompt is counted as
+    # 1,000 tokens, plus 16,000 tokens out at $40/M.
+    servers.replies = [httpx.ReadTimeout("no answer in 300 s")]
+    llm, run_budget, status = _forecaster()
+    asyncio.run(llm.invoke("x" * 3000))
+    assert status.timeouts_worst_usd == pytest.approx(1000 * 10 / 1e6 + 0.64)

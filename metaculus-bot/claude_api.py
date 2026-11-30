@@ -18,10 +18,16 @@ a question:
 
 At the end of the run ClaudeApiStatus.annotation() says, in one GitHub
 annotation line, what went to OpenRouter and why.
+
+The 5 forecasts of a question send Claude the same prompt, so every request
+asks for Claude's prompt cache and the first forecast of a prompt goes a
+little ahead of the others (see CACHE_HEAD_START_SECONDS).
 """
 from __future__ import annotations
 
 import asyncio
+import contextlib
+import hashlib
 import logging
 import random
 import time
@@ -50,6 +56,29 @@ TIMEOUTS_BEFORE_DOWN = 3
 TIMED_OUT = "timed out"
 
 DOWN, BUSY, FAILED = "down", "busy", "failed"
+
+# Claude's prompt cache. The 5 forecasts of a question send Claude the same
+# prompt (the question, the news and the instructions: about 8,500 tokens), and
+# each used to pay for all of it. Every request now asks the Claude API to
+# cache its prompt (automatic caching: a top-level cache_control field, which
+# needs no beta header): the first forecast pays 1.25 times the input price to
+# write it, and the other 4 read it back at a fortieth of the price on Claude
+# Fable 5.2 ($0.20 per million tokens instead of $8), which cuts a question
+# from about $0.78 to about $0.53. Claude gets the same prompt with the same
+# settings, so the forecasts do not change. Cache entries last 5 minutes.
+#
+# Marking the prompt's own text instead would make litellm add the retired
+# prompt-caching-2024-07-31 beta header, and the Claude API refuses beta
+# values it does not know (see classify).
+CACHE_CONTROL = {"type": "ephemeral"}
+
+# A call cannot read what another call is still writing, so if all 5 started
+# together, all 5 would pay in full. The first call for a prompt goes alone;
+# the others wait until it ends or for CACHE_HEAD_START_SECONDS, whichever
+# comes first. Claude has written the prompt to the cache once it starts to
+# answer, a few seconds after the call starts, and a Fable forecast takes a
+# minute or more, so the head start keeps the wait short.
+CACHE_HEAD_START_SECONDS = 30
 
 
 class ClaudeDeclined(RuntimeError):
@@ -162,6 +191,10 @@ class ClaudeApiStatus:
         self.billed_usd = 0.0
         self.timeouts_worst_usd = 0.0
         self._timed_out_while_down = False
+        # Replies whose prompt was read from Claude's prompt cache, and all
+        # replies, for the run's summary line.
+        self.replies = 0
+        self.replies_from_cache = 0
 
     def note_answer(self) -> None:
         self.answered += 1
@@ -207,6 +240,20 @@ class ClaudeApiStatus:
         timeouts = 0.0 if self._timed_out_while_down else self.timeouts_worst_usd
         return self.billed_usd + timeouts
 
+    def note_cache_use(self, read_tokens: int) -> None:
+        self.replies += 1
+        if read_tokens > 0:
+            self.replies_from_cache += 1
+
+    def cache_line(self) -> str | None:
+        """One line for the run's log, or None when the Claude API sent no reply."""
+        if not self.replies:
+            return None
+        return (
+            f"Claude API prompt cache: {self.replies_from_cache} of {self.replies} "
+            "replies read the prompt from the cache."
+        )
+
     def annotation(self) -> str | None:
         """
         One GitHub annotation for the run's page, or None when the Claude API
@@ -233,10 +280,11 @@ class ClaudeApiStatus:
         return None
 
 
-def _price_per_token(model: str, kind: str) -> float:
+def _price_per_token(model: str, field: str) -> float:
+    """A price from litellm's list: "input_cost_per_token" or another field."""
     entry = litellm.model_cost.get(model) or litellm.model_cost.get(model.split("/", 1)[-1]) or {}
     try:
-        return float(entry.get(f"{kind}_cost_per_token") or 0.0)
+        return float(entry.get(field) or 0.0)
     except (TypeError, ValueError):
         return 0.0
 
@@ -258,27 +306,66 @@ class ClaudeApiLlm(BudgetedLlm):
     ) -> None:
         # Tries are counted here, not by GeneralLlm: an account problem must
         # not be tried again, and a busy API is tried after its retry-after.
-        super().__init__(*args, allowed_tries=1, **kwargs)
+        super().__init__(*args, allowed_tries=1, cache_control=dict(CACHE_CONTROL), **kwargs)
         self.status = status
         self.fallback = fallback
+        # One per prompt this run: an event set when the first call for it
+        # ends, and when its head start ends (event-loop time).
+        self._first_calls: dict[str, tuple[asyncio.Event, float]] = {}
 
     async def invoke(self, prompt, system_prompt: str | None = None) -> str:
         if self.fallback is None:
-            return await self._invoke_on_claude_api(prompt, system_prompt)
-        if self.status.down_reason is None:
-            started_at = self.status.started()
-            try:
+            async with self._first_call_ahead(prompt, system_prompt):
                 return await self._invoke_on_claude_api(prompt, system_prompt)
-            except RunBudgetExceeded:
-                raise
-            except Exception as e:
-                why = self.status.note_failure(e, started_at)
-                logger.warning(
-                    f"The Claude API could not make this forecast ({why}); "
-                    f"redoing it on {self.fallback.model}."
-                )
+        if self.status.down_reason is None:
+            async with self._first_call_ahead(prompt, system_prompt):
+                # The Claude API may have been stopped for the run while
+                # this call waited.
+                if self.status.down_reason is None:
+                    started_at = self.status.started()
+                    try:
+                        return await self._invoke_on_claude_api(prompt, system_prompt)
+                    except RunBudgetExceeded:
+                        raise
+                    except Exception as e:
+                        why = self.status.note_failure(e, started_at)
+                        logger.warning(
+                            f"The Claude API could not make this forecast ({why}); "
+                            f"redoing it on {self.fallback.model}."
+                        )
         self.status.redone += 1
         return await self.fallback.invoke(prompt, system_prompt)
+
+    @contextlib.asynccontextmanager
+    async def _first_call_ahead(self, prompt, system_prompt: str | None):
+        """
+        The first call for a prompt goes at once; a later call with the same
+        prompt waits until the first one ends, or until CACHE_HEAD_START_SECONDS
+        after the first one started, so that it reads the prompt from the cache
+        the first one wrote. The first call's end includes a failure: the
+        others then go ahead (and follow the usual rules) without waiting any
+        longer. A call that comes along after the head start has passed (the
+        second step of a conditional question, say) does not wait at all.
+        """
+        key = hashlib.sha256(repr((system_prompt, prompt)).encode()).hexdigest()
+        loop = asyncio.get_running_loop()
+        first_call = self._first_calls.get(key)
+        if first_call is None:
+            done = asyncio.Event()
+            self._first_calls[key] = (done, loop.time() + CACHE_HEAD_START_SECONDS)
+            try:
+                yield
+            finally:
+                done.set()
+        else:
+            done, head_start_ends = first_call
+            wait = head_start_ends - loop.time()
+            if wait > 0 and not done.is_set():
+                try:
+                    await asyncio.wait_for(done.wait(), wait)
+                except asyncio.TimeoutError:
+                    pass
+            yield
 
     async def _invoke_on_claude_api(self, prompt, system_prompt: str | None) -> str:
         attempt = 1
@@ -299,12 +386,20 @@ class ClaudeApiLlm(BudgetedLlm):
                 attempt += 1
 
     def _most_a_call_can_cost(self, prompt) -> float:
-        """A timed-out call's worst case: its prompt plus max_tokens written."""
+        """
+        A timed-out call's worst case: its prompt plus max_tokens written. The
+        prompt is priced as a cache write (1.25 times the input price), since
+        the first call for a prompt writes it to the cache.
+        """
         max_tokens = int(self.litellm_kwargs.get("max_tokens") or 16000)
         prompt_tokens = len(str(prompt)) // 3  # about 4 characters a token; rounded up
+        prompt_price = max(
+            _price_per_token(self.model, "input_cost_per_token"),
+            _price_per_token(self.model, "cache_creation_input_token_cost"),
+        )
         return (
-            prompt_tokens * _price_per_token(self.model, "input")
-            + max_tokens * _price_per_token(self.model, "output")
+            prompt_tokens * prompt_price
+            + max_tokens * _price_per_token(self.model, "output_cost_per_token")
         )
 
     def _counts_as_a_call(self, error: Exception) -> bool:
@@ -326,6 +421,13 @@ class ClaudeApiLlm(BudgetedLlm):
             self.status.billed_usd += float(cost or 0.0)
         except (TypeError, ValueError):
             pass
+        usage = getattr(response, "usage", None)
+        read = int(getattr(usage, "cache_read_input_tokens", 0) or 0)
+        written = int(getattr(usage, "cache_creation_input_tokens", 0) or 0)
+        self.status.note_cache_use(read)
+        logger.info(
+            f"Claude API reply: {read} prompt tokens read from the cache, {written} written to it."
+        )
         # A refusal is a normal answer whose stop reason is "refusal"; any
         # text in it is not a forecast.
         if response.choices and response.choices[0].finish_reason == "refusal":
