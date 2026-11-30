@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-11-30 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-11-30 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-11-30 14:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 24 | 9/24 | +40.5% | +$48.46 | 9 | 22 | too early |
 | 2 | move_ai | 34 | 11/34 | +31.9% | +$54.08 | 10 | 28 | too early |
-| 3 | sure_thing | 5331 | 4945/5331 | -1.0% | -$259.18 | 24 | 182 | FAIL |
-| 4 | safe_no_week | 1890 | 1778/1890 | -1.7% | -$162.64 | 25 | 506 | FAIL |
-| 5 | follow_move | 903 | 540/903 | -5.8% | -$261.14 | 25 | 227 | FAIL |
-| 6 | fade_move | 998 | 333/998 | -6.1% | -$306.05 | 25 | 258 | FAIL |
-| 7 | follow_move_big | 381 | 241/381 | -10.0% | -$190.34 | 14 | 152 | too early |
-| 8 | sports_underdog | 4124 | 985/4124 | -11.8% | -$2415.83 | 23 | 52 | FAIL |
-| 9 | follow_move_2 | 471 | 270/471 | -11.8% | -$277.68 | 14 | 225 | too early |
-| 10 | weather_forecast | 1373 | 714/1373 | -19.4% | -$1314.42 | 23 | 184 | FAIL |
-| 11 | follow_move_cheap | 272 | 80/272 | -19.6% | -$266.00 | 14 | 155 | too early |
+| 3 | sure_thing | 5335 | 4949/5335 | -1.0% | -$258.12 | 24 | 184 | FAIL |
+| 4 | safe_no_week | 1895 | 1783/1895 | -1.7% | -$161.15 | 25 | 508 | FAIL |
+| 5 | follow_move | 904 | 540/904 | -5.9% | -$266.14 | 25 | 228 | FAIL |
+| 6 | fade_move | 998 | 333/998 | -6.1% | -$306.05 | 25 | 260 | FAIL |
+| 7 | follow_move_big | 382 | 241/382 | -10.2% | -$195.34 | 14 | 152 | too early |
+| 8 | sports_underdog | 4129 | 987/4129 | -11.7% | -$2398.35 | 23 | 55 | FAIL |
+| 9 | follow_move_2 | 472 | 270/472 | -12.0% | -$282.68 | 14 | 226 | too early |
+| 10 | weather_forecast | 1378 | 715/1378 | -19.6% | -$1331.76 | 23 | 180 | FAIL |
+| 11 | follow_move_cheap | 273 | 80/273 | -19.9% | -$271.00 | 14 | 155 | too early |
 | 12 | follow_move_crypto | 159 | 79/159 | -24.2% | -$192.55 | 14 | 54 | too early |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5680 | 2819/5680 | -4.4% | -$1234.90 | 25 | 233 | yardstick |
+| 14 | coin_flip | 5692 | 2824/5692 | -4.4% | -$1246.12 | 25 | 229 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | sports_underdog | follow_move_2 | weather_forecast | follow_move_cheap | follow_move_crypto | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 |  |  | +$6.77 | +$11.00 | -$50.70 | -$79.48 | -$2.00 | -$79.66 | -$51.65 | -$41.25 | -$59.94 | -$10.00 |  | +$0.05 |
+| 2026-11-30 |  |  | +$7.84 | +$12.48 | -$55.70 | -$79.48 | -$7.00 | -$62.18 | -$56.65 | -$58.58 | -$64.94 | -$10.00 |  | -$11.17 |
 | 2026-11-29 | -$3.35 | -$8.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$214.85 | -$38.57 | -$81.88 | -$51.20 | -$26.01 |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$55.52 | -$0.98 | -$70.48 | -$16.18 | +$4.46 |  | -$60.29 |
 | 2026-11-27 | +$27.14 | +$22.14 | -$19.57 | -$12.19 | -$25.26 | -$33.01 | -$40.43 | -$79.67 | +$3.17 | -$70.09 | -$43.18 | -$20.34 |  | -$42.01 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai_clean: Will "All I Want For Christmas Is You - Mariah Carey" be the #1 US song this week? -> Yes at 0.192 ($5.00)
 - 2026-11-30 move_ai: NVIDIA (NVDA) Up or Down on November 30? -> Up at 0.271 ($5.00)
-- 2026-11-30 sure_thing: Spread: Daejeon Citizen FC (-1.5) -> Johor Darul Ta'zim at 0.962 ($5.00)
-- 2026-11-30 safe_no_week: Will Apple (AAPL) finish week of November 30 above $375? -> No at 0.971 ($5.00)
-- 2026-11-30 follow_move: Russell 2000 (RUT) Up or Down on November 30? -> Up at 0.691 ($5.00)
-- 2026-11-30 fade_move: Rocket Lab (RKLB) Up or Down on November 30? -> Down at 0.108 ($5.00)
-- 2026-11-30 follow_move_big: Will there be 2 earthquakes of 6.5 or above magnitude worldwide? -> Yes at 0.452 ($5.00)
-- 2026-11-30 sports_underdog: Valorant: Pcific Esports vs Beşiktaş Esports (BO3) - VCT EMEA Kickoff: Türkiye - Qualifier Group B -> Pcific Esports at 0.310 ($5.00)
-- 2026-11-30 follow_move_2: Russell 2000 (RUT) Up or Down on November 30? -> Up at 0.691 ($5.00)
-- 2026-11-30 weather_forecast: Will the lowest temperature in Tel Aviv be 14°C on December 2? -> No at 0.632 ($5.00)
-- 2026-11-30 follow_move_cheap: Will Tesla, Inc. (TSLA) hit (HIGH) $427.50 Week of November 30 2026? -> Yes at 0.492 ($5.00)
+- 2026-11-30 sure_thing: Will Google (GOOGL) close above $280 on November 30? -> Yes at 0.971 ($5.00)
+- 2026-11-30 safe_no_week: Will "Behemoth!" score at least 85 on the Rotten Tomatoes Tomatometer? -> No at 0.941 ($5.00)
+- 2026-11-30 follow_move: Will NVIDIA (NVDA) finish week of November 30 above $140? -> No at 0.321 ($5.00)
+- 2026-11-30 fade_move: Will Apple (AAPL) hit (HIGH) $368 Week of November 30 2026? -> Yes at 0.210 ($5.00)
+- 2026-11-30 follow_move_big: Will Apple (AAPL) hit (HIGH) $368 Week of November 30 2026? -> No at 0.856 ($5.00)
+- 2026-11-30 sports_underdog: Spread: Academica de Coimbra (-1.5) -> Academica de Coimbra at 0.177 ($5.00)
+- 2026-11-30 follow_move_2: Will NVIDIA (NVDA) finish week of November 30 above $140? -> No at 0.321 ($5.00)
+- 2026-11-30 weather_forecast: Will the highest temperature in Moscow be -3°C on December 2? -> No at 0.702 ($5.00)
+- 2026-11-30 follow_move_cheap: Will NVIDIA (NVDA) finish week of November 30 above $140? -> No at 0.321 ($5.00)
 - 2026-11-30 follow_move_crypto: Will the price of XRP be above $0.90 on December 4? -> Yes at 0.732 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
