@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-01 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-01 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-12-01 05:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 47 | 14/47 | +10.9% | +$25.19 | 12 | 17 | too early |
 | 2 | move_ai_clean | 34 | 10/34 | +5.7% | +$9.39 | 11 | 13 | too early |
-| 3 | sure_thing | 5486 | 5084/5486 | -1.1% | -$293.24 | 25 | 196 | FAIL |
-| 4 | safe_no_week | 2041 | 1924/2041 | -1.5% | -$155.85 | 26 | 407 | FAIL |
-| 5 | follow_move | 979 | 586/979 | -6.3% | -$308.45 | 26 | 173 | FAIL |
-| 6 | fade_move | 1086 | 358/1086 | -8.3% | -$452.82 | 26 | 194 | FAIL |
-| 7 | follow_move_big | 441 | 283/441 | -8.6% | -$188.75 | 15 | 113 | FAIL |
-| 8 | sports_underdog | 4235 | 1021/4235 | -11.0% | -$2320.46 | 24 | 24 | FAIL |
-| 9 | follow_move_2 | 548 | 317/548 | -11.9% | -$324.63 | 15 | 170 | FAIL |
-| 10 | weather_forecast | 1419 | 739/1419 | -19.2% | -$1341.29 | 24 | 155 | FAIL |
-| 11 | follow_move_crypto | 175 | 91/175 | -21.5% | -$187.94 | 15 | 48 | FAIL |
+| 3 | sure_thing | 5489 | 5086/5489 | -1.1% | -$297.36 | 25 | 201 | FAIL |
+| 4 | safe_no_week | 2041 | 1924/2041 | -1.5% | -$155.85 | 26 | 415 | FAIL |
+| 5 | follow_move | 979 | 586/979 | -6.3% | -$308.45 | 26 | 175 | FAIL |
+| 6 | fade_move | 1086 | 358/1086 | -8.3% | -$452.82 | 26 | 195 | FAIL |
+| 7 | follow_move_big | 441 | 283/441 | -8.6% | -$188.75 | 15 | 115 | FAIL |
+| 8 | sports_underdog | 4238 | 1023/4238 | -10.9% | -$2292.11 | 24 | 29 | FAIL |
+| 9 | follow_move_2 | 548 | 317/548 | -11.9% | -$324.63 | 15 | 172 | FAIL |
+| 10 | weather_forecast | 1419 | 739/1419 | -19.2% | -$1341.29 | 24 | 156 | FAIL |
+| 11 | follow_move_crypto | 175 | 91/175 | -21.5% | -$187.94 | 15 | 49 | FAIL |
 | 12 | follow_move_cheap | 318 | 88/318 | -24.4% | -$388.63 | 15 | 130 | FAIL |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5847 | 2906/5847 | -4.3% | -$1236.05 | 26 | 242 | yardstick |
+| 14 | coin_flip | 5853 | 2910/5853 | -4.2% | -$1226.83 | 26 | 244 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | sports_underdog | follow_move_2 | weather_forecast | follow_move_crypto | follow_move_cheap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | -$17.96 | -$12.96 | +$1.88 | -$4.48 | +$4.71 | -$61.71 | +$19.23 | -$32.83 | +$5.15 | -$6.88 | +$7.90 | -$17.30 |  | +$25.78 |
+| 2026-12-01 | -$17.96 | -$12.96 | -$2.24 | -$4.48 | +$4.71 | -$61.71 | +$19.23 | -$4.48 | +$5.15 | -$6.88 | +$7.90 | -$17.30 |  | +$35.00 |
 | 2026-11-30 | -$10.93 | -$26.11 | -$29.17 | +$22.27 | -$102.73 | -$164.54 | -$19.64 | +$48.55 | -$103.74 | -$61.24 | -$13.30 | -$165.27 |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$214.85 | -$38.57 | -$81.88 | -$26.01 | -$51.20 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$55.52 | -$0.98 | -$70.48 | +$4.46 | -$16.18 |  | -$60.29 |
@@ -59,15 +59,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-01 sure_thing: Will Tesla (TSLA) close above $430 on December 1? -> No at 0.952 ($5.00)
-- 2026-12-01 safe_no_week: Will Julianne Moore be nominated for Best Actress – Musical or Comedy at the 84th Golden Globes? -> Yes at 0.980 ($5.00)
-- 2026-12-01 follow_move: Will "Behemoth!" score at least 80 on the Rotten Tomatoes Tomatometer? -> No at 0.678 ($5.00)
-- 2026-12-01 fade_move: Will Ethereum dip to $1,600 November 30-December 6? -> Yes at 0.422 ($5.00)
-- 2026-12-01 follow_move_big: Will Meta Platforms, Inc. (META) hit (HIGH) $660 Week of November 30 2026? -> No at 0.661 ($5.00)
-- 2026-12-01 sports_underdog: M15 Gwalior: Hitesh Chauhan vs Yash Chaurasia -> Yash Chaurasia at 0.269 ($5.00)
-- 2026-12-01 follow_move_2: Will "Behemoth!" score at least 80 on the Rotten Tomatoes Tomatometer? -> No at 0.678 ($5.00)
-- 2026-12-01 weather_forecast: Will the lowest temperature in Houston be between 46-47°F on December 1? -> No at 0.612 ($5.00)
-- 2026-12-01 follow_move_crypto: Will the price of Solana be between $70 and $80 on December 5? -> Yes at 0.652 ($5.00)
+- 2026-12-01 sure_thing: XRP Up or Down - December 1, 1:05AM-1:10AM ET -> Up at 0.622 ($5.00)
+- 2026-12-01 safe_no_week: Will The Diplomat be nominated for Best Television Series – Drama at the 84th Golden Globes? -> Yes at 0.980 ($5.00)
+- 2026-12-01 follow_move: Will Bitcoin dip to $56,000 November 30-December 6? -> No at 0.752 ($5.00)
+- 2026-12-01 fade_move: Will Bitcoin dip to $56,000 November 30-December 6? -> Yes at 0.262 ($5.00)
+- 2026-12-01 follow_move_big: Will Ethereum dip to $1,600 November 30-December 6? -> No at 0.582 ($5.00)
+- 2026-12-01 sports_underdog: W15 Gurugram: Maria Mikhailova vs Aahan Aahan -> Aahan Aahan at 0.361 ($5.00)
+- 2026-12-01 follow_move_2: Will Bitcoin dip to $56,000 November 30-December 6? -> No at 0.752 ($5.00)
+- 2026-12-01 weather_forecast: Will the highest temperature in Shanghai be 21°C on December 3? -> No at 0.682 ($5.00)
+- 2026-12-01 follow_move_crypto: Will Bitcoin dip to $56,000 November 30-December 6? -> No at 0.752 ($5.00)
 - 2026-12-01 follow_move_cheap: Will 1500+ ships transit the Malacca Strait week of November 30? -> No at 0.463 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
