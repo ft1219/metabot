@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-01 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-01 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-12-01 19:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 52 | 18/52 | +15.4% | +$39.47 | 12 | 12 | too early |
 | 2 | move_ai_clean | 37 | 12/37 | +8.6% | +$15.55 | 11 | 10 | too early |
-| 3 | sure_thing | 5560 | 5149/5560 | -1.1% | -$309.86 | 25 | 285 | FAIL |
-| 4 | safe_no_week | 2131 | 2013/2131 | -1.3% | -$143.20 | 26 | 396 | FAIL |
-| 5 | follow_move | 1018 | 612/1018 | -5.2% | -$265.77 | 26 | 171 | FAIL |
+| 3 | sure_thing | 5564 | 5153/5564 | -1.1% | -$308.59 | 25 | 289 | FAIL |
+| 4 | safe_no_week | 2133 | 2015/2133 | -1.3% | -$142.84 | 26 | 395 | FAIL |
+| 5 | follow_move | 1018 | 612/1018 | -5.2% | -$265.77 | 26 | 172 | FAIL |
 | 6 | follow_move_big | 477 | 309/477 | -6.9% | -$165.54 | 15 | 113 | FAIL |
-| 7 | follow_move_2 | 587 | 343/587 | -9.6% | -$281.74 | 15 | 168 | FAIL |
-| 8 | fade_move | 1126 | 368/1126 | -9.7% | -$546.65 | 26 | 198 | FAIL |
-| 9 | sports_underdog | 4325 | 1046/4325 | -10.7% | -$2301.82 | 24 | 81 | FAIL |
+| 7 | follow_move_2 | 587 | 343/587 | -9.6% | -$281.74 | 15 | 169 | FAIL |
+| 8 | fade_move | 1126 | 368/1126 | -9.7% | -$546.65 | 26 | 199 | FAIL |
+| 9 | sports_underdog | 4331 | 1048/4331 | -10.7% | -$2299.07 | 24 | 83 | FAIL |
 | 10 | weather_forecast | 1463 | 762/1463 | -19.2% | -$1388.26 | 24 | 162 | FAIL |
 | 11 | follow_move_crypto | 187 | 99/187 | -19.4% | -$181.78 | 15 | 50 | FAIL |
 | 12 | follow_move_cheap | 348 | 98/348 | -23.5% | -$408.06 | 15 | 114 | FAIL |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5974 | 2968/5974 | -4.2% | -$1233.95 | 26 | 281 | yardstick |
+| 14 | coin_flip | 5980 | 2970/5980 | -4.2% | -$1244.98 | 26 | 283 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sure_thing | safe_no_week | follow_move | follow_move_big | follow_move_2 | fade_move | sports_underdog | weather_forecast | follow_move_crypto | follow_move_cheap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | -$3.68 | -$6.80 | -$14.74 | +$8.16 | +$47.39 | +$42.44 | +$48.04 | -$155.53 | -$14.20 | -$53.84 | +$14.07 | -$36.73 |  | +$27.87 |
+| 2026-12-01 | -$3.68 | -$6.80 | -$13.47 | +$8.52 | +$47.39 | +$42.44 | +$48.04 | -$155.53 | -$11.45 | -$53.84 | +$14.07 | -$36.73 |  | +$16.85 |
 | 2026-11-30 | -$10.93 | -$26.11 | -$29.17 | +$22.27 | -$102.73 | -$19.64 | -$103.74 | -$164.54 | +$48.55 | -$61.24 | -$13.30 | -$165.27 |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 | -$60.47 | +$17.20 | -$38.65 | -$6.76 | -$38.57 | -$21.35 | -$214.85 | -$81.88 | -$26.01 | -$51.20 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  | -$16.26 | +$14.66 | -$0.98 | +$13.85 | -$0.98 | -$90.78 | -$55.52 | -$70.48 | +$4.46 | -$16.18 |  | -$60.29 |
@@ -59,13 +59,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-01 sure_thing: Spread: CD Eldense (-2.5) -> CD Tenerife at 0.962 ($5.00)
-- 2026-12-01 safe_no_week: Will YFP Win the VCT 2027 Americas Kickoff North America Qualifier? -> No at 0.962 ($5.00)
-- 2026-12-01 follow_move: Will SpaceX (SPCX) hit (LOW) $130 Week of November 30 2026? -> No at 0.701 ($5.00)
+- 2026-12-01 sure_thing: Exact Score: Chelsea FC 0 - 0 Crystal Palace FC? -> No at 0.968 ($5.00)
+- 2026-12-01 safe_no_week: Will Palantir (PLTR) close at <$164 on the final day of trading of the week of Nov 30 – Dec 4? -> No at 0.962 ($5.00)
+- 2026-12-01 follow_move: Will John Turturro be nominated for Best Actor – Drama at the 84th Golden Globes? -> Yes at 0.782 ($5.00)
 - 2026-12-01 follow_move_big: Will the price of Bitcoin be between $60,000 and $62,000 on December 3? -> Yes at 0.382 ($5.00)
-- 2026-12-01 follow_move_2: Will SpaceX (SPCX) hit (LOW) $130 Week of November 30 2026? -> No at 0.701 ($5.00)
-- 2026-12-01 fade_move: Will Google (GOOGL) finish week of November 30 above $285? -> No at 0.127 ($5.00)
-- 2026-12-01 sports_underdog: Spread: FC Internazionale Milano (-2.5) -> FC Internazionale Milano at 0.331 ($5.00)
+- 2026-12-01 follow_move_2: Will John Turturro be nominated for Best Actor – Drama at the 84th Golden Globes? -> Yes at 0.782 ($5.00)
+- 2026-12-01 fade_move: Will John Turturro be nominated for Best Actor – Drama at the 84th Golden Globes? -> No at 0.234 ($5.00)
+- 2026-12-01 sports_underdog: Valorant: Cloud9 vs QoR (BO3) - VCT Americas Kickoff: North America Qualifier Playoffs -> QoR at 0.218 ($5.00)
 - 2026-12-01 weather_forecast: Will the highest temperature in Denver be between 58-59°F on December 2? -> Yes at 0.137 ($5.00)
 - 2026-12-01 follow_move_crypto: Will the price of XRP be between $0.80 and $0.90 on December 7? -> No at 0.812 ($5.00)
 - 2026-12-01 follow_move_cheap: Will "Behemoth!" score at least 75 on the Rotten Tomatoes Tomatometer? -> No at 0.345 ($5.00)
@@ -81,5 +81,5 @@ Today: 8 checks, $0.74 of OpenAI credit (limit $1.00 a day). Since the start: 10
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 16 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
