@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-01 03:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-01 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-12-01 03:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 45 | 14/45 | +15.9% | +$35.19 | 12 | 19 | too early |
 | 2 | move_ai_clean | 33 | 10/33 | +9.0% | +$14.39 | 11 | 14 | too early |
-| 3 | sure_thing | 5462 | 5062/5462 | -1.1% | -$294.68 | 25 | 197 | FAIL |
-| 4 | safe_no_week | 2032 | 1915/2032 | -1.6% | -$157.79 | 26 | 407 | FAIL |
+| 3 | sure_thing | 5466 | 5065/5466 | -1.1% | -$294.03 | 25 | 200 | FAIL |
+| 4 | safe_no_week | 2032 | 1915/2032 | -1.6% | -$157.79 | 26 | 408 | FAIL |
 | 5 | follow_move | 974 | 581/974 | -6.5% | -$317.13 | 26 | 175 | FAIL |
 | 6 | fade_move | 1080 | 358/1080 | -7.8% | -$422.82 | 26 | 196 | FAIL |
-| 7 | follow_move_big | 437 | 279/437 | -8.9% | -$195.08 | 15 | 114 | FAIL |
-| 8 | sports_underdog | 4221 | 1017/4221 | -11.0% | -$2318.67 | 24 | 32 | FAIL |
+| 7 | follow_move_big | 437 | 279/437 | -8.9% | -$195.08 | 15 | 115 | FAIL |
+| 8 | sports_underdog | 4227 | 1019/4227 | -11.0% | -$2314.36 | 24 | 27 | FAIL |
 | 9 | follow_move_2 | 543 | 312/543 | -12.3% | -$333.30 | 15 | 172 | FAIL |
 | 10 | weather_forecast | 1417 | 738/1417 | -19.2% | -$1338.80 | 24 | 153 | FAIL |
 | 11 | follow_move_crypto | 171 | 87/171 | -22.9% | -$195.85 | 14 | 50 | FAIL |
 | 12 | follow_move_cheap | 315 | 88/315 | -23.7% | -$373.63 | 15 | 133 | FAIL |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5827 | 2897/5827 | -4.2% | -$1221.44 | 26 | 238 | yardstick |
+| 14 | coin_flip | 5833 | 2900/5833 | -4.2% | -$1221.57 | 26 | 240 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | sports_underdog | follow_move_2 | weather_forecast | follow_move_crypto | follow_move_cheap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | -$7.96 | -$7.96 | +$0.44 | -$6.43 | -$3.97 | -$31.71 | +$12.90 | -$31.05 | -$3.53 | -$4.39 |  | -$2.30 |  | +$40.39 |
+| 2026-12-01 | -$7.96 | -$7.96 | +$1.09 | -$6.43 | -$3.97 | -$31.71 | +$12.90 | -$26.74 | -$3.53 | -$4.39 |  | -$2.30 |  | +$40.26 |
 | 2026-11-30 | -$10.93 | -$26.11 | -$29.17 | +$22.27 | -$102.73 | -$164.54 | -$19.64 | +$48.55 | -$103.74 | -$61.24 | -$13.30 | -$165.27 |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$214.85 | -$38.57 | -$81.88 | -$26.01 | -$51.20 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$55.52 | -$0.98 | -$70.48 | +$4.46 | -$16.18 |  | -$60.29 |
@@ -59,12 +59,12 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-01 sure_thing: Solana Up or Down on December 1? -> Up at 0.950 ($5.00)
-- 2026-12-01 safe_no_week: Will the highest temperature in Austin be between 72-73°F on December 2? -> No at 0.984 ($5.00)
+- 2026-12-01 sure_thing: Spread: Crawley Town FC (-1.5) -> Port Vale FC at 0.914 ($5.00)
+- 2026-12-01 safe_no_week: Will "Above the Below" Opening Weekend Box Office be less than 1m? -> No at 0.980 ($4.90)
 - 2026-11-30 follow_move: XRP Up or Down on December 1? -> Up at 0.612 ($5.00)
 - 2026-12-01 fade_move: Will South Korea ETF (EWY) hit (LOW) $134 Week of November 30 2026? -> Yes at 0.200 ($5.00)
-- 2026-12-01 follow_move_big: XRP Up or Down on December 1? -> Up at 0.722 ($5.00)
-- 2026-12-01 sports_underdog: Valorant: VARREL vs Dplus (BO3) - VCT Pacific Kickoff: Korea Closed Qualifier Playoffs -> Dplus at 0.341 ($5.00)
+- 2026-12-01 follow_move_big: Will the price of Solana be above $70 on December 4? -> Yes at 0.841 ($5.00)
+- 2026-12-01 sports_underdog: M15 Gwalior: Udit Kamboj vs ADITYA MOR -> ADITYA MOR at 0.226 ($5.00)
 - 2026-11-30 follow_move_2: XRP Up or Down on December 1? -> Up at 0.612 ($5.00)
 - 2026-12-01 weather_forecast: Will the highest temperature in Madrid be 11°C on December 2? -> No at 0.682 ($5.00)
 - 2026-11-30 follow_move_crypto: XRP Up or Down on December 1? -> Up at 0.612 ($5.00)
