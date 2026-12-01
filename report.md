@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-01 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-01 18:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-12-01 18:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 51 | 17/51 | +13.8% | +$34.52 | 12 | 13 | too early |
 | 2 | move_ai_clean | 37 | 12/37 | +8.6% | +$15.55 | 11 | 10 | too early |
-| 3 | sure_thing | 5557 | 5146/5557 | -1.1% | -$311.60 | 25 | 272 | FAIL |
-| 4 | safe_no_week | 2129 | 2011/2129 | -1.3% | -$143.59 | 26 | 395 | FAIL |
-| 5 | follow_move | 1017 | 611/1017 | -5.4% | -$275.82 | 26 | 168 | FAIL |
-| 6 | follow_move_big | 475 | 307/475 | -7.7% | -$181.88 | 15 | 111 | FAIL |
-| 7 | fade_move | 1125 | 368/1125 | -9.6% | -$541.65 | 26 | 195 | FAIL |
-| 8 | follow_move_2 | 586 | 342/586 | -10.0% | -$291.79 | 15 | 165 | FAIL |
-| 9 | sports_underdog | 4319 | 1045/4319 | -10.7% | -$2288.47 | 24 | 71 | FAIL |
+| 3 | sure_thing | 5558 | 5147/5558 | -1.1% | -$310.80 | 25 | 279 | FAIL |
+| 4 | safe_no_week | 2129 | 2011/2129 | -1.3% | -$143.59 | 26 | 396 | FAIL |
+| 5 | follow_move | 1017 | 611/1017 | -5.4% | -$275.82 | 26 | 171 | FAIL |
+| 6 | follow_move_big | 475 | 307/475 | -7.7% | -$181.88 | 15 | 114 | FAIL |
+| 7 | fade_move | 1125 | 368/1125 | -9.6% | -$541.65 | 26 | 198 | FAIL |
+| 8 | follow_move_2 | 586 | 342/586 | -10.0% | -$291.79 | 15 | 168 | FAIL |
+| 9 | sports_underdog | 4320 | 1045/4320 | -10.7% | -$2293.47 | 24 | 78 | FAIL |
 | 10 | weather_forecast | 1460 | 760/1460 | -19.3% | -$1387.12 | 24 | 165 | FAIL |
-| 11 | follow_move_crypto | 187 | 99/187 | -19.4% | -$181.78 | 15 | 48 | FAIL |
-| 12 | follow_move_cheap | 347 | 97/347 | -24.1% | -$418.11 | 15 | 112 | FAIL |
+| 11 | follow_move_crypto | 187 | 99/187 | -19.4% | -$181.78 | 15 | 50 | FAIL |
+| 12 | follow_move_cheap | 347 | 97/347 | -24.1% | -$418.11 | 15 | 115 | FAIL |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5965 | 2965/5965 | -4.1% | -$1218.04 | 26 | 274 | yardstick |
+| 14 | coin_flip | 5969 | 2965/5969 | -4.2% | -$1238.04 | 26 | 278 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sure_thing | safe_no_week | follow_move | follow_move_big | fade_move | follow_move_2 | sports_underdog | weather_forecast | follow_move_crypto | follow_move_cheap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | -$8.63 | -$6.80 | -$16.48 | +$7.78 | +$37.34 | +$26.10 | -$150.53 | +$37.99 | -$0.85 | -$52.70 | +$14.07 | -$46.78 |  | +$43.79 |
+| 2026-12-01 | -$8.63 | -$6.80 | -$15.67 | +$7.78 | +$37.34 | +$26.10 | -$150.53 | +$37.99 | -$5.85 | -$52.70 | +$14.07 | -$46.78 |  | +$23.79 |
 | 2026-11-30 | -$10.93 | -$26.11 | -$29.17 | +$22.27 | -$102.73 | -$19.64 | -$164.54 | -$103.74 | +$48.55 | -$61.24 | -$13.30 | -$165.27 |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 | -$60.47 | +$17.20 | -$38.65 | -$6.76 | -$21.35 | -$38.57 | -$214.85 | -$81.88 | -$26.01 | -$51.20 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  | -$16.26 | +$14.66 | -$0.98 | +$13.85 | -$90.78 | -$0.98 | -$55.52 | -$70.48 | +$4.46 | -$16.18 |  | -$60.29 |
@@ -59,16 +59,16 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-01 sure_thing: Exact Score: GS Níki Vólou 0 - 1 GS Markó? -> No at 0.933 ($5.00)
-- 2026-12-01 safe_no_week: Will Donald Trump post 20-39 Truth Social posts from December 1 to December 8, 2026? -> No at 0.950 ($5.00)
-- 2026-12-01 follow_move: Will the price of Solana be between $70 and $80 on December 7? -> Yes at 0.622 ($5.00)
-- 2026-12-01 follow_move_big: Will Donald Trump post 40-59 Truth Social posts from November 27 to December 4, 2026? -> Yes at 0.342 ($5.00)
-- 2026-12-01 fade_move: Will Solana dip to $70 November 30-December 6? -> Yes at 0.592 ($5.00)
-- 2026-12-01 follow_move_2: Will the price of Solana be between $70 and $80 on December 7? -> Yes at 0.622 ($5.00)
-- 2026-12-01 sports_underdog: Temuco: Thomas Fancutt vs Igor Ribeiro Marcondes -> Thomas Fancutt at 0.187 ($5.00)
+- 2026-12-01 sure_thing: Will APS Atrómitos Athinón vs. AS Néstos Chrysoúpolis end in a draw? -> No at 0.914 ($5.00)
+- 2026-12-01 safe_no_week: Will Trump say "Tariff" during the TSMC Arizona groundbreaking? -> Yes at 0.959 ($5.00)
+- 2026-12-01 follow_move: Will the price of XRP be between $0.80 and $0.90 on December 7? -> No at 0.812 ($5.00)
+- 2026-12-01 follow_move_big: Will XRP dip to $0.90 November 30-December 6? -> No at 0.582 ($5.00)
+- 2026-12-01 fade_move: Will the price of XRP be above $0.90 on December 7? -> No at 0.262 ($5.00)
+- 2026-12-01 follow_move_2: Will Airbnb, Inc. (ABNB) hit (HIGH) $192 Week of November 30 2026? -> Yes at 0.218 ($5.00)
+- 2026-12-01 sports_underdog: Spread: CD Real Tomayapo (-1.5) -> CD Real Tomayapo at 0.249 ($5.00)
 - 2026-12-01 weather_forecast: Will the highest temperature in Denver be between 58-59°F on December 2? -> Yes at 0.137 ($5.00)
-- 2026-12-01 follow_move_crypto: Will Solana dip to $70 November 30-December 6? -> No at 0.452 ($5.00)
-- 2026-12-01 follow_move_cheap: Will Solana dip to $70 November 30-December 6? -> No at 0.452 ($5.00)
+- 2026-12-01 follow_move_crypto: Will the price of XRP be between $0.80 and $0.90 on December 7? -> No at 0.812 ($5.00)
+- 2026-12-01 follow_move_cheap: Will "Behemoth!" score at least 75 on the Rotten Tomatoes Tomatometer? -> No at 0.345 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -81,5 +81,5 @@ Today: 7 checks, $0.65 of OpenAI credit (limit $1.00 a day). Since the start: 10
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 16 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
