@@ -1,25 +1,25 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-01 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-01 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai | 50 | 17/50 | +16.1% | +$39.52 | 12 | 14 | too early |
-| 2 | move_ai_clean | 36 | 12/36 | +11.7% | +$20.55 | 11 | 11 | too early |
-| 3 | sure_thing | 5538 | 5129/5538 | -1.1% | -$307.67 | 25 | 276 | FAIL |
-| 4 | safe_no_week | 2117 | 1999/2117 | -1.4% | -$145.97 | 26 | 405 | FAIL |
-| 5 | follow_move | 1001 | 601/1001 | -5.6% | -$281.02 | 26 | 175 | FAIL |
-| 6 | follow_move_big | 462 | 297/462 | -8.1% | -$185.90 | 15 | 118 | FAIL |
-| 7 | fade_move | 1109 | 364/1109 | -9.1% | -$506.26 | 26 | 201 | FAIL |
-| 8 | follow_move_2 | 570 | 332/570 | -10.4% | -$296.98 | 15 | 172 | FAIL |
-| 9 | sports_underdog | 4310 | 1040/4310 | -11.0% | -$2347.29 | 24 | 64 | FAIL |
+| 1 | move_ai | 51 | 17/51 | +13.8% | +$34.52 | 12 | 13 | too early |
+| 2 | move_ai_clean | 37 | 12/37 | +8.6% | +$15.55 | 11 | 10 | too early |
+| 3 | sure_thing | 5556 | 5145/5556 | -1.1% | -$312.21 | 25 | 266 | FAIL |
+| 4 | safe_no_week | 2129 | 2011/2129 | -1.3% | -$143.59 | 26 | 395 | FAIL |
+| 5 | follow_move | 1017 | 611/1017 | -5.4% | -$275.82 | 26 | 165 | FAIL |
+| 6 | follow_move_big | 475 | 307/475 | -7.7% | -$181.88 | 15 | 109 | FAIL |
+| 7 | fade_move | 1125 | 368/1125 | -9.6% | -$541.65 | 26 | 192 | FAIL |
+| 8 | follow_move_2 | 586 | 342/586 | -10.0% | -$291.79 | 15 | 162 | FAIL |
+| 9 | sports_underdog | 4316 | 1044/4316 | -10.7% | -$2301.71 | 24 | 66 | FAIL |
 | 10 | weather_forecast | 1460 | 760/1460 | -19.3% | -$1387.12 | 24 | 165 | FAIL |
-| 11 | follow_move_crypto | 175 | 91/175 | -21.5% | -$187.94 | 15 | 54 | FAIL |
-| 12 | follow_move_cheap | 336 | 95/336 | -23.2% | -$389.68 | 15 | 120 | FAIL |
+| 11 | follow_move_crypto | 187 | 99/187 | -19.4% | -$181.78 | 15 | 46 | FAIL |
+| 12 | follow_move_cheap | 347 | 97/347 | -24.1% | -$418.11 | 15 | 109 | FAIL |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5958 | 2961/5958 | -4.1% | -$1218.78 | 26 | 265 | yardstick |
+| 14 | coin_flip | 5960 | 2962/5960 | -4.1% | -$1222.30 | 26 | 271 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sure_thing | safe_no_week | follow_move | follow_move_big | fade_move | follow_move_2 | sports_underdog | weather_forecast | follow_move_crypto | follow_move_cheap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | -$3.63 | -$1.80 | -$12.55 | +$5.40 | +$32.14 | +$22.08 | -$115.15 | +$32.79 | -$59.67 | -$52.70 | +$7.90 | -$18.35 |  | +$43.05 |
+| 2026-12-01 | -$8.63 | -$6.80 | -$17.09 | +$7.78 | +$37.34 | +$26.10 | -$150.53 | +$37.99 | -$14.09 | -$52.70 | +$14.07 | -$46.78 |  | +$39.52 |
 | 2026-11-30 | -$10.93 | -$26.11 | -$29.17 | +$22.27 | -$102.73 | -$19.64 | -$164.54 | -$103.74 | +$48.55 | -$61.24 | -$13.30 | -$165.27 |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 | -$60.47 | +$17.20 | -$38.65 | -$6.76 | -$21.35 | -$38.57 | -$214.85 | -$81.88 | -$26.01 | -$51.20 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  | -$16.26 | +$14.66 | -$0.98 | +$13.85 | -$90.78 | -$0.98 | -$55.52 | -$70.48 | +$4.46 | -$16.18 |  | -$60.29 |
@@ -59,23 +59,23 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-01 sure_thing: Bitcoin Up or Down - December 1, 11:00AM-12:00PM ET -> Down at 0.950 ($5.00)
-- 2026-12-01 safe_no_week: Will the lowest temperature in Tokyo be 10°C on December 3? -> No at 0.958 ($5.00)
-- 2026-12-01 follow_move: Will American Eagle (AEO) beat quarterly earnings? -> Yes at 0.802 ($5.00)
-- 2026-12-01 follow_move_big: Will American Eagle (AEO) beat quarterly earnings? -> Yes at 0.802 ($5.00)
-- 2026-12-01 fade_move: Will American Eagle (AEO) beat quarterly earnings? -> No at 0.232 ($5.00)
-- 2026-12-01 follow_move_2: Will American Eagle (AEO) beat quarterly earnings? -> Yes at 0.802 ($5.00)
-- 2026-12-01 sports_underdog: Will Huddersfield Town AFC win on 2026-12-01? -> No at 0.351 ($5.00)
+- 2026-12-01 sure_thing: Exact Score: AS Áris Thessaloníkis 3 - 1 MGS Panserraïkós? -> No at 0.971 ($5.00)
+- 2026-12-01 safe_no_week: Will Donald Trump post 20-39 Truth Social posts from December 1 to December 8, 2026? -> No at 0.950 ($5.00)
+- 2026-12-01 follow_move: Will 195+ ships transit the Bab el-Mandeb Strait week of November 30? -> No at 0.821 ($5.00)
+- 2026-12-01 follow_move_big: Will the price of Ethereum be above $1,600 on December 7? -> Yes at 0.772 ($5.00)
+- 2026-12-01 fade_move: Will 195+ ships transit the Bab el-Mandeb Strait week of November 30? -> Yes at 0.222 ($5.00)
+- 2026-12-01 follow_move_2: Will the price of Ethereum be between $1,600 and $1,700 on December 7? -> No at 0.702 ($5.00)
+- 2026-12-01 sports_underdog: M15 Heraklion: Patrick Foley vs Dorian Kos -> Dorian Kos at 0.321 ($5.00)
 - 2026-12-01 weather_forecast: Will the highest temperature in Denver be between 58-59°F on December 2? -> Yes at 0.137 ($5.00)
-- 2026-12-01 follow_move_crypto: Will the price of XRP be between $0.80 and $0.90 on December 6? -> No at 0.812 ($5.00)
+- 2026-12-01 follow_move_crypto: Will the price of Bitcoin be above $64,000 on December 7? -> No at 0.841 ($5.00)
 - 2026-12-01 follow_move_cheap: Will Tesla (TSLA) finish week of November 30 above $425? -> Yes at 0.502 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 6 checks, $0.58 of OpenAI credit (limit $1.00 a day). Since the start: 106 checks ($10.78 spent in all); on 64 the AI beat the price by 5c or more and 64 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 28 of the 106 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 77 with a result: AI error 0.264, market price 0.195 (lower is better; always saying 50% scores 0.250); the AI was closer on 27.
-- Checks where it saw no betting odds, 55 with a result: AI error 0.241, market price 0.169 (lower is better; always saying 50% scores 0.250); the AI was closer on 19.
-29 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+Today: 7 checks, $0.65 of OpenAI credit (limit $1.00 a day). Since the start: 107 checks ($10.85 spent in all); on 64 the AI beat the price by 5c or more and 64 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 28 of the 107 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+- All checked markets, 80 with a result: AI error 0.269, market price 0.198 (lower is better; always saying 50% scores 0.250); the AI was closer on 27.
+- Checks where it saw no betting odds, 57 with a result: AI error 0.253, market price 0.177 (lower is better; always saying 50% scores 0.250); the AI was closer on 19.
+27 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
