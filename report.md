@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-01 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-01 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-12-01 04:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 45 | 14/45 | +15.9% | +$35.19 | 12 | 19 | too early |
 | 2 | move_ai_clean | 33 | 10/33 | +9.0% | +$14.39 | 11 | 14 | too early |
-| 3 | sure_thing | 5466 | 5065/5466 | -1.1% | -$294.03 | 25 | 200 | FAIL |
+| 3 | sure_thing | 5473 | 5071/5473 | -1.1% | -$297.14 | 25 | 201 | FAIL |
 | 4 | safe_no_week | 2032 | 1915/2032 | -1.6% | -$157.79 | 26 | 408 | FAIL |
 | 5 | follow_move | 974 | 581/974 | -6.5% | -$317.13 | 26 | 175 | FAIL |
 | 6 | fade_move | 1080 | 358/1080 | -7.8% | -$422.82 | 26 | 196 | FAIL |
-| 7 | follow_move_big | 437 | 279/437 | -8.9% | -$195.08 | 15 | 115 | FAIL |
-| 8 | sports_underdog | 4227 | 1019/4227 | -11.0% | -$2314.36 | 24 | 27 | FAIL |
+| 7 | follow_move_big | 437 | 279/437 | -8.9% | -$195.08 | 15 | 116 | FAIL |
+| 8 | sports_underdog | 4230 | 1020/4230 | -11.0% | -$2315.53 | 24 | 24 | FAIL |
 | 9 | follow_move_2 | 543 | 312/543 | -12.3% | -$333.30 | 15 | 172 | FAIL |
 | 10 | weather_forecast | 1417 | 738/1417 | -19.2% | -$1338.80 | 24 | 153 | FAIL |
 | 11 | follow_move_crypto | 171 | 87/171 | -22.9% | -$195.85 | 14 | 50 | FAIL |
 | 12 | follow_move_cheap | 315 | 88/315 | -23.7% | -$373.63 | 15 | 133 | FAIL |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5833 | 2900/5833 | -4.2% | -$1221.57 | 26 | 240 | yardstick |
+| 14 | coin_flip | 5839 | 2905/5839 | -4.1% | -$1202.79 | 26 | 242 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | sports_underdog | follow_move_2 | weather_forecast | follow_move_crypto | follow_move_cheap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | -$7.96 | -$7.96 | +$1.09 | -$6.43 | -$3.97 | -$31.71 | +$12.90 | -$26.74 | -$3.53 | -$4.39 |  | -$2.30 |  | +$40.26 |
+| 2026-12-01 | -$7.96 | -$7.96 | -$2.02 | -$6.43 | -$3.97 | -$31.71 | +$12.90 | -$27.91 | -$3.53 | -$4.39 |  | -$2.30 |  | +$59.04 |
 | 2026-11-30 | -$10.93 | -$26.11 | -$29.17 | +$22.27 | -$102.73 | -$164.54 | -$19.64 | +$48.55 | -$103.74 | -$61.24 | -$13.30 | -$165.27 |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$214.85 | -$38.57 | -$81.88 | -$26.01 | -$51.20 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$55.52 | -$0.98 | -$70.48 | +$4.46 | -$16.18 |  | -$60.29 |
@@ -59,11 +59,11 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-01 sure_thing: Spread: Crawley Town FC (-1.5) -> Port Vale FC at 0.914 ($5.00)
+- 2026-12-01 sure_thing: Sabah Masazir vs. Imisli FK: O/U 0.5 -> Over at 0.971 ($5.00)
 - 2026-12-01 safe_no_week: Will "Above the Below" Opening Weekend Box Office be less than 1m? -> No at 0.980 ($4.90)
 - 2026-11-30 follow_move: XRP Up or Down on December 1? -> Up at 0.612 ($5.00)
 - 2026-12-01 fade_move: Will South Korea ETF (EWY) hit (LOW) $134 Week of November 30 2026? -> Yes at 0.200 ($5.00)
-- 2026-12-01 follow_move_big: Will the price of Solana be above $70 on December 4? -> Yes at 0.841 ($5.00)
+- 2026-12-01 follow_move_big: Will the price of Solana be between $70 and $80 on December 3? -> Yes at 0.782 ($5.00)
 - 2026-12-01 sports_underdog: M15 Gwalior: Udit Kamboj vs ADITYA MOR -> ADITYA MOR at 0.226 ($5.00)
 - 2026-11-30 follow_move_2: XRP Up or Down on December 1? -> Up at 0.612 ($5.00)
 - 2026-12-01 weather_forecast: Will the highest temperature in Madrid be 11°C on December 2? -> No at 0.682 ($5.00)
@@ -72,14 +72,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 2 checks, $0.19 of OpenAI credit (limit $1.00 a day). Since the start: 102 checks ($10.39 spent in all); on 64 the AI beat the price by 5c or more and 64 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 27 of the 102 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 3 checks, $0.26 of OpenAI credit (limit $1.00 a day). Since the start: 103 checks ($10.46 spent in all); on 64 the AI beat the price by 5c or more and 64 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 27 of the 103 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 67 with a result: AI error 0.234, market price 0.208 (lower is better; always saying 50% scores 0.250); the AI was closer on 23.
 - Checks where it saw no betting odds, 47 with a result: AI error 0.207, market price 0.180 (lower is better; always saying 50% scores 0.250); the AI was closer on 16.
-35 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+36 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
