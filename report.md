@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-01 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-01 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,18 +8,18 @@ Updated 2026-12-01 06:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 47 | 14/47 | +10.9% | +$25.19 | 12 | 17 | too early |
 | 2 | move_ai_clean | 34 | 10/34 | +5.7% | +$9.39 | 11 | 13 | too early |
-| 3 | sure_thing | 5489 | 5086/5489 | -1.1% | -$297.36 | 25 | 201 | FAIL |
-| 4 | safe_no_week | 2041 | 1924/2041 | -1.5% | -$155.85 | 26 | 415 | FAIL |
+| 3 | sure_thing | 5490 | 5087/5490 | -1.1% | -$294.33 | 25 | 208 | FAIL |
+| 4 | safe_no_week | 2046 | 1929/2046 | -1.5% | -$154.66 | 26 | 416 | FAIL |
 | 5 | follow_move | 979 | 586/979 | -6.3% | -$308.45 | 26 | 175 | FAIL |
 | 6 | fade_move | 1086 | 358/1086 | -8.3% | -$452.82 | 26 | 195 | FAIL |
 | 7 | follow_move_big | 441 | 283/441 | -8.6% | -$188.75 | 15 | 115 | FAIL |
-| 8 | sports_underdog | 4238 | 1023/4238 | -10.9% | -$2292.11 | 24 | 29 | FAIL |
+| 8 | sports_underdog | 4238 | 1023/4238 | -10.9% | -$2292.11 | 24 | 34 | FAIL |
 | 9 | follow_move_2 | 548 | 317/548 | -11.9% | -$324.63 | 15 | 172 | FAIL |
-| 10 | weather_forecast | 1419 | 739/1419 | -19.2% | -$1341.29 | 24 | 156 | FAIL |
+| 10 | weather_forecast | 1424 | 742/1424 | -19.1% | -$1341.72 | 24 | 152 | FAIL |
 | 11 | follow_move_crypto | 175 | 91/175 | -21.5% | -$187.94 | 15 | 49 | FAIL |
-| 12 | follow_move_cheap | 318 | 88/318 | -24.4% | -$388.63 | 15 | 130 | FAIL |
+| 12 | follow_move_cheap | 318 | 88/318 | -24.4% | -$388.63 | 15 | 131 | FAIL |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 5853 | 2910/5853 | -4.2% | -$1226.83 | 26 | 244 | yardstick |
+| 14 | coin_flip | 5860 | 2915/5860 | -4.2% | -$1213.05 | 26 | 245 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sure_thing | safe_no_week | follow_move | fade_move | follow_move_big | sports_underdog | follow_move_2 | weather_forecast | follow_move_crypto | follow_move_cheap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | -$17.96 | -$12.96 | -$2.24 | -$4.48 | +$4.71 | -$61.71 | +$19.23 | -$4.48 | +$5.15 | -$6.88 | +$7.90 | -$17.30 |  | +$35.00 |
+| 2026-12-01 | -$17.96 | -$12.96 | +$0.79 | -$3.30 | +$4.71 | -$61.71 | +$19.23 | -$4.48 | +$5.15 | -$7.30 | +$7.90 | -$17.30 |  | +$48.78 |
 | 2026-11-30 | -$10.93 | -$26.11 | -$29.17 | +$22.27 | -$102.73 | -$164.54 | -$19.64 | +$48.55 | -$103.74 | -$61.24 | -$13.30 | -$165.27 |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 | -$60.47 | +$17.20 | -$38.65 | -$21.35 | -$6.76 | -$214.85 | -$38.57 | -$81.88 | -$26.01 | -$51.20 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  | -$16.26 | +$14.66 | -$0.98 | -$90.78 | +$13.85 | -$55.52 | -$0.98 | -$70.48 | +$4.46 | -$16.18 |  | -$60.29 |
@@ -59,23 +59,23 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-01 sure_thing: XRP Up or Down - December 1, 1:05AM-1:10AM ET -> Up at 0.622 ($5.00)
-- 2026-12-01 safe_no_week: Will The Diplomat be nominated for Best Television Series – Drama at the 84th Golden Globes? -> Yes at 0.980 ($5.00)
+- 2026-12-01 sure_thing: Exact Score: Mansfield Town FC 0 - 0 Stockport County FC? -> No at 0.962 ($5.00)
+- 2026-12-01 safe_no_week: Will Dominic Sessa be nominated for Best Actor – Musical or Comedy at the 84th Golden Globes? -> No at 0.941 ($5.00)
 - 2026-12-01 follow_move: Will Bitcoin dip to $56,000 November 30-December 6? -> No at 0.752 ($5.00)
 - 2026-12-01 fade_move: Will Bitcoin dip to $56,000 November 30-December 6? -> Yes at 0.262 ($5.00)
 - 2026-12-01 follow_move_big: Will Ethereum dip to $1,600 November 30-December 6? -> No at 0.582 ($5.00)
-- 2026-12-01 sports_underdog: W15 Gurugram: Maria Mikhailova vs Aahan Aahan -> Aahan Aahan at 0.361 ($5.00)
+- 2026-12-01 sports_underdog: Angers: Samira De Stefano vs Mina Hodzic -> Mina Hodzic at 0.229 ($5.00)
 - 2026-12-01 follow_move_2: Will Bitcoin dip to $56,000 November 30-December 6? -> No at 0.752 ($5.00)
-- 2026-12-01 weather_forecast: Will the highest temperature in Shanghai be 21°C on December 3? -> No at 0.682 ($5.00)
+- 2026-12-01 weather_forecast: Will the lowest temperature in Amsterdam be 7°C on December 2? -> No at 0.642 ($5.00)
 - 2026-12-01 follow_move_crypto: Will Bitcoin dip to $56,000 November 30-December 6? -> No at 0.752 ($5.00)
-- 2026-12-01 follow_move_cheap: Will 1500+ ships transit the Malacca Strait week of November 30? -> No at 0.463 ($5.00)
+- 2026-12-01 follow_move_cheap: Will ISM Manufacturing PMI be between 54.0 and 54.9 in November? -> Yes at 0.462 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 3 checks, $0.26 of OpenAI credit (limit $1.00 a day). Since the start: 103 checks ($10.46 spent in all); on 64 the AI beat the price by 5c or more and 64 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 27 of the 103 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 4 checks, $0.38 of OpenAI credit (limit $1.00 a day). Since the start: 104 checks ($10.58 spent in all); on 64 the AI beat the price by 5c or more and 64 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 28 of the 104 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 75 with a result: AI error 0.264, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 25.
 - Checks where it saw no betting odds, 54 with a result: AI error 0.238, market price 0.163 (lower is better; always saying 50% scores 0.250); the AI was closer on 18.
-28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+29 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
