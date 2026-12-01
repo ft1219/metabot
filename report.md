@@ -1,25 +1,25 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-01 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-01 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai | 52 | 18/52 | +15.4% | +$39.47 | 12 | 12 | too early |
-| 2 | move_ai_clean | 37 | 12/37 | +8.6% | +$15.55 | 11 | 10 | too early |
-| 3 | sure_thing | 5593 | 5180/5593 | -1.1% | -$310.93 | 25 | 276 | FAIL |
-| 4 | safe_no_week | 2144 | 2026/2144 | -1.3% | -$140.99 | 26 | 391 | FAIL |
-| 5 | follow_move | 1029 | 621/1029 | -5.1% | -$261.79 | 26 | 163 | FAIL |
-| 6 | follow_move_big | 486 | 317/486 | -6.6% | -$159.11 | 15 | 104 | FAIL |
-| 7 | follow_move_2 | 598 | 352/598 | -9.3% | -$277.76 | 15 | 160 | FAIL |
-| 8 | fade_move | 1140 | 371/1140 | -9.9% | -$563.53 | 26 | 186 | FAIL |
-| 9 | sports_underdog | 4344 | 1052/4344 | -10.6% | -$2289.24 | 24 | 86 | FAIL |
-| 10 | weather_forecast | 1467 | 766/1467 | -19.1% | -$1380.36 | 24 | 160 | FAIL |
+| 1 | move_ai | 54 | 18/54 | +11.1% | +$29.47 | 12 | 10 | too early |
+| 2 | move_ai_clean | 39 | 12/39 | +2.9% | +$5.55 | 11 | 8 | too early |
+| 3 | sure_thing | 5651 | 5232/5651 | -1.1% | -$324.78 | 25 | 225 | FAIL |
+| 4 | safe_no_week | 2154 | 2035/2154 | -1.3% | -$144.51 | 26 | 383 | FAIL |
+| 5 | follow_move | 1035 | 625/1035 | -5.1% | -$265.00 | 26 | 157 | FAIL |
+| 6 | follow_move_big | 491 | 321/491 | -6.2% | -$151.28 | 15 | 99 | FAIL |
+| 7 | follow_move_2 | 604 | 356/604 | -9.3% | -$280.97 | 15 | 154 | FAIL |
+| 8 | fade_move | 1147 | 373/1147 | -10.0% | -$572.43 | 26 | 179 | FAIL |
+| 9 | sports_underdog | 4370 | 1059/4370 | -10.5% | -$2281.22 | 24 | 68 | FAIL |
+| 10 | weather_forecast | 1469 | 768/1469 | -19.0% | -$1375.46 | 24 | 160 | FAIL |
 | 11 | follow_move_crypto | 187 | 99/187 | -19.4% | -$181.78 | 15 | 52 | FAIL |
-| 12 | follow_move_cheap | 348 | 98/348 | -23.5% | -$408.06 | 15 | 117 | FAIL |
+| 12 | follow_move_cheap | 354 | 100/354 | -22.9% | -$405.55 | 15 | 111 | FAIL |
 | 13 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 14 | coin_flip | 6002 | 2981/6002 | -4.2% | -$1251.10 | 26 | 277 | yardstick |
+| 14 | coin_flip | 6039 | 2998/6039 | -4.3% | -$1288.73 | 26 | 248 | yardstick |
 
 What each one does:
 
@@ -44,7 +44,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sure_thing | safe_no_week | follow_move | follow_move_big | follow_move_2 | fade_move | sports_underdog | weather_forecast | follow_move_crypto | follow_move_cheap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-01 | -$3.68 | -$6.80 | -$15.81 | +$10.38 | +$51.37 | +$48.88 | +$52.02 | -$172.42 | -$1.62 | -$45.94 | +$14.07 | -$36.73 |  | +$10.73 |
+| 2026-12-01 | -$13.68 | -$16.80 | -$29.66 | +$6.86 | +$48.16 | +$56.70 | +$48.81 | -$181.32 | +$6.40 | -$41.04 | +$14.07 | -$34.21 |  | -$26.90 |
 | 2026-11-30 | -$10.93 | -$26.11 | -$29.17 | +$22.27 | -$102.73 | -$19.64 | -$103.74 | -$164.54 | +$48.55 | -$61.24 | -$13.30 | -$165.27 |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 | -$60.47 | +$17.20 | -$38.65 | -$6.76 | -$38.57 | -$21.35 | -$214.85 | -$81.88 | -$26.01 | -$51.20 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  | -$16.26 | +$14.66 | -$0.98 | +$13.85 | -$0.98 | -$90.78 | -$55.52 | -$70.48 | +$4.46 | -$16.18 |  | -$60.29 |
@@ -59,27 +59,27 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-01 sure_thing: Will Sunderland AFC win on 2026-12-02? -> No at 0.924 ($5.00)
-- 2026-12-01 safe_no_week: Will the price of Bitcoin be above $52,000 on December 8? -> Yes at 0.973 ($5.00)
+- 2026-12-01 sure_thing: Exact Score: FC Eindhoven 1 - 1 KVV Quick Boys? -> No at 0.933 ($5.00)
+- 2026-12-01 safe_no_week: Will the price of Ethereum be between $1,900 and $2,000 on December 8? -> No at 0.984 ($5.00)
 - 2026-12-01 follow_move: Bitcoin Up or Down on December 2? -> Down at 0.632 ($5.00)
 - 2026-12-01 follow_move_big: Will the price of Bitcoin be between $60,000 and $62,000 on December 3? -> Yes at 0.382 ($5.00)
 - 2026-12-01 follow_move_2: Bitcoin Up or Down on December 2? -> Down at 0.632 ($5.00)
 - 2026-12-01 fade_move: Bitcoin Up or Down on December 2? -> Up at 0.392 ($5.00)
-- 2026-12-01 sports_underdog: Panthers vs. Islanders: O/U 4.5 -> Under at 0.259 ($5.00)
-- 2026-12-01 weather_forecast: Will the lowest temperature in Jeddah be 23°C on December 3? -> No at 0.685 ($5.00)
+- 2026-12-01 sports_underdog: Sharks vs. Devils -> Sharks at 0.310 ($5.00)
+- 2026-12-01 weather_forecast: Will the highest temperature in Istanbul be 8°C on December 3? -> No at 0.422 ($5.00)
 - 2026-12-01 follow_move_crypto: Bitcoin Up or Down on December 2? -> Down at 0.632 ($5.00)
 - 2026-12-01 follow_move_cheap: Will the price of XRP be between $0.90 and $1.00 on December 7? -> Yes at 0.502 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 8 checks, $0.74 of OpenAI credit (limit $1.00 a day). Since the start: 108 checks ($10.94 spent in all); on 64 the AI beat the price by 5c or more and 64 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 28 of the 108 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 9 checks, $0.83 of OpenAI credit (limit $1.00 a day). Since the start: 109 checks ($11.03 spent in all); on 64 the AI beat the price by 5c or more and 64 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 29 of the 109 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 81 with a result: AI error 0.267, market price 0.199 (lower is better; always saying 50% scores 0.250); the AI was closer on 28.
 - Checks where it saw no betting odds, 57 with a result: AI error 0.253, market price 0.177 (lower is better; always saying 50% scores 0.250); the AI was closer on 19.
-27 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Price gaps seen today
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 16 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
