@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-02 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-02 12:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 56 | 18/56 | +7.7% | +$21.18 | 13 | 9 | too early |
-| 2 | sports_favourite | 13 | 11/13 | +7.2% | +$4.66 | 1 | 68 | too early |
+| 2 | sports_favourite | 19 | 15/19 | +1.8% | +$1.74 | 1 | 70 | too early |
 | 3 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
 | 4 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 5 | nothing_happens | 0 | - | - | +$0.00 | 0 | 4 | too early |
 | 6 | crypto_model | 0 | - | - | +$0.00 | 0 | 2 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 6195 | 3080/6195 | -4.1% | -$1247.22 | 27 | 252 | yardstick |
+| 8 | coin_flip | 6199 | 3081/6199 | -4.1% | -$1257.46 | 27 | 256 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | sports_favourite | move_ai_clean | price_gap | coin_flip |
 |---|---|---|---|---|---|
-| 2026-12-02 | -$3.29 | +$4.66 | -$3.29 |  | +$29.39 |
+| 2026-12-02 | -$3.29 | +$1.74 | -$3.29 |  | +$19.14 |
 | 2026-12-01 | -$18.68 |  | -$21.80 |  | -$14.77 |
 | 2026-11-30 | -$10.93 |  | -$26.11 |  | -$26.88 |
 | 2026-11-29 | -$8.35 |  | -$3.35 |  | -$21.49 |
@@ -46,14 +46,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-02 move_ai: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
-- 2026-12-02 sports_favourite: M25 Monastir: Kasra Rahmani vs Robin Bertrand -> Robin Bertrand at 0.652 ($5.00)
+- 2026-12-02 sports_favourite: Counter-Strike: maybe vs Phantom (BO3) - CCT Europe Group Stage -> Phantom at 0.856 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-02 nothing_happens: Will Trump say "China" 5+ times during the TSMC Arizona groundbreaking? -> No at 0.602 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Ethereum be between $1,600 and $1,700 on December 2? -> Yes at 0.792 ($5.00)
-- 2026-12-02 coin_flip: Al Nassr Saudi Club vs. Al Qadisiyah Saudi Club: Both Teams to Score -> No at 0.351 ($5.00)
+- 2026-12-02 coin_flip: Hyperliquid Up or Down - December 3, 12:15AM-12:30AM ET -> Up at 0.512 ($5.00)
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-02 sports_favourite: W15 Monastir: Capucine Cedillo- Vayson de Pradenne vs Yasmine Mansouri -> Yasmine Mansouri at 0.750 ($5.00)
+- 2026-12-02 sports_favourite: M15 Madrid: Borys Zgola vs Alejandro Manzanera Pertusa -> Alejandro Manzanera Pertusa at 0.856 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-12-02 nothing_happens: Will Trump say "Xi" or "China" 5+ times during his Reagan National Defense Forum keynote? -> No at 0.602 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Bitcoin be between $58,000 and $60,000 on December 2? -> Yes at 0.512 ($5.00)
