@@ -1,25 +1,25 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-02 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-02 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 56 | 18/56 | +7.7% | +$21.18 | 13 | 9 | too early |
-| 2 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
-| 3 | sports_favourite | 9 | 8/9 | +12.2% | +$5.50 | 1 | 64 | too early |
+| 2 | sports_favourite | 13 | 11/13 | +7.2% | +$4.66 | 1 | 68 | too early |
+| 3 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
 | 4 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 5 | nothing_happens | 0 | - | - | +$0.00 | 0 | 4 | too early |
-| 6 | crypto_model | 0 | - | - | +$0.00 | 0 | 1 | too early |
+| 6 | crypto_model | 0 | - | - | +$0.00 | 0 | 2 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 6193 | 3078/6193 | -4.1% | -$1256.73 | 27 | 246 | yardstick |
+| 8 | coin_flip | 6195 | 3080/6195 | -4.1% | -$1247.22 | 27 | 252 | yardstick |
 
 What each one does:
 
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
-- **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
+- **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **nothing_happens**: Stand-alone Yes/No questions outside sports and prices ("Will X say Y?", "Will Z happen by Friday?"), 1-3 days before the end: buy No at 60-90c ("nothing ever happens": people overpay for Yes).
 - **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
@@ -30,33 +30,33 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai | move_ai_clean | sports_favourite | price_gap | coin_flip |
+| Day | move_ai | sports_favourite | move_ai_clean | price_gap | coin_flip |
 |---|---|---|---|---|---|
-| 2026-12-02 | -$3.29 | -$3.29 | +$5.50 |  | +$19.87 |
-| 2026-12-01 | -$18.68 | -$21.80 |  |  | -$14.77 |
-| 2026-11-30 | -$10.93 | -$26.11 |  |  | -$26.88 |
-| 2026-11-29 | -$8.35 | -$3.35 |  |  | -$21.49 |
+| 2026-12-02 | -$3.29 | +$4.66 | -$3.29 |  | +$29.39 |
+| 2026-12-01 | -$18.68 |  | -$21.80 |  | -$14.77 |
+| 2026-11-30 | -$10.93 |  | -$26.11 |  | -$26.88 |
+| 2026-11-29 | -$8.35 |  | -$3.35 |  | -$21.49 |
 | 2026-11-28 | -$5.00 |  |  |  | -$60.29 |
-| 2026-11-27 | +$22.14 | +$27.14 |  |  | -$42.01 |
-| 2026-11-26 | -$15.00 | -$15.00 |  |  | -$41.54 |
-| 2026-11-25 | +$34.67 | +$34.67 |  |  | -$14.93 |
-| 2026-11-24 | -$13.69 | -$2.27 |  |  | -$24.16 |
-| 2026-11-23 | -$25.00 | -$15.00 |  |  | +$82.59 |
+| 2026-11-27 | +$22.14 |  | +$27.14 |  | -$42.01 |
+| 2026-11-26 | -$15.00 |  | -$15.00 |  | -$41.54 |
+| 2026-11-25 | +$34.67 |  | +$34.67 |  | -$14.93 |
+| 2026-11-24 | -$13.69 |  | -$2.27 |  | -$24.16 |
+| 2026-11-23 | -$25.00 |  | -$15.00 |  | +$82.59 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-02 move_ai: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
+- 2026-12-02 sports_favourite: M25 Monastir: Kasra Rahmani vs Robin Bertrand -> Robin Bertrand at 0.652 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
-- 2026-12-02 sports_favourite: W50 Selva Gardena: Jasmijn Gimbrere vs Paula Cembranos -> Jasmijn Gimbrere at 0.642 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-02 nothing_happens: Will Trump say "China" 5+ times during the TSMC Arizona groundbreaking? -> No at 0.602 ($5.00)
-- 2026-12-02 crypto_model: Will the price of Bitcoin be between $58,000 and $60,000 on December 2? -> Yes at 0.512 ($5.00)
-- 2026-12-02 coin_flip: Solana Up or Down - December 2, 6:40PM-6:45PM ET -> Down at 0.512 ($5.00)
+- 2026-12-02 crypto_model: Will the price of Ethereum be between $1,600 and $1,700 on December 2? -> Yes at 0.792 ($5.00)
+- 2026-12-02 coin_flip: Al Nassr Saudi Club vs. Al Qadisiyah Saudi Club: Both Teams to Score -> No at 0.351 ($5.00)
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
+- 2026-12-02 sports_favourite: W15 Monastir: Capucine Cedillo- Vayson de Pradenne vs Yasmine Mansouri -> Yasmine Mansouri at 0.750 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-02 sports_favourite: Counter-Strike: Inner Circle Esports vs Nexus (BO3) - ROG Journey Group C -> Inner Circle Esports at 0.671 ($5.00)
 - 2026-12-02 nothing_happens: Will Trump say "Xi" or "China" 5+ times during his Reagan National Defense Forum keynote? -> No at 0.602 ($5.00)
-- 2026-12-02 coin_flip: Real Jaén CF vs. Valencia CF: 1st Half O/U 1.5 -> Over at 0.388 ($5.00)
+- 2026-12-02 crypto_model: Will the price of Bitcoin be between $58,000 and $60,000 on December 2? -> Yes at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -72,13 +72,13 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5795 | 5370/5795 | -1.1% | -$311.38 | 26 | 151 | FAIL |
-| 2 | safe_no_week | 2215 | 2094/2215 | -1.3% | -$140.64 | 27 | 329 | FAIL |
+| 2 | safe_no_week | 2216 | 2095/2216 | -1.3% | -$140.54 | 27 | 328 | FAIL |
 | 3 | follow_move | 1049 | 634/1049 | -5.2% | -$270.11 | 27 | 152 | FAIL |
 | 4 | follow_move_big | 502 | 330/502 | -5.7% | -$142.33 | 16 | 95 | FAIL |
 | 5 | follow_move_2 | 618 | 365/618 | -9.3% | -$286.08 | 16 | 149 | FAIL |
 | 6 | fade_move | 1165 | 377/1165 | -10.7% | -$620.26 | 27 | 174 | FAIL |
-| 7 | sports_underdog | 4472 | 1079/4472 | -10.9% | -$2433.47 | 25 | 16 | FAIL |
-| 8 | weather_forecast | 1508 | 786/1508 | -19.3% | -$1434.71 | 25 | 122 | FAIL |
+| 7 | sports_underdog | 4474 | 1080/4474 | -10.9% | -$2429.23 | 25 | 14 | FAIL |
+| 8 | weather_forecast | 1510 | 787/1510 | -19.3% | -$1435.49 | 25 | 120 | FAIL |
 | 9 | follow_move_crypto | 187 | 99/187 | -19.4% | -$181.78 | 15 | 56 | FAIL |
 | 10 | follow_move_cheap | 361 | 101/361 | -23.8% | -$430.18 | 16 | 106 | FAIL |
 
@@ -97,5 +97,5 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 41 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
