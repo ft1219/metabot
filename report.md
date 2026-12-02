@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-02 09:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-02 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,19 +8,19 @@ Updated 2026-12-02 09:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 56 | 18/56 | +7.7% | +$21.18 | 13 | 9 | too early |
 | 2 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
-| 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 4 | sports_favourite | 1 | 0/1 | -100.0% | -$5.00 | 1 | 56 | too early |
+| 3 | sports_favourite | 5 | 4/5 | -2.1% | -$0.52 | 1 | 60 | too early |
+| 4 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 5 | nothing_happens | 0 | - | - | +$0.00 | 0 | 4 | too early |
 | 6 | crypto_model | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 6180 | 3072/6180 | -4.1% | -$1250.08 | 27 | 243 | yardstick |
+| 8 | coin_flip | 6190 | 3077/6190 | -4.1% | -$1251.30 | 27 | 241 | yardstick |
 
 What each one does:
 
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
-- **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
+- **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **nothing_happens**: Stand-alone Yes/No questions outside sports and prices ("Will X say Y?", "Will Z happen by Friday?"), 1-3 days before the end: buy No at 60-90c ("nothing ever happens": people overpay for Yes).
 - **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **kalshi_check**: NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a bigger US prediction market) and buy a team on Polymarket when it costs at least 3c less than Kalshi's price for the same team.
@@ -30,9 +30,9 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai | move_ai_clean | price_gap | sports_favourite | coin_flip |
+| Day | move_ai | move_ai_clean | sports_favourite | price_gap | coin_flip |
 |---|---|---|---|---|---|
-| 2026-12-02 | -$3.29 | -$3.29 |  | -$5.00 | +$26.52 |
+| 2026-12-02 | -$3.29 | -$3.29 | -$0.52 |  | +$25.30 |
 | 2026-12-01 | -$18.68 | -$21.80 |  |  | -$14.77 |
 | 2026-11-30 | -$10.93 | -$26.11 |  |  | -$26.88 |
 | 2026-11-29 | -$8.35 | -$3.35 |  |  | -$21.49 |
@@ -47,16 +47,16 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-02 move_ai: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
+- 2026-12-02 sports_favourite: M15 Antalya: Gabriele Pennaforti vs Alan Wazny -> Alan Wazny at 0.798 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-02 sports_favourite: Counter-Strike: Aurora Gaming vs 1WIN (BO3) - PGL Major Singapore Stage 3 -> Aurora Gaming at 0.661 ($5.00)
 - 2026-12-02 nothing_happens: Will Trump say "China" 5+ times during the TSMC Arizona groundbreaking? -> No at 0.602 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Bitcoin be between $58,000 and $60,000 on December 2? -> Yes at 0.512 ($5.00)
-- 2026-12-02 coin_flip: Clermont Foot 63 vs. FC Metz: Draw at halftime? -> No at 0.622 ($5.00)
+- 2026-12-02 coin_flip: Valorant: MIR vs CGN Esports - Map 1 Winner -> MIR at 0.351 ($1.76)
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-02 sports_favourite: Counter-Strike: Johnny Speeds vs BakS eSports (BO3) - CCT Europe Group Stage -> BakS eSports at 0.612 ($5.00)
+- 2026-12-02 sports_favourite: M15 Antalya: Tim Vaisman vs Matthias Ujvary -> Matthias Ujvary at 0.759 ($5.00)
 - 2026-12-02 nothing_happens: Will Trump say "Xi" or "China" 5+ times during his Reagan National Defense Forum keynote? -> No at 0.602 ($5.00)
-- 2026-12-02 coin_flip: BNB Up or Down - December 2, 7:15PM-7:20PM ET -> Up at 0.512 ($5.00)
+- 2026-12-02 coin_flip: BNB Up or Down - December 3, 2:25AM-2:30AM ET -> Up at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -77,7 +77,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | 4 | follow_move_big | 502 | 330/502 | -5.7% | -$142.33 | 16 | 95 | FAIL |
 | 5 | follow_move_2 | 618 | 365/618 | -9.3% | -$286.08 | 16 | 149 | FAIL |
 | 6 | fade_move | 1165 | 377/1165 | -10.7% | -$620.26 | 27 | 174 | FAIL |
-| 7 | sports_underdog | 4468 | 1079/4468 | -10.9% | -$2413.47 | 25 | 20 | FAIL |
+| 7 | sports_underdog | 4470 | 1079/4470 | -10.9% | -$2423.47 | 25 | 18 | FAIL |
 | 8 | weather_forecast | 1508 | 786/1508 | -19.3% | -$1434.71 | 25 | 122 | FAIL |
 | 9 | follow_move_crypto | 187 | 99/187 | -19.4% | -$181.78 | 15 | 56 | FAIL |
 | 10 | follow_move_cheap | 361 | 101/361 | -23.8% | -$430.18 | 16 | 106 | FAIL |
@@ -97,5 +97,5 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 41 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
