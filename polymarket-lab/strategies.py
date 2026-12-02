@@ -235,6 +235,62 @@ def move_ai_clean(m: dict, chance0: float, saw_odds: bool):
 AI_RULES = {"move_ai": move_ai, "move_ai_clean": move_ai_clean}
 
 
+# Round 3, added 2026-12-02 after all ten rules above were judged and failed.
+# Each was checked on past data before it was added (the numbers below), but
+# that check used midpoints and a sample, so only the live record decides.
+#
+# nothing_happens: "nothing ever happens". On Polymarket's stand-alone Yes/No
+# questions outside sports and price markets ("Will Trump say X?", "Will Y be
+# nominated?", "Will Z happen by Friday?"), the Yes side is bought too
+# eagerly. Research: the favourite-longshot bias on Kalshi (Burgi, Deng and
+# Whelan, "Makers and Takers", 2025: cheap contracts lose most of their
+# price), and Polymarket's own count that about 3 in 4 of its markets resolve
+# No. Our check, 1,500 such markets that closed in October-November 2026,
+# priced 48 hours before their end: buying No at 60-90 cents won 87% at an
+# average 75 cents, about +16% per $1 (223 markets; the same in each week and
+# in most topics, but geopolitics lost); buying Yes at 10-40 cents lost 48%.
+# A market that settled early on Yes is missing from that check (it had
+# no price two days before its end), so the live figure may well be lower.
+NOT_NOTHING_TAGS = frozenset({
+    "sports", "esports", "nfl", "nba", "nhl", "mlb", "soccer", "games",
+    "crypto", "crypto-prices", "hit-price", "finance-updown", "multi-strikes", "equities", "stocks",
+    "pyth-finance", "weather", "daily-temperature"})
+
+
+def nothing_happens(m: dict, rng: random.Random):
+    """Stand-alone Yes/No question, not sports or prices, 1-3 days left: buy No at 60-90 cents."""
+    if m["sport"] or m["temp"] or m.get("negRisk") or not (24 < m["hours_left"] <= 72):
+        return None
+    if [str(o).lower() for o in m["outcomes"]] != ["yes", "no"]:
+        return None
+    if m.get("event_tags", frozenset()) & NOT_NOTHING_TAGS or _is_crypto(m):
+        return None
+    for i, ask in _sides(m):
+        if i == 1 and 0.60 <= ask <= 0.90:
+            return 1, 0.90
+    return None
+
+
+# sports_favourite: the other side of sports_underdog. Buying the cheap side
+# (15-35c) of team-against-team lines in the 3 hours before kick-off lost
+# 13-17% per $1 over 4,200 pretend trades in November, much more than the
+# price gap and fees explain, which is the favourite-longshot bias again.
+# If cheap sides are overpriced, the favourites opposite them are a little
+# underpriced: roughly +1% to +3% per $1 after the gap, from those same
+# trades. Small, so it needs many trades to show; it trades a lot.
+def sports_favourite(m: dict, rng: random.Random):
+    """Team-named sports lines, 3 hours before kick-off: buy the favourite at 60-88 cents."""
+    if m["sport"] not in SPORT_LINES or [str(o).lower() for o in m["outcomes"]] == ["yes", "no"]:
+        return None
+    h = m.get("hours_to_start")
+    if h is None or not (0 < h <= 3):
+        return None
+    for i, ask in _sides(m):
+        if 0.60 <= ask <= 0.88:
+            return i, 0.88
+    return None
+
+
 def coin_flip(m: dict, rng: random.Random):
     """
     Yardstick, not a strategy: a random side of a random market ending within
@@ -257,24 +313,24 @@ Rule = Callable[[dict, random.Random], "tuple[int, float] | None"]
 # (the profit is arithmetic: it must be positive in total with no losing set)
 # or "yardstick".
 STRATEGIES: dict[str, dict] = {
-    "sure_thing": {"rule": sure_thing, "active": True, "since": "2026-11-05",
+    "sure_thing": {"rule": sure_thing, "active": False, "retired": "2026-12-02", "since": "2026-11-05",
                    "plain": "Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets)"},
-    "safe_no_week": {"rule": safe_no_week, "active": True, "since": "2026-11-05",
+    "safe_no_week": {"rule": safe_no_week, "active": False, "retired": "2026-12-02", "since": "2026-11-05",
                      "plain": "Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports"},
-    "sports_underdog": {"rule": sports_underdog, "active": True, "since": "2026-11-05",
+    "sports_underdog": {"rule": sports_underdog, "active": False, "retired": "2026-12-02", "since": "2026-11-05",
                         "plain": "Buy the cheap side (15-35c) of sports games in the 3 hours before kick-off "
                                  "(history says this loses; kept as a check)"},
-    "follow_move": {"rule": follow_move, "active": True, "since": "2026-11-05",
+    "follow_move": {"rule": follow_move, "active": False, "retired": "2026-12-02", "since": "2026-11-05",
                     "plain": "After a traded 10c+ move in a day, buy the side that went up"},
-    "follow_move_2": {"rule": follow_move_2, "active": True, "since": "2026-11-17",
+    "follow_move_2": {"rule": follow_move_2, "active": False, "retired": "2026-12-02", "since": "2026-11-17",
                       "plain": "Same as follow_move, restarted on 17 Nov so it is judged on new trades only"},
-    "follow_move_crypto": {"rule": follow_move_crypto, "active": True, "since": "2026-11-17",
+    "follow_move_crypto": {"rule": follow_move_crypto, "active": False, "retired": "2026-12-02", "since": "2026-11-17",
                            "plain": "follow_move, Bitcoin, Ethereum, Solana, XRP and Dogecoin markets only (from 17 Nov)"},
-    "follow_move_cheap": {"rule": follow_move_cheap, "active": True, "since": "2026-11-17",
+    "follow_move_cheap": {"rule": follow_move_cheap, "active": False, "retired": "2026-12-02", "since": "2026-11-17",
                           "plain": "follow_move, only when the side that went up costs 50c or less (from 17 Nov)"},
-    "follow_move_big": {"rule": follow_move_big, "active": True, "since": "2026-11-17",
+    "follow_move_big": {"rule": follow_move_big, "active": False, "retired": "2026-12-02", "since": "2026-11-17",
                         "plain": "follow_move, only after a 20c+ move in a day (from 17 Nov)"},
-    "fade_move": {"rule": fade_move, "active": True, "since": "2026-11-05",
+    "fade_move": {"rule": fade_move, "active": False, "retired": "2026-12-02", "since": "2026-11-05",
                   "plain": "After a traded 10c+ move in a day, buy the side that went down"},
     "move_ai": {"rule": None, "active": True, "since": "2026-11-19", "min_settled": AI_MIN_SETTLED,
                 "plain": "After a traded 10c+ move in a day, an AI model reads the news and gives its own chance "
@@ -283,13 +339,28 @@ STRATEGIES: dict[str, dict] = {
     "move_ai_clean": {"rule": None, "active": True, "since": "2026-11-19", "min_settled": AI_MIN_SETTLED,
                       "plain": "Same buys as move_ai, but only when the AI saw no betting or prediction-market odds "
                                "while searching, so the record is its own reading (judged at 150 finished trades)"},
-    "weather_forecast": {"rule": None, "active": True, "since": "2026-11-05",
+    "weather_forecast": {"rule": None, "active": False, "retired": "2026-12-02", "since": "2026-11-05",
                          "plain": "Daily temperature markets, before the day starts: buy No on a range when "
                                   "82 weather-model runs give it 10c+ less chance than the market (or Yes when "
                                   "they give it 10c+ more), with and without allowing for model error; in "
                                   "practice nearly always No against the market favourite"},
     "price_gap": {"rule": None, "active": True, "since": "2026-11-05", "judge": "arbitrage",
                   "plain": "Multi-choice markets whose prices add up to less than $1: buy every choice"},
+    "nothing_happens": {"rule": nothing_happens, "active": True, "since": "2026-12-02",
+                        "plain": "Stand-alone Yes/No questions outside sports and prices (\"Will X say Y?\", \"Will Z "
+                                 "happen by Friday?\"), 1-3 days before the end: buy No at 60-90c (\"nothing ever "
+                                 "happens\": people overpay for Yes)"},
+    "sports_favourite": {"rule": sports_favourite, "active": True, "since": "2026-12-02",
+                         "plain": "Team-against-team sports lines in the 3 hours before kick-off: buy the favourite "
+                                  "at 60-88c (the other side of sports_underdog, which lost 11%)"},
+    "crypto_model": {"rule": None, "active": True, "since": "2026-12-02",
+                     "plain": "Daily Bitcoin, Ethereum, Solana and XRP price ladders (\"above ___ on <day>\", "
+                              "\"price on <day>\"): work out each strike's chance with the options formula from "
+                              "today's price and volatility, and buy the side it rates at least 7c above its price"},
+    "kalshi_check": {"rule": None, "active": True, "since": "2026-12-02",
+                     "plain": "NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a "
+                              "bigger US prediction market) and buy a team on Polymarket when it costs at least 3c "
+                              "less than Kalshi's price for the same team"},
     "coin_flip": {"rule": coin_flip, "active": True, "since": "2026-11-05", "judge": "yardstick",
                   "plain": "Yardstick: random side, random market (should lose a little)"},
 }

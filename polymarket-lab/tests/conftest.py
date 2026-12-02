@@ -4,3 +4,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.append(str(ROOT.parent / "polymarket-shadow"))
+
+import pytest  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def _no_kalshi_unless_asked(monkeypatch):
+    """The fake APIs in most tests know nothing of Kalshi; kalshi_check's own tests switch it back on."""
+    import strategies as S
+    monkeypatch.setitem(S.STRATEGIES["kalshi_check"], "active", False)
+
+
+@pytest.fixture(autouse=True)
+def _no_crypto_model_unless_asked(monkeypatch):
+    """Likewise for crypto_model, which reads Coinbase and Deribit."""
+    import strategies as S
+    monkeypatch.setitem(S.STRATEGIES["crypto_model"], "active", False)

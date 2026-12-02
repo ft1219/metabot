@@ -56,6 +56,8 @@ sys.path.append(str(HERE.parent / "polymarket-shadow"))
 import pmapi  # noqa: E402  (shared read-only API helpers)
 
 import ai_check  # noqa: E402
+import crypto  # noqa: E402
+import kalshi  # noqa: E402
 import report  # noqa: E402
 import strategies as S  # noqa: E402
 import weather  # noqa: E402
@@ -129,6 +131,8 @@ def market_view(m: dict, now: float) -> dict | None:
     ev = (m.get("events") or [{}])[0] or {}
     v["event_id"] = str(ev.get("id") or m["conditionId"])
     v["event_title"] = ev.get("title") or m.get("question")
+    v["event_slug"] = ev.get("slug") or ""
+    v["event_tags"] = frozenset(ev.get("tags") or ())
     v["temp"] = weather.is_temperature_event(v["event_title"])
     v["volume_24h"] = _float(m.get("volume24hr"), 0.0)
     v["min_size"] = _float(m.get("orderMinSize"), 5.0) or 5.0
@@ -279,7 +283,8 @@ def markets_of(events: list[dict]):
         for m in ev.get("markets") or []:
             if not isinstance(m, dict):
                 continue
-            m.setdefault("events", [{"id": ev.get("id"), "title": ev.get("title")}])
+            m.setdefault("events", [{"id": ev.get("id"), "title": ev.get("title"), "slug": ev.get("slug"),
+                                     "tags": [t.get("slug") for t in ev.get("tags") or [] if isinstance(t, dict)]}])
             if ev.get("negRiskAugmented") and m.get("negRiskAugmented") is None:
                 m["negRiskAugmented"] = True
             yield m
@@ -583,6 +588,7 @@ def run(data: Path, now: float | None = None, fetch=pmapi.http_json, seed: int |
     def lap(name: str) -> None:
         timing[name] = round(time.time() - t0 - sum(timing.values()), 1)
 
+    kalshi_games: int | None = None  # games matched on Kalshi this run (None: not looked up)
     waiting: int | None = None  # positions past their end that Polymarket has not settled yet (None: not looked up)
     try:
         closed: dict[str, dict] | None = None
@@ -641,6 +647,24 @@ def run(data: Path, now: float | None = None, fetch=pmapi.http_json, seed: int |
             if cands:
                 picks[name] = cands
         lap("ai_check")
+        if S.STRATEGIES["crypto_model"]["active"]:
+            cp = crypto.picks(views, S._sides, now, fetch, problems)
+            traded = _traded(state, "crypto_model")
+            cp = [p for p in cp if p[0]["event_id"] not in traded]
+            rng.shuffle(cp)
+            picks["crypto_model"] = cp[: S.MAX_NEW_PER_RUN]
+            lap("crypto")
+        if S.STRATEGIES["kalshi_check"]["active"]:
+            try:
+                kp, matched = kalshi.picks(views, S._sides, fetch)
+                traded = _traded(state, "kalshi_check")
+                kp = [p for p in kp if p[0]["event_id"] not in traded]
+                rng.shuffle(kp)
+                picks["kalshi_check"] = kp[: S.MAX_NEW_PER_RUN]
+                kalshi_games = matched
+            except pmapi.ApiError as e:
+                problems.append(f"kalshi: {e}"[:300])
+            lap("kalshi")
         wanted = {v["tokens"][i] for c in picks.values() for v, i, _, _ in c}
         books: dict = {}
         try:
@@ -687,7 +711,7 @@ def run(data: Path, now: float | None = None, fetch=pmapi.http_json, seed: int |
 
     run_row = {"at": int(now), "seconds": round(time.time() - t0, 1), "timing": timing, "markets": len(views),
                "new_trades": len(new), "settled": len(settled), "open": len(state["positions"]),
-               "waiting_on_polymarket": waiting, "problems": problems}
+               "waiting_on_polymarket": waiting, "kalshi_games": kalshi_games, "problems": problems}
     try:
         text, summary = report.build(data, now, state, run_row)
         write_text(data / "report.md", text)

@@ -3,10 +3,17 @@ import math
 import pytest
 
 import lab
+import strategies as S
 import weather as W
 
 NOW = 1_793_000_000.0
 
+
+
+@pytest.fixture(autouse=True)
+def _weather_on(monkeypatch):
+    """weather_forecast was stopped on 2026-12-02 (it failed its verdict); its code is still tested."""
+    monkeypatch.setitem(S.STRATEGIES["weather_forecast"], "active", True)
 
 def test_parse_range():
     assert W.parse_range("16°C") == (15.5, 16.5, "C")

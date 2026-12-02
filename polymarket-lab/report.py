@@ -221,16 +221,31 @@ def build(data: Path, now: float, state: dict | None = None, current: dict | Non
         "| # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |",
         "|---|---|---|---|---|---|---|---|---|",
     ]
-    for i, name in enumerate(order, 1):
+    running = [n for n in order if by_s[n]["active"]]
+    retired = [n for n in order if not by_s[n]["active"]]
+
+    def row(i: int, name: str) -> str:
         st = by_s[name]
         per = f"{st['roi'] * 100:+.1f}%" if st["settled"] else "-"
         won = f"{st['wins']}/{st['settled']}" if st["settled"] else "-"
-        tag = "" if st["active"] else " (stopped)"
-        lines.append(f"| {i} | {name}{tag} | {st['settled']} | {won} | {per} | {_usd(st['pnl'])} | {st['days']} | "
-                     f"{st['open']} | {st['verdict']} |")
+        return (f"| {i} | {name} | {st['settled']} | {won} | {per} | {_usd(st['pnl'])} | {st['days']} | "
+                f"{st['open']} | {st['verdict']} |")
+    for i, name in enumerate(running, 1):
+        lines.append(row(i, name))
     lines += ["", "What each one does:", ""]
-    for name in order:
+    for name in running:
         lines.append(f"- **{name}**: {S.STRATEGIES[name]['plain']}.")
+    stopped: list[str] = []
+    if retired:
+        stopped += ["", "## Stopped strategies (results kept)", "",
+                  "These were judged and failed, so they make no new trades. Their trades still open are settled "
+                  "as their markets finish, so the numbers below can still move a little.", "",
+                  "| # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |",
+                  "|---|---|---|---|---|---|---|---|---|"]
+        for i, name in enumerate(retired, 1):
+            stopped.append(row(i, name))
+        stopped += [""] + [f"- **{n}** (stopped {S.STRATEGIES[n].get('retired', '')}): {S.STRATEGIES[n]['plain']}."
+                         for n in retired]
     lines += [
         "",
         f"Pass rule (fixed in advance): a strategy is judged once, on the first run after {JUDGE_DAYS} days with at least "
@@ -248,7 +263,7 @@ def build(data: Path, now: float, state: dict | None = None, current: dict | Non
         "",
     ]
     days = sorted({_day(r["settled_at"]) for r in settled}, reverse=True)[:DAILY_ROWS]
-    names = [n for n in order if any(r["strategy"] == n for r in settled)]
+    names = [n for n in running if any(r["strategy"] == n for r in settled)]
     if days and names:
         lines.append("| Day | " + " | ".join(names) + " |")
         lines.append("|---|" + "---|" * len(names))
@@ -266,8 +281,8 @@ def build(data: Path, now: float, state: dict | None = None, current: dict | Non
     for t in sorted(trades, key=lambda t: -t["opened_at"]):
         newest.setdefault(t["strategy"], []).append(t)
     recent: list[dict] = []
-    while len(recent) < 12 and any(newest.values()):
-        for name in order:
+    while len(recent) < 12 and any(newest.get(n) for n in running):
+        for name in running:
             if newest.get(name) and len(recent) < 12:
                 recent.append(newest[name].pop(0))
     lines += ["", "## Latest pretend buys (newest of each strategy first)", ""]
@@ -304,6 +319,8 @@ def build(data: Path, now: float, state: dict | None = None, current: dict | Non
         else:
             lines.append(f"{ai['waiting']} more checked markets are waiting for their result. A few dozen results "
                          "say little; read this after 100 or more.")
+
+    lines += stopped
 
     gaps = read_jsonl(data / "gaps" / f"{today}.jsonl")
     lines += ["", "## Price gaps seen today", ""]
