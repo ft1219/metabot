@@ -519,6 +519,79 @@ def price_gap_trades(views: list[dict], events_by_id: dict, state: dict, now: fl
     return trades, sightings
 
 
+def ladder_gap_trades(views: list[dict], state: dict, now: float, fetch=pmapi.http_json) -> list[dict]:
+    """
+    ladder_gap: a locked profit across a coin's two daily ladders for the
+    same day, "Bitcoin above ___ on December 4?" and "Bitcoin price on
+    December 4?", which settle on the same Binance price at the same minute.
+    For a strike K, No on "above K" pays if the price ends at K or below, and
+    Yes on every range from K up pays if it ends at K or above (a price
+    exactly on a range edge counts for the higher range), so one of them
+    always pays $1 and both pay at exactly K. When that set costs less than
+    $1 after fees, the difference is locked in. The mirror set (Yes on
+    "above K" and the ranges below K) is not used: a price of exactly K
+    would pay neither. Prices were 0.5-5c over $1 a set when this was added,
+    so expect few or no trades. Same sizes as price_gap.
+    """
+    pairs: dict[tuple, dict] = {}
+    for v in views:
+        day = crypto.ladder_day(v.get("event_title"))
+        info = crypto.parse_title(v.get("event_title"))
+        if day and info:
+            pairs.setdefault(day, {"above": [], "range": []})[info[1]].append(v)
+    traded = _traded(state, "ladder_gap")
+    out = []
+    for (coin, day), p in pairs.items():
+        ranges = []
+        for v in p["range"]:
+            b = crypto.bounds(v.get("groupItemTitle"), "range")
+            if b is None:
+                break
+            ranges.append((b, v))
+        else:
+            best = None
+            for a in p["above"]:
+                if a["event_id"] in traded:
+                    break
+                k = crypto.bounds(a.get("groupItemTitle"), "above")
+                if k is None or a.get("bestBid") is None:
+                    continue
+                up = [v for (lo, hi), v in ranges if lo >= k[0]]
+                down = [v for (lo, hi), v in ranges if hi <= k[0]]
+                if not up or len(up) + len(down) != len(ranges) or any(v.get("bestAsk") is None for v in up):
+                    continue
+                quote = 1 - _float(a["bestBid"], 0.0) + sum(_float(v["bestAsk"], 1.0) for v in up)
+                if quote <= 1.0 + GAP_NEAR / 2 and (best is None or quote < best[0]):
+                    best = (quote, a, up)
+            if best is None:
+                continue
+            _, a, up = best
+            legs_src = [(a, 1)] + [(v, 0) for v in up]
+            books = pmapi.books([x["tokens"][i] for x, i in legs_src], fetch)
+            asks = [asks_of(books.get(x["tokens"][i])) for x, i in legs_src]
+            min_size = max(x["min_size"] for x, _ in legs_src)
+            k, done = float(min_size), None
+            while True:
+                costs = [fill_shares(b, k, x["fee_rate"], x["fee_exp"]) for b, (x, _) in zip(asks, legs_src)]
+                if any(c is None for c in costs) or sum(costs) > GAP_BUDGET_USD or k - sum(costs) < GAP_MIN_EDGE * k:
+                    break
+                done = (k, sum(costs))
+                k += 1.0
+            if done:
+                k, total = done
+                out.append({
+                    "strategy": "ladder_gap", "opened_at": int(now), "event_id": a["event_id"],
+                    "ends_at": max(x["ends_at"] for x, _ in legs_src),
+                    "title": f"No above {a.get('groupItemTitle')} + every range above, {coin} {day}",
+                    "event": (a.get("event_title") or "")[:140], "sport": None, "hours_left": round(a["hours_left"], 2),
+                    "cost": round(total, 6), "avg_price": round(total / k, 6), "payout_if_won": k,
+                    "legs": [{"condition_id": x["conditionId"], "outcome_index": i,
+                              "outcome": f"{'No' if i else 'Yes'} {x.get('groupItemTitle')}", "shares": k}
+                             for x, i in legs_src],
+                })
+    return out
+
+
 # ---------------------------------------------------------------- run
 
 def load_state(data: Path) -> dict:
@@ -654,6 +727,13 @@ def run(data: Path, now: float | None = None, fetch=pmapi.http_json, seed: int |
             rng.shuffle(cp)
             picks["crypto_model"] = cp[: S.MAX_NEW_PER_RUN]
             lap("crypto")
+        if S.STRATEGIES["crypto_touch"]["active"]:
+            tp = crypto.touch_picks(views, S._sides, now, fetch, problems)
+            traded = _traded(state, "crypto_touch")
+            tp = [p for p in tp if p[0]["event_id"] not in traded]
+            rng.shuffle(tp)
+            picks["crypto_touch"] = tp[: S.MAX_NEW_PER_RUN]
+            lap("touch")
         if S.STRATEGIES["kalshi_check"]["active"]:
             try:
                 kp, matched = kalshi.picks(views, S._sides, fetch)
@@ -686,6 +766,12 @@ def run(data: Path, now: float | None = None, fetch=pmapi.http_json, seed: int |
             except pmapi.ApiError as e:
                 problems.append(f"price_gap: {e}")
             lap("price_gap")
+        if S.STRATEGIES["ladder_gap"]["active"]:
+            try:
+                new.extend(ladder_gap_trades(views, state, now, fetch))
+            except pmapi.ApiError as e:
+                problems.append(f"ladder_gap: {e}")
+            lap("ladder_gap")
     except Exception as e:  # anything unexpected: record it, save what happened, then fail loudly
         crash = e
         problems.append(f"crash: {e!r}"[:300])

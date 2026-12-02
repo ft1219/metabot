@@ -44,7 +44,8 @@ REALIZED_DAYS = 7
 SPOT = "https://api.exchange.coinbase.com/products/{}-USD"
 DERIBIT = "https://www.deribit.com/api/v2/public/get_volatility_index_data"
 
-_TITLE = re.compile(r"^(Bitcoin|Ethereum|Solana|XRP) (above ___|price) on [A-Za-z]+ \d{1,2}\??$")
+_TITLE = re.compile(r"^(Bitcoin|Ethereum|Solana|XRP) (above ___|price) on ([A-Za-z]+ \d{1,2})\??$")
+_TOUCH = re.compile(r"^What price will (Bitcoin|Ethereum|Solana|XRP) hit on ([A-Za-z]+ \d{1,2})\??$")
 
 
 def parse_title(title: str | None):
@@ -53,6 +54,30 @@ def parse_title(title: str | None):
     if not m:
         return None
     return COINS[m.group(1)], "above" if m.group(2).startswith("above") else "range"
+
+
+def ladder_day(title: str | None):
+    """('BTC', 'December 4') for either daily ladder of that coin and day, so the two can be paired; else None."""
+    m = _TITLE.match((title or "").strip())
+    return (COINS[m.group(1)], m.group(3)) if m else None
+
+
+def parse_touch(title: str | None):
+    """'What price will Bitcoin hit on December 1?' -> 'BTC'; None for anything else (weekly and monthly ones too)."""
+    m = _TOUCH.match((title or "").strip())
+    return COINS[m.group(1)] if m else None
+
+
+def touch_level(label: str | None):
+    """'↑ 68,000' -> (68000.0, True); '↓ 60,000' -> (60000.0, False); None if it does not parse."""
+    g = (label or "").strip()
+    up = g.startswith("↑")
+    if not (up or g.startswith("↓")):
+        return None
+    try:
+        return _num(g[1:]), up
+    except ValueError:
+        return None
 
 
 def _num(s: str) -> float:
@@ -92,6 +117,27 @@ def chance(lo: float, hi: float, spot: float, vol: float, years: float) -> float
     """Model chance the price ends above lo and below hi."""
     top = 0.0 if hi == math.inf else p_above(spot, hi, vol, years)
     return max(0.0, min(1.0, p_above(spot, lo, vol, years) - top))
+
+
+def p_touch(spot: float, level: float, vol: float, years: float) -> float:
+    """Chance the price touches `level` before the end (no drift; the reflection rule: twice the chance of ending past it)."""
+    if years <= 0 or vol <= 0:
+        return 0.0
+    z = abs(math.log(level / spot)) / (vol * math.sqrt(years))
+    return min(1.0, 2 * (1 - _phi(z)))
+
+
+def range_so_far(coin: str, start: float, now: float, fetch=pmapi.http_json) -> tuple[float, float] | None:
+    """(lowest, highest) Coinbase price since `start`, from 5-minute candles (at most a day of them)."""
+    a = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(max(start, now - 86400)))
+    b = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(now))
+    rows = fetch(SPOT.format(coin) + f"/candles?granularity=300&start={a}&end={b}", None)
+    try:
+        lows = [float(r[1]) for r in rows]
+        highs = [float(r[2]) for r in rows]
+    except (TypeError, IndexError, ValueError):
+        return None
+    return (min(lows), max(highs)) if lows else None
 
 
 def market_data(coins, now: float, fetch=pmapi.http_json) -> dict[str, tuple[float, float]]:
@@ -153,4 +199,66 @@ def picks(views: list[dict], sides, now: float, fetch=pmapi.http_json, problems:
                     best = (v, i, round(min(MAX_PRICE, p - MARGIN), 4), edge, note)
         if best:
             out.append((best[0], best[1], best[2], best[4]))
+    return out
+
+
+# crypto_touch, added 2026-12-02 (second batch): the daily "What price will
+# Bitcoin hit on December 1?" markets ("↑ 68,000" reach, "↓ 60,000" dip).
+# Each asks whether the price touches a level during that New York day
+# (05:00 to 05:00 UTC). The options formula for touching a level: twice the
+# chance of ending past it, from today's price and volatility. Our check on
+# 212 past days (10 Oct - 1 Dec 2026, half-hourly midpoints, coherent hours
+# only, levels already touched left out): buying where the formula beat the
+# price by 7c or more paid about +15% to +30% per $1, less later in the day
+# (about +5% after 12 hours). Midpoints, not asking prices: the live record
+# decides.
+TOUCH_DAY_HOURS = 24
+
+
+def touch_picks(views: list[dict], sides, now: float, fetch=pmapi.http_json, problems: list | None = None) -> list:
+    """[(view, outcome index, price cap, note)] for crypto_touch, at most one market an event, only during its day."""
+    events: dict[str, list] = {}
+    for v in views:
+        coin = parse_touch(v.get("event_title"))
+        if coin and MIN_HOURS < v["hours_left"] <= TOUCH_DAY_HOURS:
+            events.setdefault(v["event_id"], []).append((v, coin))
+    if not events:
+        return []
+    coins = {c for ms in events.values() for _, c in ms}
+    data = market_data(coins, now, fetch)
+    seen: dict[str, tuple | None] = {}
+    out = []
+    for ms in events.values():
+        best = None
+        for v, coin in ms:
+            lv = touch_level(v.get("groupItemTitle"))
+            if coin not in data or lv is None:
+                continue
+            start = v["ends_at"] - TOUCH_DAY_HOURS * 3600
+            key = f"{coin}-{start}"
+            if key not in seen:
+                try:
+                    seen[key] = range_so_far(coin, start, now, fetch)
+                except pmapi.ApiError:
+                    seen[key] = None
+            lohi = seen[key]
+            if lohi is None:
+                continue
+            level, up = lv
+            if (up and lohi[1] >= level) or (not up and lohi[0] <= level):
+                continue  # already touched: the market knows, nothing to model
+            spot, vol = data[coin]
+            if (up and spot >= level) or (not up and spot <= level):
+                continue
+            p0 = p_touch(spot, level, vol, v["hours_left"] / 8760)
+            for i, ask in sides(v):
+                p = p0 if i == 0 else 1 - p0
+                edge = p - ask
+                if MIN_PRICE <= ask <= MAX_PRICE and edge >= MARGIN - 1e-9 and (best is None or edge > best[3]):
+                    note = {"model_chance": round(p, 4), "spot": spot, "vol": round(vol, 4), "edge": round(edge, 4)}
+                    best = (v, i, round(min(MAX_PRICE, p - MARGIN), 4), edge, note)
+        if best:
+            out.append((best[0], best[1], best[2], best[4]))
+    if problems is not None and coins - set(data):
+        problems.append(f"crypto_touch: no price or volatility for {', '.join(sorted(coins - set(data)))}")
     return out
