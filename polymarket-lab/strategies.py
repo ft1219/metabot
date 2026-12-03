@@ -271,6 +271,17 @@ def nothing_happens(m: dict, rng: random.Random):
     return None
 
 
+# nothing_happens_week (second batch, 2026-12-02): the same rule further
+# out, 3 to 7 days before the end, so it buys different moments (and often
+# different markets) than nothing_happens. Same past check, priced 96, 120
+# and 144 hours before the end: +13% to +15% per $1 (about 240 markets each).
+def nothing_happens_week(m: dict, rng: random.Random):
+    """nothing_happens, 3-7 days before the end."""
+    if not (72 < m["hours_left"] <= 168):
+        return None
+    return nothing_happens(dict(m, hours_left=48.0), rng)
+
+
 # sports_favourite: the other side of sports_underdog. Buying the cheap side
 # (15-35c) of team-against-team lines in the 3 hours before kick-off lost
 # 13-17% per $1 over 4,200 pretend trades in November, much more than the
@@ -357,6 +368,17 @@ STRATEGIES: dict[str, dict] = {
                      "plain": "Daily Bitcoin, Ethereum, Solana and XRP price ladders (\"above ___ on <day>\", "
                               "\"price on <day>\"): work out each strike's chance with the options formula from "
                               "today's price and volatility, and buy the side it rates at least 7c above its price"},
+    "nothing_happens_week": {"rule": nothing_happens_week, "active": True, "since": "2026-12-02",
+                             "plain": "nothing_happens further out: the same Yes/No questions 3-7 days before the "
+                                      "end, buy No at 60-90c"},
+    "crypto_touch": {"rule": None, "active": True, "since": "2026-12-02",
+                     "plain": "Daily \"What price will Bitcoin (Ethereum, Solana, XRP) hit today?\" markets, during "
+                              "the day: work out the chance of touching each level with the options formula and buy "
+                              "the side it rates at least 7c above its price"},
+    "ladder_gap": {"rule": None, "active": True, "since": "2026-12-02", "judge": "arbitrage",
+                   "plain": "A coin's two daily price ladders (\"above ___\" and \"price on\") for the same day: "
+                            "when No on \"above K\" plus Yes on every range from K up costs less than $1, buy the "
+                            "set (one of them always pays)"},
     "kalshi_check": {"rule": None, "active": True, "since": "2026-12-02",
                      "plain": "NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a "
                               "bigger US prediction market) and buy a team on Polymarket when it costs at least 3c "

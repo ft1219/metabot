@@ -20,3 +20,11 @@ def _no_crypto_model_unless_asked(monkeypatch):
     """Likewise for crypto_model, which reads Coinbase and Deribit."""
     import strategies as S
     monkeypatch.setitem(S.STRATEGIES["crypto_model"], "active", False)
+
+
+@pytest.fixture(autouse=True)
+def _no_crypto_touch_or_ladder_unless_asked(monkeypatch):
+    """crypto_touch reads Coinbase too; ladder_gap is tested on its own."""
+    import strategies as S
+    monkeypatch.setitem(S.STRATEGIES["crypto_touch"], "active", False)
+    monkeypatch.setitem(S.STRATEGIES["ladder_gap"], "active", False)

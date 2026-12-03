@@ -199,3 +199,91 @@ def test_crypto_model_without_data_reports_a_problem():
     problems = []
     assert crypto.picks([_ladder("60,000", 0.39, 0.40)], S._sides, NOW, fetch, problems) == []
     assert problems and "BTC" in problems[0]
+
+
+# ---- second batch (2026-12-02): nothing_happens_week, crypto_touch, ladder_gap
+
+def test_nothing_happens_week_is_the_same_rule_further_out():
+    assert S.nothing_happens_week(view(end_h=100, bid=0.20, ask=0.22), RNG) == (1, 0.90)
+    assert S.nothing_happens_week(view(end_h=48, bid=0.20, ask=0.22), RNG) is None  # nothing_happens' window
+    assert S.nothing_happens_week(view(end_h=200, bid=0.20, ask=0.22), RNG) is None
+    assert S.nothing_happens_week(view(end_h=100, bid=0.20, ask=0.22, tags=["sports"]), RNG) is None
+    for name in ("nothing_happens_week", "crypto_touch", "ladder_gap"):
+        assert S.STRATEGIES[name]["since"] == "2026-12-02"
+    assert S.STRATEGIES["ladder_gap"]["judge"] == "arbitrage"
+
+
+def test_touch_titles_levels_and_chance():
+    import crypto
+    assert crypto.parse_touch("What price will Bitcoin hit on December 1?") == "BTC"
+    assert crypto.parse_touch("What price will Bitcoin hit in December?") is None
+    assert crypto.touch_level("↑ 68,000") == (68000.0, True)
+    assert crypto.touch_level("↓ 0.90") == (0.9, False)
+    assert crypto.touch_level("68,000") is None
+    near = crypto.p_touch(60000, 60300, 0.5, 6 / 8760)
+    far = crypto.p_touch(60000, 66000, 0.5, 6 / 8760)
+    assert 0.5 < near <= 1 and far < 0.01
+    # touching is about twice as likely as ending past the level
+    assert crypto.p_touch(60000, 62000, 0.5, 1 / 365) == pytest.approx(
+        2 * crypto.chance(62000, float("inf"), 60000, 0.5, 1 / 365), abs=0.02)
+
+
+def _touch(label, bid, ask, end_h=12):
+    v = view(end_h=end_h, bid=bid, ask=ask, groupItemTitle=label)
+    v["event_title"], v["event_id"] = "What price will Bitcoin hit on December 1?", "touch"
+    return v
+
+
+def _touch_fetch(lo=59000.0, hi=61000.0):
+    base = _crypto_fetch()
+
+    def fetch(url, body):
+        if "/candles" in url:
+            return [[0, lo, hi, 60000, 60000, 1]]
+        return base(url, body)
+    return fetch
+
+
+def test_crypto_touch_buys_against_a_far_level_priced_too_high():
+    import crypto
+    # 66,000 in 12 hours at 50% volatility is far: the formula gives it well under 5%, the market 20c
+    picks = crypto.touch_picks([_touch("↑ 66,000", 0.19, 0.20)], S._sides, NOW, _touch_fetch())
+    assert len(picks) == 1 and picks[0][1] == 1  # buys No
+    # a level already touched today is left alone
+    assert crypto.touch_picks([_touch("↑ 61,000", 0.19, 0.20)], S._sides, NOW, _touch_fetch(hi=61500)) == []
+    # outside the day (more than 24 hours left) nothing is bought
+    assert crypto.touch_picks([_touch("↑ 66,000", 0.19, 0.20, end_h=30)], S._sides, NOW, _touch_fetch()) == []
+
+
+def _ladder_views(above_bid, range_asks):
+    above = view(end_h=30, bid=above_bid, ask=above_bid + 0.01, groupItemTitle="60,000", cid="0xa")
+    above["event_title"], above["event_id"] = "Bitcoin above ___ on December 3?", "ev-above"
+    out = [above]
+    for (label, ask), cid in zip(range_asks, ("0xr1", "0xr2", "0xr3")):
+        r = view(end_h=30, bid=ask - 0.01, ask=ask, groupItemTitle=label, cid=cid)
+        r["event_title"], r["event_id"] = "Bitcoin price on December 3?", "ev-range"
+        out.append(r)
+    return out
+
+
+def _books_fetch(prices):
+    def fetch(url, body):
+        assert url.endswith("/books")
+        return [{"asset_id": b["token_id"], "asks": [{"price": str(prices[b["token_id"]]), "size": "100"}]}
+                for b in body]
+    return fetch
+
+
+def test_ladder_gap_buys_a_locked_set_only_when_it_costs_under_a_dollar():
+    rngs = [("<60,000", 0.50), ("60,000-62,000", 0.30), (">62,000", 0.15)]
+    views = _ladder_views(0.55, rngs)  # No above 60k at 0.45, ranges from 60k up 0.30 + 0.15: 0.90 a set
+    prices = {"0xa-no": 0.45, "0xr2-yes": 0.30, "0xr3-yes": 0.15, "0xa-yes": 0.56, "0xr1-yes": 0.50}
+    trades = lab.ladder_gap_trades(views, {"traded_events": {}}, NOW, _books_fetch(prices))
+    assert len(trades) == 1
+    t = trades[0]
+    assert [leg["outcome_index"] for leg in t["legs"]] == [1, 0, 0]
+    assert t["payout_if_won"] - t["cost"] > 0 and t["cost"] <= lab.GAP_BUDGET_USD
+    # the same set at $1.02 is no trade
+    views = _ladder_views(0.43, rngs)
+    prices["0xa-no"] = 0.57
+    assert lab.ladder_gap_trades(views, {"traded_events": {}}, NOW, _books_fetch(prices)) == []
