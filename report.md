@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-03 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-03 02:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,12 +8,12 @@ Updated 2026-12-03 01:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 57 | 18/57 | +5.8% | +$16.18 | 13 | 8 | too early |
 | 2 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
-| 3 | sports_favourite | 161 | 115/161 | -3.7% | -$29.67 | 2 | 87 | too early |
+| 3 | sports_favourite | 165 | 118/165 | -3.8% | -$31.31 | 2 | 88 | too early |
 | 4 | crypto_model | 3 | 3/3 | +52.7% | +$7.90 | 1 | 1 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | nothing_happens | 0 | - | - | +$0.00 | 0 | 5 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 6359 | 3150/6359 | -4.4% | -$1394.77 | 28 | 255 | yardstick |
+| 8 | coin_flip | 6365 | 3153/6365 | -4.4% | -$1395.50 | 28 | 257 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sports_favourite | crypto_model | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-03 |  |  | +$15.06 |  |  | -$29.41 |
+| 2026-12-03 |  |  | +$13.42 |  |  | -$30.14 |
 | 2026-12-02 | -$8.29 | -$3.29 | -$44.73 | +$7.90 |  | -$88.75 |
 | 2026-12-01 | -$18.68 | -$21.80 |  |  |  | -$14.77 |
 | 2026-11-30 | -$10.93 | -$26.11 |  |  |  | -$26.88 |
@@ -47,14 +47,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-02 move_ai: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
-- 2026-12-03 sports_favourite: Louisville Cardinals vs. Texas Longhorns (W) -> Texas Longhorns at 0.798 ($5.00)
+- 2026-12-03 sports_favourite: Jets vs. Utah: O/U 4.5 -> Over at 0.808 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Ethereum be between $1,600 and $1,700 on December 6? -> No at 0.562 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens: Will Trump say "Safe" or "Safest" during the National Christmas Tree Lighting? -> No at 0.642 ($5.00)
-- 2026-12-03 coin_flip: East Bengal FC vs. Punjab FC: O/U 4.5 -> Under at 0.808 ($5.00)
+- 2026-12-03 coin_flip: Spread: Boise State (-16.5) -> San Diego State at 0.482 ($5.00)
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-03 sports_favourite: Spread: USC Trojans (-10.5) -> USC Trojans at 0.642 ($5.00)
+- 2026-12-03 sports_favourite: Stanford Cardinal vs. Texas A&M Aggies -> Texas A&M Aggies at 0.866 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Bitcoin be above $60,000 on December 2? -> No at 0.732 ($5.00)
 - 2026-12-02 nothing_happens: Will Trump say "China" 5+ times during the TSMC Arizona groundbreaking? -> No at 0.602 ($5.00)
 
