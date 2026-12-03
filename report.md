@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-03 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-03 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,12 +8,12 @@ Updated 2026-12-03 00:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 57 | 18/57 | +5.8% | +$16.18 | 13 | 8 | too early |
 | 2 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
-| 3 | sports_favourite | 155 | 110/155 | -4.4% | -$34.15 | 2 | 85 | too early |
+| 3 | sports_favourite | 161 | 115/161 | -3.7% | -$29.67 | 2 | 87 | too early |
 | 4 | crypto_model | 3 | 3/3 | +52.7% | +$7.90 | 1 | 1 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 6 | nothing_happens | 0 | - | - | +$0.00 | 0 | 4 | too early |
+| 6 | nothing_happens | 0 | - | - | +$0.00 | 0 | 5 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 6354 | 3148/6354 | -4.4% | -$1389.28 | 28 | 252 | yardstick |
+| 8 | coin_flip | 6359 | 3150/6359 | -4.4% | -$1394.77 | 28 | 255 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sports_favourite | crypto_model | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-03 |  |  | +$10.58 |  |  | -$23.92 |
+| 2026-12-03 |  |  | +$15.06 |  |  | -$29.41 |
 | 2026-12-02 | -$8.29 | -$3.29 | -$44.73 | +$7.90 |  | -$88.75 |
 | 2026-12-01 | -$18.68 | -$21.80 |  |  |  | -$14.77 |
 | 2026-11-30 | -$10.93 | -$26.11 |  |  |  | -$26.88 |
@@ -47,16 +47,16 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-02 move_ai: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
-- 2026-12-03 sports_favourite: Lakers vs. Pelicans -> Lakers at 0.769 ($5.00)
+- 2026-12-03 sports_favourite: Louisville Cardinals vs. Texas Longhorns (W) -> Texas Longhorns at 0.798 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Ethereum be between $1,600 and $1,700 on December 6? -> No at 0.562 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-02 nothing_happens: Will Trump say "China" 5+ times during the TSMC Arizona groundbreaking? -> No at 0.602 ($5.00)
-- 2026-12-03 coin_flip: Will Al Ahli Saudi Club win on 2026-12-04? -> No at 0.249 ($5.00)
+- 2026-12-03 nothing_happens: Will Trump say "Safe" or "Safest" during the National Christmas Tree Lighting? -> No at 0.642 ($5.00)
+- 2026-12-03 coin_flip: East Bengal FC vs. Punjab FC: O/U 4.5 -> Under at 0.808 ($5.00)
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-03 sports_favourite: UNC Asheville Bulldogs vs. Lipscomb Bisons -> Lipscomb Bisons at 0.789 ($5.00)
+- 2026-12-03 sports_favourite: Spread: USC Trojans (-10.5) -> USC Trojans at 0.642 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Bitcoin be above $60,000 on December 2? -> No at 0.732 ($5.00)
-- 2026-12-02 nothing_happens: Will Trump say "Xi" or "China" 5+ times during his Reagan National Defense Forum keynote? -> No at 0.602 ($5.00)
+- 2026-12-02 nothing_happens: Will Trump say "China" 5+ times during the TSMC Arizona groundbreaking? -> No at 0.602 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -71,7 +71,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | sure_thing | 5895 | 5462/5895 | -1.1% | -$322.98 | 27 | 51 | FAIL |
+| 1 | sure_thing | 5896 | 5462/5896 | -1.1% | -$327.98 | 27 | 50 | FAIL |
 | 2 | safe_no_week | 2275 | 2151/2275 | -1.3% | -$142.49 | 28 | 269 | FAIL |
 | 3 | follow_move | 1070 | 650/1070 | -4.7% | -$250.04 | 28 | 131 | FAIL |
 | 4 | follow_move_big | 520 | 344/520 | -5.2% | -$134.31 | 16 | 77 | FAIL |
