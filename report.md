@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-03 03:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-03 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-03 03:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 57 | 18/57 | +5.8% | +$16.18 | 13 | 8 | too early |
 | 2 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
-| 3 | sports_favourite | 176 | 127/176 | -3.4% | -$29.84 | 2 | 78 | too early |
+| 3 | sports_favourite | 192 | 137/192 | -4.7% | -$44.67 | 2 | 68 | too early |
 | 4 | crypto_model | 3 | 3/3 | +52.7% | +$7.90 | 1 | 1 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | nothing_happens | 0 | - | - | +$0.00 | 0 | 5 | too early |
-| 7 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 13 | too early |
+| 7 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 14 | too early |
 | 8 | crypto_touch | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6373 | 3159/6373 | -4.4% | -$1383.39 | 28 | 265 | yardstick |
+| 11 | coin_flip | 6383 | 3168/6383 | -4.2% | -$1343.18 | 28 | 263 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sports_favourite | crypto_model | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-03 |  |  | +$14.89 |  |  | -$18.03 |
+| 2026-12-03 |  |  | +$0.06 |  |  | +$22.18 |
 | 2026-12-02 | -$8.29 | -$3.29 | -$44.73 | +$7.90 |  | -$88.75 |
 | 2026-12-01 | -$18.68 | -$21.80 |  |  |  | -$14.77 |
 | 2026-11-30 | -$10.93 | -$26.11 |  |  |  | -$26.88 |
@@ -53,16 +53,16 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-02 move_ai: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
-- 2026-12-03 sports_favourite: Overwatch: Twisted Minds vs ZETA DIVISION (BO5) - OCS World Finals Playoffs -> ZETA DIVISION at 0.622 ($5.00)
+- 2026-12-03 sports_favourite: W15 Gurugram: Parthsarthi Arun Mundhe vs Kamonwan Yodpetch -> Kamonwan Yodpetch at 0.876 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Ethereum be between $1,600 and $1,700 on December 6? -> No at 0.562 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens: Will Trump say "Safe" or "Safest" during the National Christmas Tree Lighting? -> No at 0.642 ($5.00)
-- 2026-12-03 nothing_happens_week: Will Adam Brody be nominated for Best Actor – Television Musical or Comedy at the 84th Golden Globes? -> No at 0.672 ($5.00)
+- 2026-12-03 nothing_happens_week: Will Project Hail Mary be nominated for Best Screenplay – Motion Picture at the 84th Golden Globes? -> No at 0.682 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-03 coin_flip: FK Pardubice vs. SK Slavia Praha: FK Pardubice O/U 0.5 -> Under at 0.402 ($4.02)
+- 2026-12-03 coin_flip: Zcash Up or Down - December 3, 2:45AM-2:50AM ET -> Down at 0.512 ($5.00)
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-03 sports_favourite: Jets vs. Utah: O/U 4.5 -> Over at 0.808 ($5.00)
+- 2026-12-03 sports_favourite: W15 Gurugram: Jennifer Luikham vs Ekaterina Yashina -> Ekaterina Yashina at 0.866 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -77,7 +77,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | sure_thing | 5906 | 5471/5906 | -1.1% | -$329.84 | 27 | 40 | FAIL |
+| 1 | sure_thing | 5909 | 5474/5909 | -1.1% | -$328.84 | 27 | 37 | FAIL |
 | 2 | safe_no_week | 2279 | 2155/2279 | -1.2% | -$141.00 | 28 | 265 | FAIL |
 | 3 | follow_move | 1070 | 650/1070 | -4.7% | -$250.04 | 28 | 131 | FAIL |
 | 4 | follow_move_big | 520 | 344/520 | -5.2% | -$134.31 | 16 | 77 | FAIL |
@@ -103,5 +103,5 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 41 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
