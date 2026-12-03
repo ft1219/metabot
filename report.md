@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-03 09:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-03 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-03 09:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 57 | 18/57 | +5.8% | +$16.18 | 13 | 10 | too early |
 | 2 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
-| 3 | sports_favourite | 239 | 171/239 | -4.1% | -$49.52 | 2 | 65 | too early |
-| 4 | crypto_model | 3 | 3/3 | +52.7% | +$7.90 | 1 | 14 | too early |
+| 3 | sports_favourite | 239 | 171/239 | -4.1% | -$49.52 | 2 | 73 | too early |
+| 4 | crypto_model | 3 | 3/3 | +52.7% | +$7.90 | 1 | 16 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | nothing_happens | 1 | 1/1 | +40.4% | +$2.02 | 1 | 4 | too early |
 | 7 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 16 | too early |
 | 8 | crypto_touch | 0 | - | - | +$0.00 | 0 | 2 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6451 | 3202/6451 | -4.2% | -$1357.15 | 28 | 259 | yardstick |
+| 11 | coin_flip | 6456 | 3205/6456 | -4.2% | -$1352.88 | 28 | 262 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sports_favourite | crypto_model | price_gap | nothing_happens | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-03 |  |  | -$4.80 |  |  | +$2.02 | +$8.21 |
+| 2026-12-03 |  |  | -$4.80 |  |  | +$2.02 | +$12.48 |
 | 2026-12-02 | -$8.29 | -$3.29 | -$44.73 | +$7.90 |  |  | -$88.75 |
 | 2026-12-01 | -$18.68 | -$21.80 |  |  |  |  | -$14.77 |
 | 2026-11-30 | -$10.93 | -$26.11 |  |  |  |  | -$26.88 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-03 move_ai: Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026? -> No at 0.613 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
-- 2026-12-03 sports_favourite: Trnava: Tadeas Paroulek vs Michael Vrbensky -> Michael Vrbensky at 0.642 ($5.00)
-- 2026-12-03 crypto_model: Will the price of Solana be between $60 and $70 on December 6? -> Yes at 0.692 ($5.00)
+- 2026-12-03 sports_favourite: W15 Monastir: Angelica Raggi vs Cindy Langlais -> Angelica Raggi at 0.691 ($5.00)
+- 2026-12-03 crypto_model: Will the price of Bitcoin be above $56,000 on December 4? -> No at 0.722 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens: Will Trump say "Safe" or "Safest" during the National Christmas Tree Lighting? -> No at 0.642 ($5.00)
 - 2026-12-03 nothing_happens_week: Will 38+ ships transit the Bab el-Mandeb Strait on any day week of November 30? -> No at 0.821 ($5.00)
 - 2026-12-03 crypto_touch: Will Ethereum dip to $1,500 on December 3? -> No at 0.782 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-03 coin_flip: V-Varen Nagasaki vs. Shimizu S-Pulse: V-Varen Nagasaki O/U 0.5 -> Under at 0.324 ($5.00)
+- 2026-12-03 coin_flip: Sporting CP vs. CS Marítimo: Sporting CP O/U 1.5 -> Under at 0.259 ($1.71)
 - 2026-12-03 move_ai: Will the price of Bitcoin be above $54,000 on December 5? -> Yes at 0.796 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 
