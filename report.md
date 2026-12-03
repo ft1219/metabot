@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-03 02:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-03 03:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-03 02:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 57 | 18/57 | +5.8% | +$16.18 | 13 | 8 | too early |
 | 2 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
-| 3 | sports_favourite | 168 | 121/168 | -3.4% | -$28.43 | 2 | 85 | too early |
+| 3 | sports_favourite | 176 | 127/176 | -3.4% | -$29.84 | 2 | 78 | too early |
 | 4 | crypto_model | 3 | 3/3 | +52.7% | +$7.90 | 1 | 1 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | nothing_happens | 0 | - | - | +$0.00 | 0 | 5 | too early |
-| 7 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 8 | too early |
+| 7 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 13 | too early |
 | 8 | crypto_touch | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6370 | 3157/6370 | -4.4% | -$1384.65 | 28 | 260 | yardstick |
+| 11 | coin_flip | 6373 | 3159/6373 | -4.4% | -$1383.39 | 28 | 265 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sports_favourite | crypto_model | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-03 |  |  | +$16.30 |  |  | -$19.29 |
+| 2026-12-03 |  |  | +$14.89 |  |  | -$18.03 |
 | 2026-12-02 | -$8.29 | -$3.29 | -$44.73 | +$7.90 |  | -$88.75 |
 | 2026-12-01 | -$18.68 | -$21.80 |  |  |  | -$14.77 |
 | 2026-11-30 | -$10.93 | -$26.11 |  |  |  | -$26.88 |
@@ -53,16 +53,16 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-02 move_ai: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
-- 2026-12-03 sports_favourite: Jets vs. Utah: O/U 4.5 -> Over at 0.808 ($5.00)
+- 2026-12-03 sports_favourite: Overwatch: Twisted Minds vs ZETA DIVISION (BO5) - OCS World Finals Playoffs -> ZETA DIVISION at 0.622 ($5.00)
 - 2026-12-02 crypto_model: Will the price of Ethereum be between $1,600 and $1,700 on December 6? -> No at 0.562 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens: Will Trump say "Safe" or "Safest" during the National Christmas Tree Lighting? -> No at 0.642 ($5.00)
-- 2026-12-03 nothing_happens_week: Will Youn Yuh-jung be nominated for Best Supporting Actress – Television at the 84th Golden Globes? -> No at 0.881 ($5.00)
+- 2026-12-03 nothing_happens_week: Will Adam Brody be nominated for Best Actor – Television Musical or Comedy at the 84th Golden Globes? -> No at 0.672 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-03 coin_flip: Bitcoin Up or Down - December 3, 4:00AM-8:00AM ET -> Down at 0.512 ($5.00)
+- 2026-12-03 coin_flip: FK Pardubice vs. SK Slavia Praha: FK Pardubice O/U 0.5 -> Under at 0.402 ($4.02)
 - 2026-11-30 move_ai: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
-- 2026-12-03 sports_favourite: Stanford Cardinal vs. Texas A&M Aggies -> Texas A&M Aggies at 0.866 ($5.00)
+- 2026-12-03 sports_favourite: Jets vs. Utah: O/U 4.5 -> Over at 0.808 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -77,15 +77,15 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | sure_thing | 5899 | 5465/5899 | -1.1% | -$326.80 | 27 | 47 | FAIL |
-| 2 | safe_no_week | 2275 | 2151/2275 | -1.3% | -$142.49 | 28 | 269 | FAIL |
+| 1 | sure_thing | 5906 | 5471/5906 | -1.1% | -$329.84 | 27 | 40 | FAIL |
+| 2 | safe_no_week | 2279 | 2155/2279 | -1.2% | -$141.00 | 28 | 265 | FAIL |
 | 3 | follow_move | 1070 | 650/1070 | -4.7% | -$250.04 | 28 | 131 | FAIL |
 | 4 | follow_move_big | 520 | 344/520 | -5.2% | -$134.31 | 16 | 77 | FAIL |
 | 5 | follow_move_2 | 639 | 381/639 | -8.3% | -$266.01 | 17 | 128 | FAIL |
 | 6 | fade_move | 1187 | 382/1187 | -10.9% | -$644.03 | 28 | 152 | FAIL |
 | 7 | sports_underdog | 4480 | 1081/4480 | -10.9% | -$2433.94 | 25 | 8 | FAIL |
 | 8 | follow_move_crypto | 200 | 111/200 | -15.5% | -$155.29 | 16 | 43 | FAIL |
-| 9 | weather_forecast | 1555 | 810/1555 | -19.4% | -$1484.33 | 26 | 75 | FAIL |
+| 9 | weather_forecast | 1557 | 812/1557 | -19.3% | -$1479.77 | 26 | 73 | FAIL |
 | 10 | follow_move_cheap | 374 | 104/374 | -24.6% | -$460.15 | 16 | 93 | FAIL |
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
@@ -103,5 +103,5 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 41 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
