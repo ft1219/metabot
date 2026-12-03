@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-03 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-03 18:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-03 18:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai | 58 | 18/58 | +3.9% | +$11.18 | 14 | 10 | too early |
 | 2 | crypto_model | 11 | 8/11 | -2.8% | -$1.56 | 2 | 22 | too early |
 | 3 | move_ai_clean | 42 | 12/42 | -3.8% | -$7.74 | 13 | 7 | too early |
-| 4 | sports_favourite | 299 | 209/299 | -5.7% | -$84.94 | 2 | 100 | too early |
-| 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 6 | nothing_happens | 1 | 1/1 | +40.4% | +$2.02 | 1 | 4 | too early |
-| 7 | crypto_touch | 1 | 0/1 | -100.0% | -$5.00 | 1 | 3 | too early |
+| 4 | sports_favourite | 307 | 214/307 | -5.7% | -$88.14 | 2 | 100 | too early |
+| 5 | crypto_touch | 2 | 0/2 | -100.0% | -$10.00 | 1 | 2 | too early |
+| 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
+| 7 | nothing_happens | 1 | 1/1 | +40.4% | +$2.02 | 1 | 4 | too early |
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 17 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6509 | 3234/6509 | -4.1% | -$1338.38 | 28 | 305 | yardstick |
+| 11 | coin_flip | 6517 | 3235/6517 | -4.2% | -$1368.59 | 28 | 305 | yardstick |
 
 What each one does:
 
@@ -24,9 +24,9 @@ What each one does:
 - **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
+- **crypto_touch**: Daily "What price will Bitcoin (Ethereum, Solana, XRP) hit today?" markets, during the day: work out the chance of touching each level with the options formula and buy the side it rates at least 7c above its price.
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **nothing_happens**: Stand-alone Yes/No questions outside sports and prices ("Will X say Y?", "Will Z happen by Friday?"), 1-3 days before the end: buy No at 60-90c ("nothing ever happens": people overpay for Yes).
-- **crypto_touch**: Daily "What price will Bitcoin (Ethereum, Solana, XRP) hit today?" markets, during the day: work out the chance of touching each level with the options formula and buy the side it rates at least 7c above its price.
 - **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
 - **kalshi_check**: NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a bigger US prediction market) and buy a team on Polymarket when it costs at least 3c less than Kalshi's price for the same team.
@@ -36,9 +36,9 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai | crypto_model | move_ai_clean | sports_favourite | price_gap | nothing_happens | crypto_touch | coin_flip |
+| Day | move_ai | crypto_model | move_ai_clean | sports_favourite | crypto_touch | price_gap | nothing_happens | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | -$5.00 | -$9.46 | -$5.00 | -$40.21 |  | +$2.02 | -$5.00 | +$26.97 |
+| 2026-12-03 | -$5.00 | -$9.46 | -$5.00 | -$43.41 | -$10.00 |  | +$2.02 | -$3.23 |
 | 2026-12-02 | -$8.29 | +$7.90 | -$3.29 | -$44.73 |  |  |  | -$88.75 |
 | 2026-12-01 | -$18.68 |  | -$21.80 |  |  |  |  | -$14.77 |
 | 2026-11-30 | -$10.93 |  | -$26.11 |  |  |  |  | -$26.88 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-03 move_ai: Will the price of Bitcoin be above $48,000 on December 7? -> No at 0.300 ($5.00)
 - 2026-12-03 crypto_model: Will the price of Bitcoin be between $50,000 and $52,000 on December 5? -> Yes at 0.169 ($1.86)
 - 2026-12-03 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 7? -> No at 0.300 ($5.00)
-- 2026-12-03 sports_favourite: M15 San Diego, CA: Lasse Poertner vs Constantinos Djakouris -> Lasse Poertner at 0.750 ($5.00)
+- 2026-12-03 sports_favourite: Spread: AFC Ajax (-1.5) -> AFC Ajax at 0.750 ($5.00)
+- 2026-12-03 crypto_touch: Will Solana dip to $60 on December 3? -> No at 0.584 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens: Will Trump say "Safe" or "Safest" during the National Christmas Tree Lighting? -> No at 0.642 ($5.00)
-- 2026-12-03 crypto_touch: Will Solana dip to $60 on December 3? -> No at 0.584 ($5.00)
 - 2026-12-03 nothing_happens_week: Will 320+ ships transit the Suez Canal week of November 30? -> No at 0.792 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-03 coin_flip: Casertana FC vs. Potenza Calcio: O/U 2.5 -> Over at 0.606 ($5.00)
+- 2026-12-03 coin_flip: Spread: Cavaliers (-3.5) -> Cavaliers at 0.532 ($5.00)
 - 2026-12-03 move_ai: Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026? -> No at 0.613 ($5.00)
 - 2026-12-03 crypto_model: Will the price of XRP be above $0.90 on December 6? -> No at 0.752 ($5.00)
 
@@ -103,5 +103,5 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 128 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
