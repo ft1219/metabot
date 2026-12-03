@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-03 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-03 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-03 06:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 57 | 18/57 | +5.8% | +$16.18 | 13 | 9 | too early |
 | 2 | move_ai_clean | 41 | 12/41 | -1.4% | -$2.74 | 12 | 7 | too early |
-| 3 | sports_favourite | 227 | 161/227 | -4.7% | -$53.79 | 2 | 47 | too early |
-| 4 | crypto_model | 3 | 3/3 | +52.7% | +$7.90 | 1 | 7 | too early |
+| 3 | sports_favourite | 233 | 166/233 | -4.6% | -$53.28 | 2 | 48 | too early |
+| 4 | crypto_model | 3 | 3/3 | +52.7% | +$7.90 | 1 | 9 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | nothing_happens | 0 | - | - | +$0.00 | 0 | 5 | too early |
 | 7 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 16 | too early |
-| 8 | crypto_touch | 0 | - | - | +$0.00 | 0 | 1 | too early |
+| 8 | crypto_touch | 0 | - | - | +$0.00 | 0 | 2 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6433 | 3195/6433 | -4.2% | -$1331.80 | 28 | 245 | yardstick |
+| 11 | coin_flip | 6435 | 3196/6435 | -4.2% | -$1335.50 | 28 | 251 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | move_ai_clean | sports_favourite | crypto_model | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-03 |  |  | -$9.06 |  |  | +$33.56 |
+| 2026-12-03 |  |  | -$8.55 |  |  | +$29.86 |
 | 2026-12-02 | -$8.29 | -$3.29 | -$44.73 | +$7.90 |  | -$88.75 |
 | 2026-12-01 | -$18.68 | -$21.80 |  |  |  | -$14.77 |
 | 2026-11-30 | -$10.93 | -$26.11 |  |  |  | -$26.88 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-03 move_ai: Will the price of Bitcoin be above $54,000 on December 5? -> Yes at 0.796 ($5.00)
 - 2026-12-02 move_ai_clean: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
-- 2026-12-03 sports_favourite: Soma Bay 2: Alexandr Binda vs Peter Makk -> Peter Makk at 0.681 ($5.00)
-- 2026-12-03 crypto_model: Will the price of Solana be between $60 and $70 on December 3? -> Yes at 0.851 ($5.00)
+- 2026-12-03 sports_favourite: Spread: Shanghai Shenhua FC (-1.5) -> PKR Svay Rieng at 0.652 ($5.00)
+- 2026-12-03 crypto_model: Will the price of Solana be between $60 and $70 on December 5? -> Yes at 0.732 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens: Will Trump say "Safe" or "Safest" during the National Christmas Tree Lighting? -> No at 0.642 ($5.00)
 - 2026-12-03 nothing_happens_week: Will 38+ ships transit the Bab el-Mandeb Strait on any day week of November 30? -> No at 0.821 ($5.00)
-- 2026-12-03 crypto_touch: Will Bitcoin reach $59,000 on December 3? -> No at 0.492 ($5.00)
+- 2026-12-03 crypto_touch: Will Ethereum dip to $1,500 on December 3? -> No at 0.782 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-03 coin_flip: Sporting CP vs. CS Marítimo: Draw at halftime? -> No at 0.730 ($5.00)
+- 2026-12-03 coin_flip: US Boulogne Côte d'Opale vs. Pau FC: Pau FC O/U 1.5 -> Over at 0.331 ($1.72)
 - 2026-12-02 move_ai: Will the price of XRP be above $0.90 on December 4? -> No at 0.208 ($5.00)
 - 2026-11-30 move_ai_clean: Will Tesla, Inc. (TSLA) hit (HIGH) $420 Week of November 30 2026? -> Yes at 0.769 ($5.00)
 
@@ -78,14 +78,14 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5923 | 5487/5923 | -1.1% | -$330.73 | 27 | 23 | FAIL |
-| 2 | safe_no_week | 2286 | 2162/2286 | -1.2% | -$138.49 | 28 | 258 | FAIL |
+| 2 | safe_no_week | 2291 | 2166/2291 | -1.2% | -$142.78 | 28 | 253 | FAIL |
 | 3 | follow_move | 1072 | 650/1072 | -4.9% | -$260.04 | 28 | 129 | FAIL |
 | 4 | follow_move_big | 523 | 344/523 | -5.7% | -$149.31 | 17 | 74 | FAIL |
 | 5 | follow_move_2 | 641 | 381/641 | -8.6% | -$276.01 | 17 | 126 | FAIL |
 | 6 | fade_move | 1189 | 384/1189 | -10.7% | -$633.75 | 28 | 150 | FAIL |
 | 7 | sports_underdog | 4481 | 1081/4481 | -10.9% | -$2438.94 | 26 | 7 | FAIL |
 | 8 | follow_move_crypto | 202 | 111/202 | -16.4% | -$165.29 | 17 | 41 | FAIL |
-| 9 | weather_forecast | 1564 | 818/1564 | -19.1% | -$1472.08 | 26 | 66 | FAIL |
+| 9 | weather_forecast | 1570 | 820/1570 | -19.2% | -$1487.26 | 26 | 60 | FAIL |
 | 10 | follow_move_cheap | 375 | 104/375 | -24.8% | -$465.15 | 17 | 92 | FAIL |
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
