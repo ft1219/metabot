@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-04 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-04 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-04 04:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai | 58 | 18/58 | +3.9% | +$11.18 | 14 | 13 | too early |
 | 2 | crypto_model | 11 | 8/11 | -2.8% | -$1.56 | 2 | 23 | too early |
 | 3 | move_ai_clean | 42 | 12/42 | -3.8% | -$7.74 | 13 | 10 | too early |
-| 4 | sports_favourite | 421 | 296/421 | -5.1% | -$106.56 | 3 | 67 | too early |
+| 4 | sports_favourite | 431 | 301/431 | -5.6% | -$121.50 | 3 | 58 | too early |
 | 5 | nothing_happens | 3 | 2/3 | -6.4% | -$0.96 | 2 | 2 | too early |
 | 6 | crypto_touch | 2 | 0/2 | -100.0% | -$10.00 | 1 | 2 | too early |
 | 7 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 17 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6630 | 3292/6630 | -4.1% | -$1356.73 | 29 | 304 | yardstick |
+| 11 | coin_flip | 6635 | 3294/6635 | -4.1% | -$1361.59 | 29 | 307 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | crypto_model | move_ai_clean | sports_favourite | nothing_happens | crypto_touch | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 |  |  |  | -$2.76 | -$5.00 |  |  | -$3.71 |
+| 2026-12-04 |  |  |  | -$17.70 | -$5.00 |  |  | -$8.58 |
 | 2026-12-03 | -$5.00 | -$9.46 | -$5.00 | -$59.07 | +$4.04 | -$10.00 |  | +$12.35 |
 | 2026-12-02 | -$8.29 | +$7.90 | -$3.29 | -$44.73 |  |  |  | -$88.75 |
 | 2026-12-01 | -$18.68 |  | -$21.80 |  |  |  |  | -$14.77 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-04 move_ai: Will the price of XRP be between $0.80 and $0.90 on December 7? -> No at 0.492 ($5.00)
 - 2026-12-04 crypto_model: Will the price of Bitcoin be above $54,000 on December 7? -> No at 0.650 ($5.00)
 - 2026-12-04 move_ai_clean: Will the price of XRP be between $0.80 and $0.90 on December 7? -> No at 0.492 ($5.00)
-- 2026-12-04 sports_favourite: Counter-Strike: Team Falcons vs NIP (BO3) - PGL Major Singapore Stage 3 -> Team Falcons at 0.691 ($5.00)
+- 2026-12-04 sports_favourite: Overwatch: Team Liquid vs VARREL (BO3) - OCS World Finals Playoffs -> Team Liquid at 0.798 ($5.00)
 - 2026-12-03 nothing_happens: Will Trump say "Safe" or "Safest" during the National Christmas Tree Lighting? -> No at 0.642 ($5.00)
 - 2026-12-03 crypto_touch: Will Solana dip to $60 on December 3? -> No at 0.584 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens_week: Will 320+ ships transit the Suez Canal week of November 30? -> No at 0.792 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-04 coin_flip: UFC Fight Night: Levan Chokheli vs. Islam Dulatov (Welterweight, Main Card) -> Levan Chokheli at 0.432 ($5.00)
+- 2026-12-04 coin_flip: XRP Up or Down - December 4, 11:15AM-11:30AM ET -> Down at 0.512 ($5.00)
 - 2026-12-04 move_ai: Will the price of Bitcoin be less than $50,000 on December 5? -> Yes at 0.214 ($5.00)
 - 2026-12-03 crypto_model: Will the price of Bitcoin be between $50,000 and $52,000 on December 5? -> Yes at 0.169 ($1.86)
 
