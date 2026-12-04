@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-04 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-04 22:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-04 22:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | crypto_model | 19 | 15/19 | +14.8% | +$13.68 | 3 | 19 | too early |
 | 2 | move_ai | 64 | 19/64 | +1.7% | +$5.19 | 15 | 12 | too early |
 | 3 | move_ai_clean | 46 | 13/46 | -1.7% | -$3.73 | 14 | 9 | too early |
-| 4 | sports_favourite | 587 | 414/587 | -4.2% | -$124.12 | 3 | 80 | too early |
-| 5 | crypto_touch | 6 | 2/6 | -37.6% | -$11.29 | 2 | 1 | too early |
-| 6 | nothing_happens | 3 | 2/3 | -6.4% | -$0.96 | 2 | 9 | too early |
+| 4 | sports_favourite | 596 | 423/596 | -3.7% | -$111.21 | 3 | 79 | too early |
+| 5 | crypto_touch | 7 | 2/7 | -46.5% | -$16.29 | 2 | 0 | too early |
+| 6 | nothing_happens | 4 | 3/4 | +11.7% | +$2.34 | 2 | 8 | too early |
 | 7 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 20 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6788 | 3369/6788 | -4.1% | -$1381.24 | 29 | 361 | yardstick |
+| 11 | coin_flip | 6794 | 3372/6794 | -4.1% | -$1384.35 | 29 | 363 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | crypto_model | move_ai | move_ai_clean | sports_favourite | crypto_touch | nothing_happens | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | +$15.24 | -$5.99 | +$4.01 | -$20.32 | -$1.29 | -$5.00 |  | -$28.23 |
+| 2026-12-04 | +$15.24 | -$5.99 | +$4.01 | -$7.41 | -$6.29 | -$1.70 |  | -$31.34 |
 | 2026-12-03 | -$9.46 | -$5.00 | -$5.00 | -$59.07 | -$10.00 | +$4.04 |  | +$12.35 |
 | 2026-12-02 | +$7.90 | -$8.29 | -$3.29 | -$44.73 |  |  |  | -$88.75 |
 | 2026-12-01 |  | -$18.68 | -$21.80 |  |  |  |  | -$14.77 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-04 crypto_model: Will the price of XRP be above $0.70 on December 7? -> Yes at 0.841 ($5.00)
 - 2026-12-04 move_ai: Will the price of Ethereum be above $1,500 on December 6? -> No at 0.475 ($5.00)
 - 2026-12-04 move_ai_clean: Will the price of Ethereum be above $1,500 on December 6? -> No at 0.475 ($5.00)
-- 2026-12-04 sports_favourite: South Dakota Coyotes vs. Lindenwood Lions (W) -> South Dakota Coyotes at 0.779 ($5.00)
+- 2026-12-04 sports_favourite: Spread: Club Universitario de Deportes (-1.5) -> CS Huancayo at 0.642 ($5.00)
 - 2026-12-04 crypto_touch: Will Solana dip to $65 on December 4? -> No at 0.422 ($5.00)
 - 2026-12-04 nothing_happens: Will 22+ ships transit the Strait of Hormuz week of November 30? -> No at 0.851 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-04 nothing_happens_week: Will Peter Claffey be nominated for Best Actor – Television Drama at the 84th Golden Globes? -> No at 0.708 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-04 coin_flip: Leeds United FC vs. Ipswich Town FC: O/U 8.5 Total Corners -> Over at 0.616 ($5.00)
+- 2026-12-04 coin_flip: Map Handicap: NAVI (-1.5) vs BB Team (+1.5) -> BB Team at 0.642 ($5.00)
 - 2026-12-04 crypto_model: Will the price of Solana be between $60 and $70 on December 7? -> Yes at 0.622 ($5.00)
 - 2026-12-04 move_ai: Will 185+ ships transit the Bab el-Mandeb Strait week of November 30? -> No at 0.322 ($5.00)
 
@@ -78,7 +78,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5928 | 5492/5928 | -1.1% | -$329.75 | 28 | 18 | FAIL |
-| 2 | safe_no_week | 2425 | 2289/2425 | -1.4% | -$167.64 | 29 | 119 | FAIL |
+| 2 | safe_no_week | 2426 | 2290/2426 | -1.4% | -$167.43 | 29 | 118 | FAIL |
 | 3 | follow_move | 1123 | 674/1123 | -5.2% | -$293.91 | 29 | 78 | FAIL |
 | 4 | follow_move_big | 561 | 363/561 | -7.3% | -$203.77 | 18 | 36 | FAIL |
 | 5 | fade_move | 1246 | 411/1246 | -8.7% | -$540.38 | 29 | 93 | FAIL |
@@ -103,5 +103,5 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (0 with a problem).
+Runs in the last 24 hours: 37 (0 with a problem).
 172 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
