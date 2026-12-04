@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-04 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-04 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-04 06:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai | 58 | 18/58 | +3.9% | +$11.18 | 14 | 14 | too early |
 | 2 | crypto_model | 11 | 8/11 | -2.8% | -$1.56 | 2 | 24 | too early |
 | 3 | move_ai_clean | 42 | 12/42 | -3.8% | -$7.74 | 13 | 11 | too early |
-| 4 | sports_favourite | 448 | 313/448 | -5.6% | -$125.47 | 3 | 50 | too early |
+| 4 | sports_favourite | 456 | 318/456 | -5.9% | -$133.44 | 3 | 44 | too early |
 | 5 | crypto_touch | 4 | 2/4 | -6.5% | -$1.29 | 2 | 2 | too early |
 | 6 | nothing_happens | 3 | 2/3 | -6.4% | -$0.96 | 2 | 8 | too early |
 | 7 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 17 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6646 | 3301/6646 | -4.1% | -$1344.44 | 29 | 312 | yardstick |
+| 11 | coin_flip | 6648 | 3302/6648 | -4.1% | -$1344.48 | 29 | 318 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | crypto_model | move_ai_clean | sports_favourite | crypto_touch | nothing_happens | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 |  |  |  | -$21.67 | +$8.71 | -$5.00 |  | +$8.58 |
+| 2026-12-04 |  |  |  | -$29.64 | +$8.71 | -$5.00 |  | +$8.53 |
 | 2026-12-03 | -$5.00 | -$9.46 | -$5.00 | -$59.07 | -$10.00 | +$4.04 |  | +$12.35 |
 | 2026-12-02 | -$8.29 | +$7.90 | -$3.29 | -$44.73 |  |  |  | -$88.75 |
 | 2026-12-01 | -$18.68 |  | -$21.80 |  |  |  |  | -$14.77 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-04 move_ai: Will the price of Solana be above $65 on December 6? -> No at 0.327 ($5.00)
 - 2026-12-04 crypto_model: Will the price of Ethereum be between $1,500 and $1,600 on December 5? -> Yes at 0.382 ($5.00)
 - 2026-12-04 move_ai_clean: Will the price of Solana be above $65 on December 6? -> No at 0.327 ($5.00)
-- 2026-12-04 sports_favourite: Counter-Strike: Fire Flux Esports vs Passion Academy (BO3) - United21 Playoffs -> Fire Flux Esports at 0.847 ($5.00)
+- 2026-12-04 sports_favourite: Valorant: 雨のち晴れ vs DetonatioN FocusMe (BO3) - VCT Pacific Kickoff: Japan - Qualifier Playoffs -> DetonatioN FocusMe at 0.779 ($5.00)
 - 2026-12-04 crypto_touch: Will Ethereum dip to $1,500 on December 4? -> No at 0.512 ($5.00)
 - 2026-12-04 nothing_happens: Will 36+ ships transit the Bab el-Mandeb Strait on any day week of November 30? -> No at 0.772 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens_week: Will 320+ ships transit the Suez Canal week of November 30? -> No at 0.792 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-04 coin_flip: Ethereum Up or Down - December 4, 12:05PM-12:10PM ET -> Up at 0.512 ($5.00)
+- 2026-12-04 coin_flip: Will Hokkaidō Consadole Sapporo vs. Albirex Niigata end in a draw? -> Yes at 0.317 ($5.00)
 - 2026-12-04 move_ai: Will the price of XRP be between $0.80 and $0.90 on December 7? -> No at 0.492 ($5.00)
 - 2026-12-04 crypto_model: Will the price of Bitcoin be above $54,000 on December 7? -> No at 0.650 ($5.00)
 
@@ -78,15 +78,15 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5925 | 5489/5925 | -1.1% | -$330.37 | 28 | 21 | FAIL |
-| 2 | safe_no_week | 2357 | 2228/2357 | -1.3% | -$147.86 | 29 | 187 | FAIL |
-| 3 | follow_move | 1087 | 655/1087 | -5.5% | -$298.05 | 29 | 114 | FAIL |
+| 2 | safe_no_week | 2361 | 2231/2361 | -1.3% | -$152.01 | 29 | 183 | FAIL |
+| 3 | follow_move | 1088 | 656/1088 | -5.1% | -$279.66 | 29 | 113 | FAIL |
 | 4 | follow_move_big | 534 | 348/534 | -6.6% | -$176.94 | 17 | 63 | FAIL |
-| 5 | follow_move_2 | 656 | 386/656 | -9.6% | -$314.02 | 18 | 111 | FAIL |
-| 6 | fade_move | 1207 | 394/1207 | -9.6% | -$578.68 | 29 | 132 | FAIL |
+| 5 | follow_move_2 | 657 | 387/657 | -9.0% | -$295.63 | 18 | 110 | FAIL |
+| 6 | fade_move | 1208 | 394/1208 | -9.7% | -$583.68 | 29 | 131 | FAIL |
 | 7 | sports_underdog | 4482 | 1081/4482 | -11.0% | -$2443.94 | 26 | 6 | FAIL |
 | 8 | follow_move_crypto | 211 | 115/211 | -17.1% | -$180.75 | 17 | 32 | FAIL |
-| 9 | weather_forecast | 1619 | 850/1619 | -18.8% | -$1501.70 | 27 | 11 | FAIL |
-| 10 | follow_move_cheap | 389 | 109/389 | -24.5% | -$476.95 | 18 | 78 | FAIL |
+| 9 | weather_forecast | 1622 | 851/1622 | -18.8% | -$1507.22 | 27 | 8 | FAIL |
+| 10 | follow_move_cheap | 390 | 110/390 | -23.5% | -$458.56 | 18 | 77 | FAIL |
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **safe_no_week** (stopped 2026-12-02): Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
