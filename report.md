@@ -1,22 +1,22 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-04 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-04 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai | 58 | 18/58 | +3.9% | +$11.18 | 14 | 16 | too early |
-| 2 | crypto_model | 11 | 8/11 | -2.8% | -$1.56 | 2 | 25 | too early |
+| 2 | crypto_model | 11 | 8/11 | -2.8% | -$1.56 | 2 | 26 | too early |
 | 3 | move_ai_clean | 42 | 12/42 | -3.8% | -$7.74 | 13 | 12 | too early |
-| 4 | sports_favourite | 504 | 353/504 | -5.4% | -$136.45 | 3 | 80 | too early |
-| 5 | crypto_touch | 4 | 2/4 | -6.5% | -$1.29 | 2 | 3 | too early |
+| 4 | sports_favourite | 512 | 359/512 | -5.2% | -$133.91 | 3 | 80 | too early |
+| 5 | crypto_touch | 5 | 2/5 | -25.2% | -$6.29 | 2 | 2 | too early |
 | 6 | nothing_happens | 3 | 2/3 | -6.4% | -$0.96 | 2 | 9 | too early |
 | 7 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 17 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6707 | 3328/6707 | -4.1% | -$1376.59 | 29 | 354 | yardstick |
+| 11 | coin_flip | 6709 | 3330/6709 | -4.1% | -$1367.07 | 29 | 360 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai | crypto_model | move_ai_clean | sports_favourite | crypto_touch | nothing_happens | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 |  |  |  | -$32.65 | +$8.71 | -$5.00 |  | -$23.57 |
+| 2026-12-04 |  |  |  | -$30.11 | +$3.71 | -$5.00 |  | -$14.06 |
 | 2026-12-03 | -$5.00 | -$9.46 | -$5.00 | -$59.07 | -$10.00 | +$4.04 |  | +$12.35 |
 | 2026-12-02 | -$8.29 | +$7.90 | -$3.29 | -$44.73 |  |  |  | -$88.75 |
 | 2026-12-01 | -$18.68 |  | -$21.80 |  |  |  |  | -$14.77 |
@@ -52,17 +52,17 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-04 move_ai: S&P 500 (SPX) Up or Down on December 4? -> Up at 0.133 ($5.00)
-- 2026-12-04 crypto_model: Will the price of Bitcoin be above $54,000 on December 8? -> No at 0.722 ($5.00)
+- 2026-12-04 crypto_model: Will the price of Solana be between $60 and $70 on December 7? -> Yes at 0.622 ($5.00)
 - 2026-12-04 move_ai_clean: S&P 500 (SPX) Up or Down on December 4? -> Up at 0.133 ($5.00)
-- 2026-12-04 sports_favourite: ELH: HC Kladno vs. Motor České Budějovice -> HC Kladno at 0.652 ($5.00)
+- 2026-12-04 sports_favourite: Bogota 2: Facundo Mena vs Radu David Turcanu -> Facundo Mena at 0.701 ($5.00)
 - 2026-12-04 crypto_touch: Will Solana dip to $65 on December 4? -> No at 0.422 ($5.00)
 - 2026-12-04 nothing_happens: Will 22+ ships transit the Strait of Hormuz week of November 30? -> No at 0.851 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 nothing_happens_week: Will 320+ ships transit the Suez Canal week of November 30? -> No at 0.792 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-04 coin_flip: Wellington Phoenix FC vs. Adelaide United FC: Draw at halftime? -> No at 0.655 ($5.00)
+- 2026-12-04 coin_flip: Dogecoin Up or Down - December 4, 2:05PM-2:10PM ET -> Up at 0.512 ($5.00)
 - 2026-12-04 move_ai: Will Microsoft Corporation (MSFT) hit (LOW) $450 Week of November 30 2026? -> No at 0.750 ($5.00)
-- 2026-12-04 crypto_model: Will the price of Ethereum be between $1,500 and $1,600 on December 5? -> Yes at 0.382 ($5.00)
+- 2026-12-04 crypto_model: Will the price of Bitcoin be above $54,000 on December 8? -> No at 0.722 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
