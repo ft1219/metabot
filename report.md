@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-05 08:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-05 08:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,7 +8,7 @@ Updated 2026-12-05 08:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | crypto_model | 19 | 15/19 | +14.8% | +$13.68 | 3 | 22 | too early |
 | 2 | move_ai | 66 | 19/66 | -1.5% | -$4.81 | 16 | 12 | too early |
-| 3 | sports_favourite | 687 | 495/687 | -2.1% | -$72.88 | 4 | 45 | too early |
+| 3 | sports_favourite | 690 | 498/690 | -2.0% | -$69.31 | 4 | 50 | too early |
 | 4 | move_ai_clean | 47 | 13/47 | -3.8% | -$8.73 | 15 | 9 | too early |
 | 5 | crypto_touch | 7 | 2/7 | -46.5% | -$16.29 | 2 | 2 | too early |
 | 6 | nothing_happens | 5 | 3/5 | -10.6% | -$2.66 | 3 | 17 | too early |
@@ -16,7 +16,7 @@ Updated 2026-12-05 08:07 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 24 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6886 | 3417/6886 | -4.1% | -$1386.93 | 30 | 383 | yardstick |
+| 11 | coin_flip | 6893 | 3419/6893 | -4.1% | -$1404.19 | 30 | 384 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | crypto_model | move_ai | sports_favourite | move_ai_clean | crypto_touch | nothing_happens | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-05 |  | -$10.00 | +$40.89 | -$5.00 |  | -$5.00 |  | -$15.01 |
+| 2026-12-05 |  | -$10.00 | +$44.46 | -$5.00 |  | -$5.00 |  | -$32.28 |
 | 2026-12-04 | +$15.24 | -$5.99 | -$9.97 | +$4.01 | -$6.29 | -$1.70 |  | -$18.90 |
 | 2026-12-03 | -$9.46 | -$5.00 | -$59.07 | -$5.00 | -$10.00 | +$4.04 |  | +$12.35 |
 | 2026-12-02 | +$7.90 | -$8.29 | -$44.73 | -$3.29 |  |  |  | -$88.75 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-05 crypto_model: Will the price of Bitcoin be less than $50,000 on December 7? -> Yes at 0.856 ($5.00)
 - 2026-12-05 move_ai: Will the price of Bitcoin be less than $52,000 on December 8? -> No at 0.118 ($2.71)
-- 2026-12-05 sports_favourite: Hersonissos 5: Philip Henning vs Alejo Sanchez Quilez -> Philip Henning at 0.691 ($5.00)
+- 2026-12-05 sports_favourite: Games Total: O/U 2.5 -> Under at 0.691 ($5.00)
 - 2026-12-05 move_ai_clean: Will the price of Bitcoin be less than $52,000 on December 8? -> No at 0.118 ($2.71)
 - 2026-12-05 crypto_touch: Will Ethereum dip to $1,300 on December 5? -> No at 0.772 ($5.00)
 - 2026-12-05 nothing_happens: Will The Bear be nominated for Best Television Series – Comedy or Musical at the 84th Golden Globes? -> No at 0.602 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-05 nothing_happens_week: Will Synopsys Q4 Design Automation revenue be above $2.2B? -> No at 0.866 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-05 coin_flip: Dogecoin Up or Down - December 5, 5:40PM-5:45PM ET -> Up at 0.512 ($5.00)
+- 2026-12-05 coin_flip: XRP Up or Down - December 5, 2:15PM-2:20PM ET -> Down at 0.512 ($5.00)
 - 2026-12-05 crypto_model: Will the price of Bitcoin be above $48,000 on December 10? -> No at 0.692 ($5.00)
 - 2026-12-05 move_ai: Will Elon Musk post 65-89 tweets from December 3 to December 5, 2026? -> Yes at 0.091 ($5.00)
 
