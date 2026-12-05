@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-05 03:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-05 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,7 +8,7 @@ Updated 2026-12-05 03:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | crypto_model | 19 | 15/19 | +14.8% | +$13.68 | 3 | 22 | too early |
 | 2 | move_ai | 65 | 19/65 | +0.1% | +$0.19 | 16 | 12 | too early |
-| 3 | sports_favourite | 636 | 454/636 | -3.2% | -$101.98 | 4 | 75 | too early |
+| 3 | sports_favourite | 650 | 466/650 | -2.8% | -$89.76 | 4 | 61 | too early |
 | 4 | move_ai_clean | 47 | 13/47 | -3.8% | -$8.73 | 15 | 8 | too early |
 | 5 | crypto_touch | 7 | 2/7 | -46.5% | -$16.29 | 2 | 0 | too early |
 | 6 | nothing_happens | 5 | 3/5 | -10.6% | -$2.66 | 3 | 7 | too early |
@@ -16,7 +16,7 @@ Updated 2026-12-05 03:27 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 21 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6848 | 3397/6848 | -4.1% | -$1386.59 | 30 | 365 | yardstick |
+| 11 | coin_flip | 6850 | 3397/6850 | -4.1% | -$1396.59 | 30 | 371 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | crypto_model | move_ai | sports_favourite | move_ai_clean | crypto_touch | nothing_happens | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-05 |  | -$5.00 | +$11.79 | -$5.00 |  | -$5.00 |  | -$14.68 |
+| 2026-12-05 |  | -$5.00 | +$24.01 | -$5.00 |  | -$5.00 |  | -$24.68 |
 | 2026-12-04 | +$15.24 | -$5.99 | -$9.97 | +$4.01 | -$6.29 | -$1.70 |  | -$18.90 |
 | 2026-12-03 | -$9.46 | -$5.00 | -$59.07 | -$5.00 | -$10.00 | +$4.04 |  | +$12.35 |
 | 2026-12-02 | +$7.90 | -$8.29 | -$44.73 | -$3.29 |  |  |  | -$88.75 |
@@ -60,7 +60,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-05 nothing_happens_week: Will "NITROUS" first week sales be at least 160k? -> No at 0.802 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-05 coin_flip: Zcash Up or Down - December 5, 7:45AM-8:00AM ET -> Down at 0.512 ($5.00)
+- 2026-12-05 coin_flip: Houston Christian Huskies vs. McNeese State Cowboys -> Houston Christian Huskies at 0.208 ($5.00)
 - 2026-12-05 crypto_model: Will the price of Bitcoin be above $48,000 on December 10? -> No at 0.692 ($5.00)
 - 2026-12-04 move_ai: Will the price of Ethereum be above $1,500 on December 6? -> No at 0.475 ($5.00)
 
@@ -79,10 +79,10 @@ These were judged and failed, so they make no new trades. Their trades still ope
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5928 | 5492/5928 | -1.1% | -$329.75 | 28 | 18 | FAIL |
 | 2 | safe_no_week | 2430 | 2294/2430 | -1.4% | -$166.67 | 30 | 114 | FAIL |
-| 3 | follow_move | 1128 | 677/1128 | -5.3% | -$298.20 | 30 | 73 | FAIL |
-| 4 | follow_move_big | 565 | 365/565 | -7.5% | -$211.45 | 19 | 32 | FAIL |
-| 5 | fade_move | 1251 | 413/1251 | -8.8% | -$550.15 | 30 | 88 | FAIL |
-| 6 | follow_move_2 | 697 | 408/697 | -9.0% | -$314.17 | 19 | 70 | FAIL |
+| 3 | follow_move | 1129 | 678/1129 | -5.3% | -$297.26 | 30 | 72 | FAIL |
+| 4 | follow_move_big | 566 | 366/566 | -7.4% | -$210.50 | 19 | 31 | FAIL |
+| 5 | fade_move | 1252 | 413/1252 | -8.9% | -$555.15 | 30 | 87 | FAIL |
+| 6 | follow_move_2 | 698 | 409/698 | -9.0% | -$313.23 | 19 | 69 | FAIL |
 | 7 | sports_underdog | 4484 | 1081/4484 | -11.0% | -$2453.94 | 27 | 4 | FAIL |
 | 8 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 9 | follow_move_crypto | 219 | 117/219 | -18.9% | -$207.04 | 18 | 24 | FAIL |
