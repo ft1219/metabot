@@ -1,29 +1,29 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-04 23:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-05 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | crypto_model | 19 | 15/19 | +14.8% | +$13.68 | 3 | 20 | too early |
-| 2 | move_ai | 64 | 19/64 | +1.7% | +$5.19 | 15 | 12 | too early |
-| 3 | move_ai_clean | 46 | 13/46 | -1.7% | -$3.73 | 14 | 9 | too early |
-| 4 | sports_favourite | 611 | 434/611 | -3.7% | -$113.77 | 3 | 72 | too early |
+| 2 | move_ai | 65 | 19/65 | +0.1% | +$0.19 | 16 | 11 | too early |
+| 3 | sports_favourite | 621 | 443/621 | -3.4% | -$104.75 | 4 | 70 | too early |
+| 4 | move_ai_clean | 47 | 13/47 | -3.8% | -$8.73 | 15 | 8 | too early |
 | 5 | crypto_touch | 7 | 2/7 | -46.5% | -$16.29 | 2 | 0 | too early |
 | 6 | nothing_happens | 4 | 3/4 | +11.7% | +$2.34 | 2 | 8 | too early |
 | 7 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 20 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6813 | 3381/6813 | -4.1% | -$1371.91 | 29 | 352 | yardstick |
+| 11 | coin_flip | 6827 | 3389/6827 | -4.0% | -$1359.14 | 30 | 346 | yardstick |
 
 What each one does:
 
 - **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
-- **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
+- **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **crypto_touch**: Daily "What price will Bitcoin (Ethereum, Solana, XRP) hit today?" markets, during the day: work out the chance of touching each level with the options formula and buy the side it rates at least 7c above its price.
 - **nothing_happens**: Stand-alone Yes/No questions outside sports and prices ("Will X say Y?", "Will Z happen by Friday?"), 1-3 days before the end: buy No at 60-90c ("nothing ever happens": people overpay for Yes).
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
@@ -36,40 +36,40 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | crypto_model | move_ai | move_ai_clean | sports_favourite | crypto_touch | nothing_happens | price_gap | coin_flip |
+| Day | crypto_model | move_ai | sports_favourite | move_ai_clean | crypto_touch | nothing_happens | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04 | +$15.24 | -$5.99 | +$4.01 | -$9.97 | -$6.29 | -$1.70 |  | -$18.90 |
-| 2026-12-03 | -$9.46 | -$5.00 | -$5.00 | -$59.07 | -$10.00 | +$4.04 |  | +$12.35 |
-| 2026-12-02 | +$7.90 | -$8.29 | -$3.29 | -$44.73 |  |  |  | -$88.75 |
-| 2026-12-01 |  | -$18.68 | -$21.80 |  |  |  |  | -$14.77 |
-| 2026-11-30 |  | -$10.93 | -$26.11 |  |  |  |  | -$26.88 |
-| 2026-11-29 |  | -$8.35 | -$3.35 |  |  |  |  | -$21.49 |
+| 2026-12-05 |  | -$5.00 | +$9.01 | -$5.00 |  |  |  | +$12.78 |
+| 2026-12-04 | +$15.24 | -$5.99 | -$9.97 | +$4.01 | -$6.29 | -$1.70 |  | -$18.90 |
+| 2026-12-03 | -$9.46 | -$5.00 | -$59.07 | -$5.00 | -$10.00 | +$4.04 |  | +$12.35 |
+| 2026-12-02 | +$7.90 | -$8.29 | -$44.73 | -$3.29 |  |  |  | -$88.75 |
+| 2026-12-01 |  | -$18.68 |  | -$21.80 |  |  |  | -$14.77 |
+| 2026-11-30 |  | -$10.93 |  | -$26.11 |  |  |  | -$26.88 |
+| 2026-11-29 |  | -$8.35 |  | -$3.35 |  |  |  | -$21.49 |
 | 2026-11-28 |  | -$5.00 |  |  |  |  |  | -$60.29 |
-| 2026-11-27 |  | +$22.14 | +$27.14 |  |  |  |  | -$42.01 |
-| 2026-11-26 |  | -$15.00 | -$15.00 |  |  |  |  | -$41.54 |
-| 2026-11-25 |  | +$34.67 | +$34.67 |  |  |  |  | -$14.93 |
+| 2026-11-27 |  | +$22.14 |  | +$27.14 |  |  |  | -$42.01 |
+| 2026-11-26 |  | -$15.00 |  | -$15.00 |  |  |  | -$41.54 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-04 crypto_model: Will the price of Bitcoin be above $52,000 on December 9? -> No at 0.766 ($5.00)
 - 2026-12-04 move_ai: Will the price of Ethereum be above $1,500 on December 6? -> No at 0.475 ($5.00)
+- 2026-12-05 sports_favourite: Spurs vs. Mavericks -> Spurs at 0.759 ($5.00)
 - 2026-12-04 move_ai_clean: Will the price of Ethereum be above $1,500 on December 6? -> No at 0.475 ($5.00)
-- 2026-12-04 sports_favourite: Norfolk State Spartans vs. Florida A&M Rattlers -> Norfolk State Spartans at 0.750 ($5.00)
 - 2026-12-04 crypto_touch: Will Solana dip to $65 on December 4? -> No at 0.422 ($5.00)
 - 2026-12-04 nothing_happens: Will 22+ ships transit the Strait of Hormuz week of November 30? -> No at 0.851 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-04 nothing_happens_week: Will Peter Claffey be nominated for Best Actor – Television Drama at the 84th Golden Globes? -> No at 0.708 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-04 coin_flip: Solana Up or Down - December 5, 8:00AM-8:15AM ET -> Up at 0.512 ($5.00)
+- 2026-12-05 coin_flip: CA Osasuna vs. Elche CF: Draw at halftime? -> Yes at 0.452 ($5.00)
 - 2026-12-04 crypto_model: Will the price of XRP be above $0.70 on December 7? -> Yes at 0.841 ($5.00)
 - 2026-12-04 move_ai: Will 185+ ships transit the Bab el-Mandeb Strait week of November 30? -> No at 0.322 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 9 checks, $0.83 of OpenAI credit (limit $1.00 a day). Since the start: 136 checks ($13.49 spent in all); on 77 the AI beat the price by 5c or more and 76 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 34 of the 136 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 108 with a result: AI error 0.267, market price 0.205 (lower is better; always saying 50% scores 0.250); the AI was closer on 39.
-- Checks where it saw no betting odds, 77 with a result: AI error 0.254, market price 0.194 (lower is better; always saying 50% scores 0.250); the AI was closer on 30.
-28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+Today: 1 checks, $0.10 of OpenAI credit (limit $1.00 a day). Since the start: 137 checks ($13.59 spent in all); on 77 the AI beat the price by 5c or more and 76 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 34 of the 137 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+- All checked markets, 113 with a result: AI error 0.263, market price 0.198 (lower is better; always saying 50% scores 0.250); the AI was closer on 40.
+- Checks where it saw no betting odds, 82 with a result: AI error 0.250, market price 0.185 (lower is better; always saying 50% scores 0.250); the AI was closer on 31.
+24 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -78,15 +78,15 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5928 | 5492/5928 | -1.1% | -$329.75 | 28 | 18 | FAIL |
-| 2 | safe_no_week | 2426 | 2290/2426 | -1.4% | -$167.43 | 29 | 118 | FAIL |
-| 3 | follow_move | 1123 | 674/1123 | -5.2% | -$293.91 | 29 | 78 | FAIL |
-| 4 | follow_move_big | 561 | 363/561 | -7.3% | -$203.77 | 18 | 36 | FAIL |
-| 5 | fade_move | 1246 | 411/1246 | -8.7% | -$540.38 | 29 | 93 | FAIL |
-| 6 | follow_move_2 | 692 | 405/692 | -9.0% | -$309.88 | 18 | 75 | FAIL |
+| 2 | safe_no_week | 2430 | 2294/2430 | -1.4% | -$166.67 | 30 | 114 | FAIL |
+| 3 | follow_move | 1127 | 677/1127 | -5.2% | -$293.20 | 30 | 74 | FAIL |
+| 4 | follow_move_big | 564 | 365/564 | -7.3% | -$206.45 | 19 | 33 | FAIL |
+| 5 | fade_move | 1250 | 412/1250 | -8.8% | -$552.59 | 30 | 89 | FAIL |
+| 6 | follow_move_2 | 696 | 408/696 | -8.9% | -$309.17 | 19 | 71 | FAIL |
 | 7 | sports_underdog | 4484 | 1081/4484 | -11.0% | -$2453.94 | 27 | 4 | FAIL |
 | 8 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 9 | follow_move_crypto | 219 | 117/219 | -18.9% | -$207.04 | 18 | 24 | FAIL |
-| 10 | follow_move_cheap | 415 | 120/415 | -21.7% | -$451.23 | 18 | 52 | FAIL |
+| 10 | follow_move_cheap | 418 | 120/418 | -22.3% | -$466.23 | 19 | 49 | FAIL |
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **safe_no_week** (stopped 2026-12-02): Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
