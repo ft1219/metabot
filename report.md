@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-05 22:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-05 23:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,7 +8,7 @@ Updated 2026-12-05 22:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 49 | 15/49 | +6.8% | +$16.24 | 15 | 10 | too early |
 | 2 | move_ai | 69 | 21/69 | +4.5% | +$15.15 | 16 | 13 | too early |
-| 3 | sports_favourite | 827 | 597/827 | -2.2% | -$90.26 | 4 | 81 | too early |
+| 3 | sports_favourite | 845 | 612/845 | -1.8% | -$75.92 | 4 | 71 | too early |
 | 4 | crypto_model | 27 | 17/27 | -8.7% | -$11.27 | 4 | 17 | too early |
 | 5 | crypto_touch | 9 | 2/9 | -58.4% | -$26.29 | 3 | 0 | too early |
 | 6 | nothing_happens | 5 | 3/5 | -10.6% | -$2.66 | 3 | 21 | too early |
@@ -16,7 +16,7 @@ Updated 2026-12-05 22:47 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 0 | too early |
 | 9 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 24 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 7151 | 3552/7151 | -4.0% | -$1414.47 | 30 | 294 | yardstick |
+| 11 | coin_flip | 7160 | 3557/7160 | -4.0% | -$1418.18 | 30 | 293 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | crypto_model | crypto_touch | nothing_happens | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-05 | +$19.97 | +$9.97 | +$23.51 | -$24.95 | -$10.00 | -$5.00 |  | +$0.03 | -$42.56 |
+| 2026-12-05 | +$19.97 | +$9.97 | +$37.85 | -$24.95 | -$10.00 | -$5.00 |  | +$0.03 | -$46.26 |
 | 2026-12-04 | +$4.01 | -$5.99 | -$9.97 | +$15.24 | -$6.29 | -$1.70 |  |  | -$18.90 |
 | 2026-12-03 | -$5.00 | -$5.00 | -$59.07 | -$9.46 | -$10.00 | +$4.04 |  |  | +$12.35 |
 | 2026-12-02 | -$3.29 | -$8.29 | -$44.73 | +$7.90 |  |  |  |  | -$88.75 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-05 move_ai_clean: Will the price of Solana be above $50 on December 7? -> No at 0.194 ($5.00)
 - 2026-12-05 move_ai: Will 4+ ships transit the Strait of Hormuz on any day week of November 30? -> Yes at 0.692 ($5.00)
-- 2026-12-05 sports_favourite: Santa Clara Broncos vs. Grand Canyon Antelopes -> Grand Canyon Antelopes at 0.769 ($5.00)
+- 2026-12-05 sports_favourite: Long Beach State Beach vs. Cal State Fullerton Titans -> Cal State Fullerton Titans at 0.769 ($5.00)
 - 2026-12-05 crypto_model: Will the price of Solana be above $50 on December 7? -> Yes at 0.857 ($5.00)
 - 2026-12-05 crypto_touch: Will Ethereum dip to $1,300 on December 5? -> No at 0.772 ($5.00)
 - 2026-12-05 nothing_happens: Will Jamie Bell be nominated for Best Actor – Limited Series at the 84th Golden Globes? -> No at 0.602 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
 - 2026-12-05 nothing_happens_week: Will Synopsys Q4 Design Automation revenue be above $2.2B? -> No at 0.866 ($5.00)
-- 2026-12-05 coin_flip: CA River Plate vs. CA Independiente: O/U 3.5 -> Under at 0.750 ($5.00)
+- 2026-12-05 coin_flip: Will GKS Piast Gliwice win on 2026-12-06? -> Yes at 0.372 ($5.00)
 - 2026-12-05 move_ai_clean: Will OpenAI have the second highest OpenRouter market share the week of November 30? -> No at 0.142 ($5.00)
 - 2026-12-05 move_ai: Will the price of Solana be above $50 on December 7? -> No at 0.194 ($5.00)
 
