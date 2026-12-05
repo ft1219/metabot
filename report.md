@@ -1,22 +1,22 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-05 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-05 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | crypto_model | 19 | 15/19 | +14.8% | +$13.68 | 3 | 24 | too early |
-| 2 | move_ai | 66 | 19/66 | -1.5% | -$4.81 | 16 | 13 | too early |
-| 3 | sports_favourite | 738 | 528/738 | -2.7% | -$100.84 | 4 | 90 | too early |
-| 4 | move_ai_clean | 47 | 13/47 | -3.8% | -$8.73 | 15 | 10 | too early |
+| 2 | move_ai | 66 | 19/66 | -1.5% | -$4.81 | 16 | 14 | too early |
+| 3 | sports_favourite | 746 | 533/746 | -2.9% | -$108.99 | 4 | 90 | too early |
+| 4 | move_ai_clean | 47 | 13/47 | -3.8% | -$8.73 | 15 | 11 | too early |
 | 5 | crypto_touch | 9 | 2/9 | -58.4% | -$26.29 | 3 | 0 | too early |
-| 6 | nothing_happens | 5 | 3/5 | -10.6% | -$2.66 | 3 | 20 | too early |
+| 6 | nothing_happens | 5 | 3/5 | -10.6% | -$2.66 | 3 | 21 | too early |
 | 7 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 8 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 24 | too early |
 | 9 | ladder_gap | 0 | - | - | +$0.00 | 0 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 6952 | 3451/6952 | -4.0% | -$1395.38 | 30 | 413 | yardstick |
+| 11 | coin_flip | 6973 | 3464/6973 | -4.0% | -$1382.70 | 30 | 400 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | crypto_model | move_ai | sports_favourite | move_ai_clean | crypto_touch | nothing_happens | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-05 |  | -$10.00 | +$12.93 | -$5.00 | -$10.00 | -$5.00 |  | -$23.46 |
+| 2026-12-05 |  | -$10.00 | +$4.78 | -$5.00 | -$10.00 | -$5.00 |  | -$10.79 |
 | 2026-12-04 | +$15.24 | -$5.99 | -$9.97 | +$4.01 | -$6.29 | -$1.70 |  | -$18.90 |
 | 2026-12-03 | -$9.46 | -$5.00 | -$59.07 | -$5.00 | -$10.00 | +$4.04 |  | +$12.35 |
 | 2026-12-02 | +$7.90 | -$8.29 | -$44.73 | -$3.29 |  |  |  | -$88.75 |
@@ -52,24 +52,24 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-05 crypto_model: Will the price of Ethereum be between $1,200 and $1,300 on December 7? -> Yes at 0.266 ($5.00)
-- 2026-12-05 move_ai: Will the price of Ethereum be above $1,400 on December 5? -> No at 0.430 ($5.00)
-- 2026-12-05 sports_favourite: Cornell Big Red vs. Colgate Raiders -> Colgate Raiders at 0.661 ($5.00)
-- 2026-12-05 move_ai_clean: Will the price of Ethereum be above $1,400 on December 5? -> No at 0.430 ($5.00)
+- 2026-12-05 move_ai: Will OpenAI have the second highest OpenRouter market share the week of November 30? -> No at 0.142 ($5.00)
+- 2026-12-05 sports_favourite: Spread: Oklahoma Sooners (-2.5) -> Arizona State Sun Devils at 0.652 ($5.00)
+- 2026-12-05 move_ai_clean: Will OpenAI have the second highest OpenRouter market share the week of November 30? -> No at 0.142 ($5.00)
 - 2026-12-05 crypto_touch: Will Ethereum dip to $1,300 on December 5? -> No at 0.772 ($5.00)
-- 2026-12-05 nothing_happens: Will Steve Martin be nominated for Best Actor – Television Musical or Comedy at the 84th Golden Globes? -> No at 0.662 ($5.00)
+- 2026-12-05 nothing_happens: Will Jamie Bell be nominated for Best Actor – Limited Series at the 84th Golden Globes? -> No at 0.602 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-05 nothing_happens_week: Will Synopsys Q4 Design Automation revenue be above $2.2B? -> No at 0.866 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-05 coin_flip: Ethereum Up or Down - December 5, 8:55PM-9:00PM ET -> Up at 0.512 ($5.00)
+- 2026-12-05 coin_flip: FC Petrolul Ploieşti vs. Universitatea Craiova CS: Both Teams to Score -> No at 0.527 ($5.00)
 - 2026-12-05 crypto_model: Will the price of Ethereum be above $1,300 on December 6? -> No at 0.517 ($5.00)
-- 2026-12-05 move_ai: Will the price of Bitcoin be less than $52,000 on December 8? -> No at 0.118 ($2.71)
+- 2026-12-05 move_ai: Will the price of Ethereum be above $1,400 on December 5? -> No at 0.430 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 6 checks, $0.56 of OpenAI credit (limit $1.00 a day). Since the start: 142 checks ($14.05 spent in all); on 80 the AI beat the price by 5c or more and 79 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 37 of the 142 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 7 checks, $0.68 of OpenAI credit (limit $1.00 a day). Since the start: 143 checks ($14.17 spent in all); on 81 the AI beat the price by 5c or more and 80 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 37 of the 143 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 113 with a result: AI error 0.263, market price 0.198 (lower is better; always saying 50% scores 0.250); the AI was closer on 40.
 - Checks where it saw no betting odds, 82 with a result: AI error 0.250, market price 0.185 (lower is better; always saying 50% scores 0.250); the AI was closer on 31.
-29 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+30 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
