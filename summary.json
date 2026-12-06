@@ -1,123 +1,123 @@
 {
-  "questions": 11,
+  "questions": 18,
   "min_questions_for_a_verdict": 30,
   "model": "openai/gpt-6-sol",
   "predictions_per_setup": 3,
   "note": "Covers only questions where both news sources worked, forecast again with openai/gpt-6-sol; questions that resolved soon after their forecast come first.",
   "setups": {
     "both": {
-      "mean": 17.084216645833866,
-      "median": 17.051845891753345,
-      "mean_brier_binary": 0.174075
+      "mean": 19.04915703779608,
+      "median": 21.030081654318003,
+      "mean_brier_binary": 0.18813333333333335
     },
     "asknews": {
-      "mean": 17.672870544721576,
-      "median": 13.750352374993502,
-      "mean_brier_binary": 0.18675000000000003
+      "mean": 12.399848891701184,
+      "median": 15.778771443128633,
+      "mean_brier_binary": 0.23763333333333336
     },
     "chatgpt": {
-      "mean": 25.844938176527133,
-      "median": 30.209321298999146,
-      "mean_brier_binary": 0.11779999999999999
+      "mean": 19.556300593667185,
+      "median": 32.65437349610731,
+      "mean_brier_binary": 0.15934999999999996
     },
     "both_again": {
-      "mean": 19.53922632370487,
-      "median": 21.412480535284732,
-      "mean_brier_binary": 0.15495
+      "mean": 18.32174238648941,
+      "median": 21.402584553765717,
+      "mean_brier_binary": 0.18603333333333336
     }
   },
   "pairs": {
     "asknews vs both": {
-      "n": 11,
-      "mean": 0.5886538988877091,
-      "median": 0.7553446195104208,
-      "a_better": 7,
-      "b_better": 2,
-      "sign_p": 0.1796875,
-      "sd": 10.76558623999384,
-      "low": -6.552428142366802,
-      "high": 7.72973594014222,
-      "trimmed_mean": 1.199917498696012,
+      "n": 18,
+      "mean": -6.649308146094897,
+      "median": 1.896354761931153,
+      "a_better": 11,
+      "b_better": 5,
+      "sign_p": 0.210113525390625,
+      "sd": 27.858287797969382,
+      "low": -20.44618210944565,
+      "high": 7.147565817255857,
+      "trimmed_mean": -3.1149207028138455,
       "verdict": "too few questions yet"
     },
     "chatgpt vs both": {
-      "n": 11,
-      "mean": 8.760721530693262,
-      "median": 5.201003882116488,
-      "a_better": 6,
-      "b_better": 3,
-      "sign_p": 0.5078125,
-      "sd": 17.904554477983368,
-      "low": -3.1158163176964226,
-      "high": 20.63725937908295,
-      "trimmed_mean": 5.7907803636207165,
+      "n": 18,
+      "mean": 0.5071435558711037,
+      "median": -0.9959251082125178,
+      "a_better": 7,
+      "b_better": 9,
+      "sign_p": 0.803619384765625,
+      "sd": 21.503965123558245,
+      "low": -10.142739117235937,
+      "high": 11.157026228978143,
+      "trimmed_mean": 0.9317104573246583,
       "verdict": "too few questions yet"
     },
     "asknews vs chatgpt": {
-      "n": 11,
-      "mean": -8.172067631805554,
-      "median": -6.714628852932947e-13,
-      "a_better": 3,
-      "b_better": 6,
-      "sign_p": 0.5078125,
-      "sd": 19.617412017344897,
-      "low": -21.18478663567396,
-      "high": 4.840651372062851,
-      "trimmed_mean": -6.059020990358063,
+      "n": 18,
+      "mean": -7.156451701966,
+      "median": -1.4921397450962104e-13,
+      "a_better": 7,
+      "b_better": 9,
+      "sign_p": 0.803619384765625,
+      "sd": 26.548223192889083,
+      "low": -20.304513492392857,
+      "high": 5.991610088460857,
+      "trimmed_mean": -4.846750708188795,
       "verdict": "too few questions yet"
     },
     "both_again vs both": {
-      "n": 11,
-      "mean": 2.4550096778710038,
-      "median": 2.368879778086308,
-      "a_better": 7,
-      "b_better": 2,
-      "sign_p": 0.1796875,
-      "sd": 11.301473414705335,
-      "low": -5.041539701079838,
-      "high": 9.951559056821846,
-      "trimmed_mean": 1.1077372354755333,
+      "n": 18,
+      "mean": -0.7274146513066695,
+      "median": 0.0,
+      "a_better": 8,
+      "b_better": 8,
+      "sign_p": 1.0,
+      "sd": 10.811816814318634,
+      "low": -6.08198902370811,
+      "high": 4.627159721094771,
+      "trimmed_mean": -1.3245897459292966,
       "verdict": "too few questions yet"
     }
   },
   "by_type": {
     "binary": {
-      "n": 4,
-      "both": 23.269757856104153,
-      "asknews": 19.365091195156666,
-      "chatgpt": 40.67907590249369,
-      "both_again": 28.654649417406798
+      "n": 6,
+      "both": 21.07023413282263,
+      "asknews": 3.0063037626023763,
+      "chatgpt": 29.147359878133333,
+      "both_again": 21.4821024802059
     },
     "discrete": {
-      "n": 1,
-      "both": 43.944366580085756,
-      "asknews": 43.944366580085756,
-      "chatgpt": 43.944366580085756,
-      "both_again": 43.944366580085756
+      "n": 3,
+      "both": 39.80965765991211,
+      "asknews": 16.828615221641986,
+      "chatgpt": 18.469196122821245,
+      "both_again": 39.060149978210376
     },
     "multiple_choice": {
-      "n": 3,
-      "both": 2.031006085792605,
-      "asknews": 1.0697095189788068,
-      "chatgpt": 5.3660127076699515,
-      "both_again": 0.64779360094748
+      "n": 5,
+      "both": 4.545170092683547,
+      "asknews": 9.957294008515484,
+      "chatgpt": 5.01732514536041,
+      "both_again": 1.5800930120995955
     },
     "numeric": {
-      "n": 3,
-      "both": 14.936655614097448,
-      "asknews": 23.262572024762832,
-      "chatgpt": 20.51187054290935,
-      "both_again": 18.14171483606606
+      "n": 4,
+      "both": 18.577149610059895,
+      "asknews": 26.221785441875916,
+      "chatgpt": 24.15875933048588,
+      "both_again": 18.95445827011122
     }
   },
   "news_sources_seen": {
-    "both": 50,
-    "asknews": 1,
+    "both": 141,
+    "asknews": 2,
     "chatgpt": 0
   },
   "no_news_share": {
     "asknews only": 0.0,
-    "chatgpt only": 0.0196078431372549
+    "chatgpt only": 0.013986013986013986
   },
   "failed_tries_by_setup": {
     "both": 3,
@@ -125,43 +125,37 @@
     "chatgpt": 3,
     "both_again": 1
   },
-  "edited_after_forecast": 11,
+  "edited_after_forecast": 18,
   "waiting": [
     {
-      "post_id": 46619,
-      "title": "What will be the highest observed water level (ft above MLLW) at NOAA's La Jolla, CA tide gauge (station 9410230) on November 26-27, 2026?",
-      "type": "numeric",
-      "scheduled": "2026-11-28T18:00:00+00:00"
-    },
-    {
-      "post_id": 46618,
-      "title": "How many storms will the UK–Ireland–Netherlands storm-naming group have named by the end of 28 November 2026?",
-      "type": "discrete",
-      "scheduled": "2026-11-28T23:59:00+00:00"
-    },
-    {
-      "post_id": 46622,
-      "title": "What will the first reported revenues after October 2026 be for Snowflake?",
+      "post_id": 46813,
+      "title": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
       "type": "multiple_choice",
-      "scheduled": "2026-12-02T00:00:00+00:00"
+      "scheduled": "2026-12-09T00:00:00+00:00"
     },
     {
-      "post_id": 46623,
-      "title": "What will Salesforce report for GAAP diluted EPS for Q3 FY2027?",
-      "type": "discrete",
-      "scheduled": "2026-12-03T00:00:00+00:00"
-    },
-    {
-      "post_id": 46770,
-      "title": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+      "post_id": 46814,
+      "title": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
       "type": "multiple_choice",
-      "scheduled": "2026-12-03T00:00:00+00:00"
+      "scheduled": "2026-12-10T00:00:00+00:00"
     },
     {
-      "post_id": 46552,
-      "title": "Will Jensen Huang deliver the keynote at Nvidia GTC Washington, D.C. before December 4, 2026?",
+      "post_id": 46843,
+      "title": "Will Kyrgyzstan's CEC have officially registered at least one presidential candidate before 11 December 2026?",
       "type": "binary",
-      "scheduled": "2026-12-04T05:01:00+00:00"
+      "scheduled": "2026-12-10T20:00:00+00:00"
+    },
+    {
+      "post_id": 46832,
+      "title": "What will the high yield be at the U.S. Treasury's 30-year bond reopening auction on December 10, 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-10T22:00:00+00:00"
+    },
+    {
+      "post_id": 46837,
+      "title": "What will the U.S. federal budget deficit for November 2026 be, as reported in the Monthly Treasury Statement (in billions of dollars)?",
+      "type": "numeric",
+      "scheduled": "2026-12-10T23:00:00+00:00"
     },
     {
       "post_id": 46752,
@@ -170,16 +164,376 @@
       "scheduled": "2026-12-11T00:00:00+00:00"
     },
     {
+      "post_id": 46833,
+      "title": "What will the Tehran free-market US dollar sell rate be, in rials, on 10 December 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "post_id": 46838,
+      "title": "What will be the overall bid-to-cover ratio of Spain's Bonos y Obligaciones auction on 10 December 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "post_id": 46839,
+      "title": "What will be the highest report number in the IACR ePrint 2026 archive published before December 11, 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "post_id": 46840,
+      "title": "Will Oracle's 5-year CDS spread be at or above 400 basis points on 10 December 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "post_id": 46841,
+      "title": "How many cumulative confirmed Ebola cases will DR Congo's INSP report for 9 December 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "post_id": 46845,
+      "title": "What percentage of California's area will the U.S. Drought Monitor map released on December 10, 2026 show as abnormally dry or in drought (D0–D4)?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "post_id": 46769,
+      "title": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T00:00:00+00:00"
+    },
+    {
+      "post_id": 46854,
+      "title": "Will the New England Patriots beat the Minnesota Vikings in their Week 14 game on December 10, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T06:00:00+00:00"
+    },
+    {
+      "post_id": 46836,
+      "title": "Will any of SCB's headline November 2026 CPIF or CPIF-XE figures differ from the 4 December flash estimate?",
+      "type": "binary",
+      "scheduled": "2026-12-11T07:30:00+00:00"
+    },
+    {
+      "post_id": 46851,
+      "title": "How many combat clashes will Ukraine's General Staff report for 10 December 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T08:00:00+00:00"
+    },
+    {
+      "post_id": 46867,
+      "title": "What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T09:00:00+00:00"
+    },
+    {
+      "post_id": 46844,
+      "title": "What will Bolivia's official exchange rate (BCB TCO, Bs/USD) be on December 11, 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46848,
+      "title": "What will South Korea's year-over-year export growth be for December 1–10, 2026, as reported by the Korea Customs Service?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46852,
+      "title": "Will Integris Medtech's shares close above ₹540 on their NSE listing day (11 December 2026)?",
+      "type": "binary",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46855,
+      "title": "What will the UKHSA weekly COVID-19 hospital admission rate for England be in the surveillance report published 10 December 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46859,
+      "title": "How many attack drones will Russia launch at Ukraine during the night of 10–11 December 2026, according to Ukraine's Air Force?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46861,
+      "title": "Will President Lee Jae-myung's job approval rating be 42% or higher in Gallup Korea's December 11, 2026 poll?",
+      "type": "binary",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46863,
+      "title": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
+      "type": "multiple_choice",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46871,
+      "title": "What will the IEA's December 2026 Oil Market Report estimate for Russia's November 2026 crude oil production be?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46873,
+      "title": "What will USD1's circulating supply be on December 11, 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46883,
+      "title": "Will Putin say at his December 10, 2026 year-end press conference that he will personally attend the G20 summit in Miami?",
+      "type": "binary",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46804,
+      "title": "How many awards will Grand Theft Auto VI win at The Game Awards 2026?",
+      "type": "multiple_choice",
+      "scheduled": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "post_id": 46882,
+      "title": "What will the Coinbase WLFI/USD price be at 12:00 UTC on December 11, 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T12:15:00+00:00"
+    },
+    {
+      "post_id": 46869,
+      "title": "Will Swara Baby Products close above ₹111 per share on the NSE on December 11, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T14:30:00+00:00"
+    },
+    {
+      "post_id": 46887,
+      "title": "What will cumulative flu vaccine uptake among adults aged 65 and over in England be in UKHSA's report published on 10 December 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T17:00:00+00:00"
+    },
+    {
+      "post_id": 46847,
+      "title": "What will Brazil's IPCA month-on-month inflation be for November 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T18:00:00+00:00"
+    },
+    {
+      "post_id": 46853,
+      "title": "What will the daily international sunspot number be for 10 December 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T18:00:00+00:00"
+    },
+    {
+      "post_id": 46856,
+      "title": "How many earthquakes of magnitude 2.0 or greater will the USGS record within 30 km of the 28 November 2026 Manhattan Beach epicenter during 10 December 2026 (UTC)?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T18:00:00+00:00"
+    },
+    {
+      "post_id": 46880,
+      "title": "Will the bankruptcy court enter an order granting airBaltic's priming motion before December 11, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T21:00:00+00:00"
+    },
+    {
+      "post_id": 46894,
+      "title": "Will the Cleveland Browns have at least four quarterbacks on their 53-man active roster on December 11, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T21:00:00+00:00"
+    },
+    {
+      "post_id": 46850,
+      "title": "Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T22:00:00+00:00"
+    },
+    {
+      "post_id": 46846,
+      "title": "How many of the seven Centre Party MPs who voted against Ulf Kristersson on 30 November 2026 will no longer be listed as Centre Party members in the Riksdag on 11 December 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T23:00:00+00:00"
+    },
+    {
+      "post_id": 46849,
+      "title": "What will SpaceX's (SPCX) closing price be on December 11, 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T23:00:00+00:00"
+    },
+    {
+      "post_id": 46884,
+      "title": "Will the Assemblée nationale adopt the anti-foreign-interference bill at first reading by the end of its sitting of 11 December 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:00:00+00:00"
+    },
+    {
+      "post_id": 46888,
+      "title": "Will US spot bitcoin ETFs record more than $400 million in net outflows on 10 December 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:00:00+00:00"
+    },
+    {
+      "post_id": 46835,
+      "title": "How many cumulative suspected meningitis cases in Gaza since 1 October 2026 will OCHA's most recent situation report published before 12 December 2026 report?",
+      "type": "numeric",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46842,
+      "title": "Will the Houthis claim or be reported to have attacked a Saudi Red Sea port between 10 and 11 December 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46865,
+      "title": "How many orbital launch attempts will lift off worldwide between 00:00 UTC on 10 December and 12:00 UTC on 11 December 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46879,
+      "title": "Will Deshaun Watson have undergone surgery on his injured left knee before December 11, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46881,
+      "title": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46891,
+      "title": "Will Prime Minister Tarique Rahman hold a formal dialogue meeting with Bangladesh Jamaat-e-Islami or the 11-party alliance it leads before 12 December 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46895,
+      "title": "As of December 11, 2026, will NASA report that Voyager 1 is again transmitting science or engineering data?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46897,
+      "title": "Will the United States have officially invited Ukraine to the Miami G20 Leaders' Summit before December 12, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46899,
+      "title": "Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-11T23:59:00+00:00"
+    },
+    {
+      "post_id": 46857,
+      "title": "What will Argentina's riesgo país (JP Morgan EMBI spread) close at on December 11, 2026, according to Rava Bursátil?",
+      "type": "numeric",
+      "scheduled": "2026-12-12T00:00:00+00:00"
+    },
+    {
+      "post_id": 46877,
+      "title": "What will Argentina's dólar blue sell rate be on December 11, 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-12T00:00:00+00:00"
+    },
+    {
+      "post_id": 46890,
+      "title": "Will Cho Hee-dae still be exercising the duties of Chief Justice of South Korea as of December 11, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-12T00:00:00+00:00"
+    },
+    {
+      "post_id": 46889,
+      "title": "Will at least 10 of Quebec's 127 MNAs have taken the oath of allegiance to King Charles III by December 11, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-12T04:59:00+00:00"
+    },
+    {
+      "post_id": 46898,
+      "title": "Which chambers will have passed the FY2027 NDAA compromise by December 11, 2026?",
+      "type": "multiple_choice",
+      "scheduled": "2026-12-12T04:59:00+00:00"
+    },
+    {
+      "post_id": 46900,
+      "title": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
+      "type": "multiple_choice",
+      "scheduled": "2026-12-12T04:59:00+00:00"
+    },
+    {
+      "post_id": 46834,
+      "title": "How many Russian attacks will Ukraine's General Staff report in total in the Kostiantynivka sector for 10–11 December 2026?",
+      "type": "discrete",
+      "scheduled": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "post_id": 46875,
+      "title": "Will Norse Atlantic ASA's (OSE: NORSE) closing share price on 11 December 2026 be at or above NOK 0.020?",
+      "type": "binary",
+      "scheduled": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "post_id": 46886,
+      "title": "How many companies will be removed from the Nasdaq-100 Index in the December 2026 annual reconstitution?",
+      "type": "discrete",
+      "scheduled": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "post_id": 46892,
+      "title": "What will the LBMA Gold Price PM be on Friday, December 11, 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "post_id": 46896,
+      "title": "What will Bitcoin's USD price be at the close of December 11, 2026 (UTC)?",
+      "type": "numeric",
+      "scheduled": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "post_id": 46803,
+      "title": "Who will win the 2026 NBA Cup?",
+      "type": "multiple_choice",
+      "scheduled": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "post_id": 46901,
+      "title": "Will the Constitutional Court of Korea publicly designate a lead justice (주심 재판관) for the impeachment of Supreme Court Chief Justice Cho Hee-dae by December 12, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-12T15:00:00+00:00"
+    },
+    {
+      "post_id": 46902,
+      "title": "Will a federal funding lapse (shutdown) be in effect at 12:00 p.m. EST on December 12, 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "post_id": 46893,
+      "title": "Will Alberto Núñez Feijóo and Santiago Abascal meet in person before 12 December 2026?",
+      "type": "binary",
+      "scheduled": "2026-12-12T22:59:00+00:00"
+    },
+    {
       "post_id": 46624,
       "title": "Will the Belgian State and Engie conclude an agreement for Belgium's acquisition of Engie's nuclear activities before December 14, 2026?",
       "type": "binary",
       "scheduled": "2026-12-14T00:00:00+00:00"
     },
     {
-      "post_id": 46753,
-      "title": "Will the fuel loading of the Palisades Nuclear Generating Station's reactor core be completed before December 16, 2026?",
-      "type": "binary",
-      "scheduled": "2026-12-16T00:00:00+00:00"
+      "post_id": 46815,
+      "title": "What will be AI cloud infrastructure provider Oracle's return on incremental invested capital for Q2 2027?",
+      "type": "numeric",
+      "scheduled": "2026-12-15T00:00:00+00:00"
+    },
+    {
+      "post_id": 46816,
+      "title": "What will be Oracle's free cash flow for the second quarter of fiscal 2027?",
+      "type": "numeric",
+      "scheduled": "2026-12-15T00:00:00+00:00"
     },
     {
       "post_id": 46717,
@@ -194,10 +548,70 @@
       "scheduled": "2026-12-18T00:00:00+00:00"
     },
     {
+      "post_id": 46818,
+      "title": "What will the first reported earnings per share after November 2026 be for Micron?",
+      "type": "multiple_choice",
+      "scheduled": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "post_id": 46913,
+      "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+      "type": "numeric",
+      "scheduled": "2026-12-18T21:00:00+00:00"
+    },
+    {
+      "post_id": 46914,
+      "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 7 - Dec 18 (wider range))",
+      "type": "discrete",
+      "scheduled": "2026-12-18T21:00:00+00:00"
+    },
+    {
+      "post_id": 46916,
+      "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+      "type": "numeric",
+      "scheduled": "2026-12-18T21:00:00+00:00"
+    },
+    {
+      "post_id": 46915,
+      "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+      "type": "numeric",
+      "scheduled": "2026-12-18T21:00:00+00:00"
+    },
+    {
+      "post_id": 46918,
+      "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+      "type": "numeric",
+      "scheduled": "2026-12-18T21:00:00+00:00"
+    },
+    {
+      "post_id": 46917,
+      "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+      "type": "discrete",
+      "scheduled": "2026-12-18T21:00:00+00:00"
+    },
+    {
+      "post_id": 46920,
+      "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 7 - Dec 18)",
+      "type": "numeric",
+      "scheduled": "2026-12-18T21:00:00+00:00"
+    },
+    {
+      "post_id": 46919,
+      "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+      "type": "numeric",
+      "scheduled": "2026-12-18T21:00:00+00:00"
+    },
+    {
       "post_id": 46625,
       "title": "How many trillion dollar companies will there be on December 18, 2026?",
       "type": "multiple_choice",
       "scheduled": "2026-12-19T00:00:00+00:00"
+    },
+    {
+      "post_id": 46819,
+      "title": "What will be the average air quality index in Delhi on December 20, 2026?",
+      "type": "numeric",
+      "scheduled": "2026-12-20T00:00:00+00:00"
     },
     {
       "post_id": 46755,
@@ -206,10 +620,22 @@
       "scheduled": "2026-12-21T00:00:00+00:00"
     },
     {
+      "post_id": 46773,
+      "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+      "type": "binary",
+      "scheduled": "2026-12-21T00:00:00+00:00"
+    },
+    {
       "post_id": 46626,
       "title": "How many votes of no confidence will Thai PM Anutin Charnvirakul receive?",
       "type": "multiple_choice",
       "scheduled": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "post_id": 46817,
+      "title": "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
+      "type": "binary",
+      "scheduled": "2026-12-25T00:00:00+00:00"
     },
     {
       "post_id": 46756,
@@ -222,6 +648,12 @@
       "title": "Who will have the #1 lab rank on Arena AI's overall Text Arena leaderboard on December 27, 2026?",
       "type": "multiple_choice",
       "scheduled": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "post_id": 46820,
+      "title": "How many distinct critical CVEs will Epoch AI report as published in the December 8–21, 2026 time period?",
+      "type": "numeric",
+      "scheduled": "2026-12-28T00:00:00+00:00"
     },
     {
       "post_id": 46758,
@@ -338,6 +770,78 @@
       "scheduled": "2027-01-01T00:00:00+00:00"
     },
     {
+      "post_id": 46761,
+      "title": "What will be the lowest temperature at Summit, Greenland during December 2026?",
+      "type": "numeric",
+      "scheduled": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "post_id": 46762,
+      "title": "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
+      "type": "multiple_choice",
+      "scheduled": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "post_id": 46763,
+      "title": "How many Swiss regions will be classified as \"Very Dry\" or \"Extremely Dry\" according to the Swiss drought platform on January 1, 2027?",
+      "type": "discrete",
+      "scheduled": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "post_id": 46764,
+      "title": "How many US banks will fail in December 2026?",
+      "type": "multiple_choice",
+      "scheduled": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "post_id": 46765,
+      "title": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
+      "type": "binary",
+      "scheduled": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "post_id": 46766,
+      "title": "What will Donald Trump's net approval be on December 31, 2026?",
+      "type": "discrete",
+      "scheduled": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "post_id": 46767,
+      "title": "Will the Sun have a spotless day during December 2026?",
+      "type": "binary",
+      "scheduled": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "post_id": 46768,
+      "title": "Will any North American country have a CDC travel advisory issued in December 2026?",
+      "type": "binary",
+      "scheduled": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "post_id": 46802,
+      "title": "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
+      "type": "binary",
+      "scheduled": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "post_id": 46771,
+      "title": "Will VVD withdraw from the Dutch government before January 1, 2027?",
+      "type": "binary",
+      "scheduled": "2027-01-01T17:00:00+00:00"
+    },
+    {
+      "post_id": 46275,
+      "title": "How many inches of snow will fall in Central Park in December 2026?",
+      "type": "discrete",
+      "scheduled": "2027-01-01T21:00:00+00:00"
+    },
+    {
+      "post_id": 46772,
+      "title": "What will Moderna's closing stock price be on December 31, 2026?",
+      "type": "numeric",
+      "scheduled": "2027-01-02T17:00:00+00:00"
+    },
+    {
       "post_id": 46637,
       "title": "Which epidemiological week will be the onset week for the flu in HHS Region 8 in 2026-27?",
       "type": "multiple_choice",
@@ -356,7 +860,7 @@
       "scheduled": "2027-01-05T00:00:00+00:00"
     }
   ],
-  "updated": "2026-11-29T02:19:14+00:00",
-  "cost_this_run": "AI cost this run: $0.0000 over 0 call(s) (limit $10.00)",
-  "spent_in_total_usd": 4.361
+  "updated": "2026-12-06T02:15:04+00:00",
+  "cost_this_run": "AI cost this run: $1.7716 (OpenAI $1.7716) over 252 call(s) (limit $10.00)",
+  "spent_in_total_usd": 6.1326
 }
