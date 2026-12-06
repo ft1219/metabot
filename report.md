@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-06 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-06 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-06 05:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 49 | 15/49 | +6.8% | +$16.24 | 15 | 12 | too early |
 | 2 | move_ai | 69 | 21/69 | +4.5% | +$15.15 | 16 | 15 | too early |
-| 3 | sports_favourite | 902 | 659/902 | -0.7% | -$32.91 | 5 | 62 | too early |
+| 3 | sports_favourite | 911 | 665/911 | -0.8% | -$38.27 | 5 | 59 | too early |
 | 4 | crypto_model | 27 | 17/27 | -8.7% | -$11.27 | 4 | 18 | too early |
 | 5 | crypto_touch | 9 | 2/9 | -58.4% | -$26.29 | 3 | 1 | too early |
-| 6 | nothing_happens | 5 | 3/5 | -10.6% | -$2.66 | 3 | 22 | too early |
+| 6 | nothing_happens | 5 | 3/5 | -10.6% | -$2.66 | 3 | 23 | too early |
 | 7 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 8 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 0 | too early |
 | 9 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 25 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 7244 | 3594/7244 | -4.1% | -$1484.85 | 31 | 280 | yardstick |
+| 11 | coin_flip | 7248 | 3595/7248 | -4.2% | -$1492.08 | 31 | 284 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | crypto_model | crypto_touch | nothing_happens | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-06 |  |  | +$43.01 |  |  |  |  |  | -$66.67 |
+| 2026-12-06 |  |  | +$37.65 |  |  |  |  |  | -$73.91 |
 | 2026-12-05 | +$19.97 | +$9.97 | +$37.85 | -$24.95 | -$10.00 | -$5.00 |  | +$0.03 | -$46.26 |
 | 2026-12-04 | +$4.01 | -$5.99 | -$9.97 | +$15.24 | -$6.29 | -$1.70 |  |  | -$18.90 |
 | 2026-12-03 | -$5.00 | -$5.00 | -$59.07 | -$9.46 | -$10.00 | +$4.04 |  |  | +$12.35 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-06 move_ai_clean: Will the price of Ethereum be between $1,300 and $1,400 on December 7? -> No at 0.622 ($5.00)
 - 2026-12-06 move_ai: Will the price of Ethereum be between $1,300 and $1,400 on December 7? -> No at 0.622 ($5.00)
-- 2026-12-06 sports_favourite: Valorant: Nongshim RedForce vs VARREL (BO5) - VCT Pacific Kickoff: Korea Closed Qualifier Playoffs -> Nongshim RedForce at 0.701 ($5.00)
+- 2026-12-06 sports_favourite: Counter-Strike: Natus Vincere vs Aurora Gaming (BO3) - PGL Major Singapore Stage 3 -> Natus Vincere at 0.661 ($5.00)
 - 2026-12-06 crypto_model: Will the price of Ethereum be above $1,200 on December 8? -> Yes at 0.846 ($5.00)
 - 2026-12-06 crypto_touch: Will Bitcoin dip to $41,000 on December 6? -> No at 0.722 ($5.00)
-- 2026-12-06 nothing_happens: Will Paweł Pawlikowski be nominated for Best Director at the 84th Golden Globes? -> No at 0.901 ($5.00)
+- 2026-12-06 nothing_happens: Will Emma D’Arcy be nominated for Best Actress – Television Drama at the 84th Golden Globes? -> No at 0.831 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
 - 2026-12-06 nothing_happens_week: NASA shutdown by December 12? -> No at 0.881 ($5.00)
-- 2026-12-06 coin_flip: CD Antofagasta leading at halftime? -> No at 0.602 ($5.00)
+- 2026-12-06 coin_flip: Will Wadi Degla SC win on 2026-12-08? -> No at 0.671 ($5.00)
 - 2026-12-06 move_ai_clean: Will the price of Ethereum be between $1,300 and $1,400 on December 6? -> No at 0.425 ($5.00)
 - 2026-12-06 move_ai: Will the price of Ethereum be between $1,300 and $1,400 on December 6? -> No at 0.425 ($5.00)
 
