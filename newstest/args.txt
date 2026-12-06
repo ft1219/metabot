@@ -1,2 +1,2 @@
 # Options for the next run (lines starting with # are ignored). Pushing a change here starts a run.
-# (none: score newly resolved questions; retry after the past-outcome parse fix, 29 Nov)
+# (none: score newly resolved questions; weekly checkpoint, 6 Dec)
