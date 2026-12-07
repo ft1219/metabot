@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-07 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-07 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-07 16:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 54 | 19/54 | +24.0% | +$63.41 | 17 | 10 | too early |
 | 2 | nothing_happens_week | 13 | 12/13 | +18.8% | +$12.20 | 1 | 20 | too early |
 | 3 | move_ai | 74 | 25/74 | +17.1% | +$62.33 | 18 | 14 | too early |
-| 4 | sports_favourite | 1196 | 877/1196 | -0.8% | -$46.25 | 6 | 74 | too early |
+| 4 | sports_favourite | 1202 | 883/1202 | -0.6% | -$36.34 | 6 | 76 | too early |
 | 5 | crypto_model | 34 | 22/34 | -6.4% | -$10.51 | 5 | 13 | too early |
 | 6 | nothing_happens | 23 | 15/23 | -14.0% | -$16.08 | 4 | 7 | too early |
 | 7 | crypto_touch | 11 | 4/11 | -43.3% | -$23.82 | 4 | 2 | too early |
 | 8 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 9 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 7696 | 3815/7696 | -3.8% | -$1451.25 | 32 | 244 | yardstick |
+| 11 | coin_flip | 7703 | 3819/7703 | -3.8% | -$1449.64 | 32 | 245 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | nothing_happens_week | move_ai | sports_favourite | crypto_model | nothing_happens | crypto_touch | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | -$5.00 | +$12.20 | -$5.00 | -$23.26 |  | -$13.42 | +$2.48 |  |  | -$2.27 |
+| 2026-12-07 | -$5.00 | +$12.20 | -$5.00 | -$13.34 |  | -$13.42 | +$2.48 |  |  | -$0.66 |
 | 2026-12-06 | +$52.17 |  | +$52.17 | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
 | 2026-12-05 | +$19.97 |  | +$9.97 | +$37.85 | -$24.95 | -$5.00 | -$10.00 |  | +$0.03 | -$46.26 |
 | 2026-12-04 | +$4.01 |  | -$5.99 | -$9.97 | +$15.24 | -$1.70 | -$6.29 |  |  | -$18.90 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-07 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 8? -> No at 0.602 ($5.00)
 - 2026-12-07 nothing_happens_week: Will 6+ ships transit the Strait of Hormuz on any day week of December 7? -> No at 0.712 ($5.00)
 - 2026-12-07 move_ai: Will Elon Musk post 340-359 tweets from December 1 to December 8, 2026? -> No at 0.685 ($5.00)
-- 2026-12-07 sports_favourite: La Paz: Luis Carlos Alvarez vs Radu David Turcanu -> Luis Carlos Alvarez at 0.671 ($5.00)
+- 2026-12-07 sports_favourite: Spread: Notts County FC (-1.5) -> Guiseley AFC at 0.632 ($5.00)
 - 2026-12-07 crypto_model: Will the price of Ethereum be above $1,500 on December 7? -> No at 0.725 ($5.00)
 - 2026-12-07 nothing_happens: Will Sally Field be nominated for Best Actress – Limited Series at the 84th Golden Globes? -> No at 0.891 ($5.00)
 - 2026-12-07 crypto_touch: Will Ethereum dip to $1,400 on December 7? -> No at 0.792 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-07 coin_flip: Will Horsham FC win on 2026-12-08? -> No at 0.661 ($5.00)
+- 2026-12-07 coin_flip: XRP Up or Down - December 7, 2:45PM-2:50PM ET -> Down at 0.512 ($5.00)
 - 2026-12-06 move_ai_clean: Will the price of Bitcoin be less than $46,000 on December 10? -> Yes at 0.492 ($5.00)
 - 2026-12-07 nothing_happens_week: Will "Zero A.D.: The Birth of Christ" score at least 65 on the Rotten Tomatoes Tomatometer? -> No at 0.802 ($5.00)
 
