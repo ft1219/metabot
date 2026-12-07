@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-07 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-07 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-07 21:27 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 58 | 22/58 | +27.6% | +$78.26 | 17 | 7 | too early |
 | 2 | move_ai | 78 | 28/78 | +20.1% | +$77.18 | 18 | 11 | too early |
 | 3 | nothing_happens_week | 13 | 12/13 | +18.8% | +$12.20 | 1 | 21 | too early |
-| 4 | sports_favourite | 1249 | 915/1249 | -1.0% | -$60.00 | 6 | 61 | too early |
+| 4 | sports_favourite | 1256 | 920/1256 | -0.9% | -$59.61 | 6 | 62 | too early |
 | 5 | crypto_model | 42 | 27/42 | -9.0% | -$18.30 | 6 | 5 | too early |
 | 6 | nothing_happens | 23 | 15/23 | -14.0% | -$16.08 | 4 | 8 | too early |
 | 7 | crypto_touch | 11 | 4/11 | -43.3% | -$23.82 | 4 | 2 | too early |
 | 8 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 9 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 7764 | 3851/7764 | -3.7% | -$1438.25 | 32 | 232 | yardstick |
+| 11 | coin_flip | 7771 | 3854/7771 | -3.8% | -$1444.60 | 32 | 233 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$37.00 | -$7.80 | -$13.42 | +$2.48 |  |  | +$10.72 |
+| 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$36.61 | -$7.80 | -$13.42 | +$2.48 |  |  | +$4.38 |
 | 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
 | 2026-12-05 | +$19.97 | +$9.97 |  | +$37.85 | -$24.95 | -$5.00 | -$10.00 |  | +$0.03 | -$46.26 |
 | 2026-12-04 | +$4.01 | -$5.99 |  | -$9.97 | +$15.24 | -$1.70 | -$6.29 |  |  | -$18.90 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-07 move_ai_clean: Will the price of Bitcoin be above $42,000 on December 11? -> No at 0.141 ($5.00)
 - 2026-12-07 move_ai: Will the price of Bitcoin be above $42,000 on December 11? -> No at 0.141 ($5.00)
 - 2026-12-07 nothing_happens_week: Will 330+ ships transit the Suez Canal week of December 7? -> No at 0.871 ($5.00)
-- 2026-12-07 sports_favourite: Spread: VCU Rams (-34.5) -> North Carolina Central Eagles at 0.645 ($5.00)
+- 2026-12-07 sports_favourite: Spread: Iowa Hawkeyes (-3.5) -> Indiana Hoosiers at 0.612 ($5.00)
 - 2026-12-07 crypto_model: Will the price of Ethereum be above $1,500 on December 7? -> No at 0.725 ($5.00)
 - 2026-12-07 nothing_happens: Will Warsh say "Volatility" during December Press Conference? -> No at 0.632 ($5.00)
 - 2026-12-07 crypto_touch: Will Ethereum dip to $1,400 on December 7? -> No at 0.792 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-07 coin_flip: WTI Crude Oil Up or Down - December 7, 7:15PM-7:30PM ET -> Down at 0.512 ($5.00)
+- 2026-12-07 coin_flip: XRP Up or Down - December 8, 12:05PM-12:10PM ET -> Up at 0.502 ($5.00)
 - 2026-12-07 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 8? -> No at 0.602 ($5.00)
 - 2026-12-07 move_ai: Will Elon Musk post 340-359 tweets from December 1 to December 8, 2026? -> No at 0.685 ($5.00)
 
@@ -103,5 +103,5 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 35 (0 with a problem).
+Runs in the last 24 hours: 36 (0 with a problem).
 175 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
