@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-07 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-07 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-07 06:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 54 | 19/54 | +24.0% | +$63.41 | 17 | 10 | too early |
 | 2 | move_ai | 74 | 25/74 | +17.1% | +$62.33 | 18 | 13 | too early |
-| 3 | sports_favourite | 1154 | 846/1154 | -0.7% | -$41.71 | 6 | 25 | too early |
+| 3 | sports_favourite | 1157 | 848/1157 | -0.7% | -$42.50 | 6 | 23 | too early |
 | 4 | crypto_model | 34 | 22/34 | -6.4% | -$10.51 | 5 | 12 | too early |
 | 5 | crypto_touch | 11 | 4/11 | -43.3% | -$23.82 | 4 | 1 | too early |
 | 6 | nothing_happens | 5 | 3/5 | -10.6% | -$2.66 | 3 | 25 | too early |
 | 7 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 8 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 0 | too early |
-| 9 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 27 | too early |
+| 9 | nothing_happens_week | 0 | - | - | +$0.00 | 0 | 29 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 7614 | 3772/7614 | -3.9% | -$1469.41 | 32 | 206 | yardstick |
+| 11 | coin_flip | 7619 | 3776/7619 | -3.9% | -$1455.75 | 32 | 209 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | crypto_model | crypto_touch | nothing_happens | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | -$5.00 | -$5.00 | -$18.71 |  | +$2.48 |  |  |  | -$20.43 |
+| 2026-12-07 | -$5.00 | -$5.00 | -$19.50 |  | +$2.48 |  |  |  | -$6.78 |
 | 2026-12-06 | +$52.17 | +$52.17 | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
 | 2026-12-05 | +$19.97 | +$9.97 | +$37.85 | -$24.95 | -$10.00 | -$5.00 |  | +$0.03 | -$46.26 |
 | 2026-12-04 | +$4.01 | -$5.99 | -$9.97 | +$15.24 | -$6.29 | -$1.70 |  |  | -$18.90 |
@@ -53,23 +53,23 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-07 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 8? -> No at 0.602 ($5.00)
 - 2026-12-07 move_ai: Will the price of Ethereum be between $1,400 and $1,500 on December 8? -> No at 0.602 ($5.00)
-- 2026-12-07 sports_favourite: Spread: Sumsel United (-2.5) -> Persiku Kudus at 0.691 ($5.00)
+- 2026-12-07 sports_favourite: Counter-Strike: Fire Flux Esports vs Teletubisie (BO3) - United21 Playoffs -> Teletubisie at 0.622 ($5.00)
 - 2026-12-06 crypto_model: Will the price of Ethereum be between $1,300 and $1,400 on December 8? -> Yes at 0.265 ($5.00)
 - 2026-12-07 crypto_touch: Will Bitcoin dip to $46,000 on December 7? -> No at 0.565 ($5.00)
 - 2026-12-07 nothing_happens: Will Sally Field be nominated for Best Actress – Limited Series at the 84th Golden Globes? -> No at 0.891 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-07 nothing_happens_week: Will 195+ ships transit the Bab el-Mandeb Strait week of December 7? -> No at 0.712 ($5.00)
-- 2026-12-07 coin_flip: Bitcoin Up or Down - December 7, 11:05AM-11:10AM ET -> Down at 0.522 ($5.00)
+- 2026-12-07 nothing_happens_week: Will 195+ ships transit the Panama Canal week of December 7? -> No at 0.622 ($5.00)
+- 2026-12-07 coin_flip: Hyperliquid Up or Down - December 8, 12:20AM-12:25AM ET -> Down at 0.512 ($5.00)
 - 2026-12-06 move_ai_clean: Will the price of Bitcoin be less than $46,000 on December 10? -> Yes at 0.492 ($5.00)
 - 2026-12-06 move_ai: Will the price of Bitcoin be less than $46,000 on December 10? -> Yes at 0.492 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 3 checks, $0.25 of OpenAI credit (limit $1.00 a day). Since the start: 156 checks ($15.42 spent in all); on 88 the AI beat the price by 5c or more and 87 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 41 of the 156 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 4 checks, $0.35 of OpenAI credit (limit $1.00 a day). Since the start: 157 checks ($15.52 spent in all); on 88 the AI beat the price by 5c or more and 87 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 41 of the 157 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 128 with a result: AI error 0.264, market price 0.211 (lower is better; always saying 50% scores 0.250); the AI was closer on 48.
 - Checks where it saw no betting odds, 94 with a result: AI error 0.248, market price 0.203 (lower is better; always saying 50% scores 0.250); the AI was closer on 39.
-28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+29 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
