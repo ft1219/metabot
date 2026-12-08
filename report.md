@@ -1,22 +1,22 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-08 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-08 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 59 | 22/59 | +25.4% | +$73.26 | 18 | 7 | too early |
-| 2 | move_ai | 83 | 30/83 | +16.3% | +$66.70 | 19 | 8 | too early |
+| 1 | move_ai_clean | 61 | 22/61 | +22.1% | +$65.55 | 18 | 5 | too early |
+| 2 | move_ai | 85 | 30/85 | +14.2% | +$58.99 | 19 | 6 | too early |
 | 3 | nothing_happens_week | 20 | 16/20 | +1.4% | +$1.41 | 2 | 15 | too early |
-| 4 | sports_favourite | 1395 | 1009/1395 | -1.9% | -$133.52 | 7 | 74 | too early |
-| 5 | crypto_model | 42 | 27/42 | -9.0% | -$18.30 | 6 | 5 | too early |
+| 4 | sports_favourite | 1401 | 1013/1401 | -1.9% | -$136.24 | 7 | 76 | too early |
+| 5 | crypto_model | 45 | 29/45 | -9.3% | -$20.47 | 7 | 2 | too early |
 | 6 | nothing_happens | 29 | 19/29 | -14.9% | -$21.55 | 5 | 3 | too early |
 | 7 | crypto_touch | 13 | 6/13 | -28.7% | -$18.66 | 5 | 1 | too early |
 | 8 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 9 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 7961 | 3951/7961 | -3.5% | -$1376.45 | 33 | 275 | yardstick |
+| 11 | coin_flip | 7967 | 3956/7967 | -3.5% | -$1362.17 | 33 | 277 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | -$5.00 | -$10.48 | -$10.79 | -$50.00 |  | -$5.47 | +$5.16 |  |  | +$38.39 |
+| 2026-12-08 | -$12.71 | -$18.18 | -$10.79 | -$52.72 | -$2.17 | -$5.47 | +$5.16 |  |  | +$52.67 |
 | 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$7.80 | -$13.42 | +$2.48 |  |  | +$34.14 |
 | 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
 | 2026-12-05 | +$19.97 | +$9.97 |  | +$37.85 | -$24.95 | -$5.00 | -$10.00 |  | +$0.03 | -$46.26 |
@@ -54,22 +54,22 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-08 move_ai_clean: Will S&P 500 (SPY) hit (HIGH) $740 Week of December 7 2026? -> Yes at 0.249 ($5.00)
 - 2026-12-08 move_ai: Democratic 2028 presidential odds 66-68% on December 11? -> No at 0.212 ($5.00)
 - 2026-12-08 nothing_happens_week: Will 38+ ships transit the Bab el-Mandeb Strait on any day week of December 7? -> No at 0.772 ($5.00)
-- 2026-12-08 sports_favourite: Spread: Boreham Wood FC (-2.5) -> Sutton United FC at 0.740 ($5.00)
+- 2026-12-08 sports_favourite: Spread: Harrogate Town AFC (-1.5) -> Woking FC at 0.642 ($5.00)
 - 2026-12-07 crypto_model: Will the price of Ethereum be above $1,500 on December 7? -> No at 0.725 ($5.00)
 - 2026-12-08 nothing_happens: Will "NITROUS" first week sales be at least 160k? -> No at 0.622 ($5.00)
 - 2026-12-08 crypto_touch: Will Bitcoin dip to $44,000 on December 8? -> No at 0.804 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-08 coin_flip: Will the highest temperature in Helsinki be 1°C on December 9? -> Yes at 0.282 ($5.00)
+- 2026-12-08 coin_flip: WTI Crude Oil Up or Down - December 9, 3:00AM-3:15AM ET -> Up at 0.512 ($5.00)
 - 2026-12-07 move_ai_clean: Will the price of Bitcoin be above $42,000 on December 11? -> No at 0.141 ($5.00)
 - 2026-12-08 move_ai: Will S&P 500 (SPY) hit (HIGH) $740 Week of December 7 2026? -> Yes at 0.249 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 6 checks, $0.61 of OpenAI credit (limit $1.00 a day). Since the start: 169 checks ($16.68 spent in all); on 92 the AI beat the price by 5c or more and 91 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 44 of the 169 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 143 with a result: AI error 0.258, market price 0.210 (lower is better; always saying 50% scores 0.250); the AI was closer on 57.
-- Checks where it saw no betting odds, 102 with a result: AI error 0.245, market price 0.206 (lower is better; always saying 50% scores 0.250); the AI was closer on 44.
-26 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+Today: 7 checks, $0.73 of OpenAI credit (limit $1.00 a day). Since the start: 170 checks ($16.80 spent in all); on 92 the AI beat the price by 5c or more and 91 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 44 of the 170 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+- All checked markets, 146 with a result: AI error 0.258, market price 0.209 (lower is better; always saying 50% scores 0.250); the AI was closer on 57.
+- Checks where it saw no betting odds, 105 with a result: AI error 0.245, market price 0.205 (lower is better; always saying 50% scores 0.250); the AI was closer on 44.
+24 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -78,7 +78,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5933 | 5497/5933 | -1.1% | -$328.39 | 31 | 13 | FAIL |
-| 2 | safe_no_week | 2521 | 2375/2521 | -1.6% | -$201.13 | 33 | 23 | FAIL |
+| 2 | safe_no_week | 2524 | 2377/2524 | -1.6% | -$205.95 | 33 | 20 | FAIL |
 | 3 | fade_move | 1314 | 441/1314 | -6.2% | -$407.60 | 33 | 25 | FAIL |
 | 4 | follow_move | 1179 | 700/1179 | -6.3% | -$370.93 | 33 | 22 | FAIL |
 | 5 | follow_move_big | 590 | 376/590 | -8.8% | -$258.42 | 22 | 7 | FAIL |
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 35 (19 with a problem).
+Runs in the last 24 hours: 35 (20 with a problem).
 Latest problem: 5 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 93 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
