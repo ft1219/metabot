@@ -26,23 +26,23 @@
   "wrong_question": 0
  },
  "runs_24h": 36,
- "runs_with_problems_24h": 14,
+ "runs_with_problems_24h": 15,
  "strategies": {
   "coin_flip": {
    "active": true,
    "break_even_rate": 0.5124,
    "days": 33,
    "days_running": 33.6,
-   "open": 279,
-   "open_cost": 1380.78,
-   "p_luck": 0.9979105089733243,
-   "pnl": -1388.82,
-   "roi": -0.03540479773391506,
-   "settled": 7917,
-   "staked": 39226.81,
-   "trades": 8196,
+   "open": 282,
+   "open_cost": 1395.78,
+   "p_luck": 0.9978416435867801,
+   "pnl": -1384.91,
+   "roi": -0.03528283193726003,
+   "settled": 7922,
+   "staked": 39251.81,
+   "trades": 8204,
    "verdict": "yardstick",
-   "wins": 3930
+   "wins": 3933
   },
   "crypto_model": {
    "active": true,
@@ -78,16 +78,16 @@
   },
   "fade_move": {
    "active": false,
-   "break_even_rate": 0.3585,
+   "break_even_rate": 0.3584,
    "days": 33,
    "days_running": 33.6,
-   "open": 37,
-   "open_cost": 185.0,
-   "p_luck": 0.9695176343650701,
-   "pnl": -417.19,
-   "roi": -0.0641592478715397,
-   "settled": 1302,
-   "staked": 6502.48,
+   "open": 36,
+   "open_cost": 180.0,
+   "p_luck": 0.9700855993506161,
+   "pnl": -422.19,
+   "roi": -0.06487829748213307,
+   "settled": 1303,
+   "staked": 6507.48,
    "trades": 1339,
    "verdict": "FAIL",
    "wins": 435
@@ -302,19 +302,19 @@
   },
   "sports_favourite": {
    "active": true,
-   "break_even_rate": 0.7399,
+   "break_even_rate": 0.74,
    "days": 7,
    "days_running": 6.6,
-   "open": 65,
-   "open_cost": 325.0,
-   "p_luck": 0.8520247736101096,
-   "pnl": -89.71,
-   "roi": -0.013130738010418325,
-   "settled": 1367,
-   "staked": 6831.71,
-   "trades": 1432,
+   "open": 67,
+   "open_cost": 335.0,
+   "p_luck": 0.8690483445882026,
+   "pnl": -98.73,
+   "roi": -0.014420366562784694,
+   "settled": 1370,
+   "staked": 6846.71,
+   "trades": 1437,
    "verdict": "too early",
-   "wins": 995
+   "wins": 996
   },
   "sports_underdog": {
    "active": false,
@@ -365,6 +365,6 @@
    "wins": 858
   }
  },
- "updated": 1796738843,
+ "updated": 1796741243,
  "waiting_on_polymarket": 119
 }
