@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-08 20:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-08 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-08 20:47 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 61 | 22/61 | +22.1% | +$65.55 | 18 | 5 | too early |
 | 2 | move_ai | 85 | 30/85 | +14.2% | +$58.99 | 19 | 6 | too early |
 | 3 | nothing_happens_week | 20 | 16/20 | +1.4% | +$1.41 | 2 | 15 | too early |
-| 4 | sports_favourite | 1424 | 1027/1424 | -2.1% | -$151.16 | 7 | 80 | too early |
+| 4 | sports_favourite | 1435 | 1035/1435 | -2.1% | -$152.30 | 7 | 77 | too early |
 | 5 | crypto_model | 45 | 29/45 | -9.3% | -$20.47 | 7 | 6 | too early |
-| 6 | nothing_happens | 29 | 19/29 | -14.9% | -$21.55 | 5 | 3 | too early |
+| 6 | nothing_happens | 29 | 19/29 | -14.9% | -$21.55 | 5 | 8 | too early |
 | 7 | crypto_touch | 13 | 6/13 | -28.7% | -$18.66 | 5 | 2 | too early |
 | 8 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 9 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8003 | 3973/8003 | -3.5% | -$1378.95 | 33 | 273 | yardstick |
+| 11 | coin_flip | 8016 | 3983/8016 | -3.4% | -$1346.78 | 33 | 268 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-08 | -$12.71 | -$18.18 | -$10.79 | -$67.63 | -$2.17 | -$5.47 | +$5.16 |  |  | +$35.88 |
+| 2026-12-08 | -$12.71 | -$18.18 | -$10.79 | -$68.78 | -$2.17 | -$5.47 | +$5.16 |  |  | +$68.06 |
 | 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$7.80 | -$13.42 | +$2.48 |  |  | +$34.14 |
 | 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
 | 2026-12-05 | +$19.97 | +$9.97 |  | +$37.85 | -$24.95 | -$5.00 | -$10.00 |  | +$0.03 | -$46.26 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-08 move_ai_clean: Will S&P 500 (SPY) hit (HIGH) $740 Week of December 7 2026? -> Yes at 0.249 ($5.00)
 - 2026-12-08 move_ai: Democratic 2028 presidential odds 66-68% on December 11? -> No at 0.212 ($5.00)
 - 2026-12-08 nothing_happens_week: Will 38+ ships transit the Bab el-Mandeb Strait on any day week of December 7? -> No at 0.772 ($5.00)
-- 2026-12-08 sports_favourite: Binghamton Bearcats vs. Temple Owls (W) -> Temple Owls at 0.866 ($5.00)
+- 2026-12-08 sports_favourite: Loyola Maryland Greyhounds vs. George Washington Revolutionaries (W) -> George Washington Revolutionaries at 0.885 ($5.00)
 - 2026-12-08 crypto_model: Will the price of Solana be above $55 on December 12? -> No at 0.192 ($5.00)
-- 2026-12-08 nothing_happens: Will "NITROUS" first week sales be at least 160k? -> No at 0.622 ($5.00)
+- 2026-12-08 nothing_happens: Will Wagner Moura rank in Google’s Top 5 Most Searched Actors of 2026? -> No at 0.891 ($5.00)
 - 2026-12-08 crypto_touch: Will Ethereum dip to $1,400 on December 8? -> Yes at 0.228 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-08 coin_flip: BNB Up or Down - December 9, 8:50AM-8:55AM ET -> Down at 0.512 ($5.00)
+- 2026-12-08 coin_flip: South Dakota Coyotes vs. Montana Grizzlies: O/U 147.5 -> Over at 0.351 ($1.76)
 - 2026-12-07 move_ai_clean: Will the price of Bitcoin be above $42,000 on December 11? -> No at 0.141 ($5.00)
 - 2026-12-08 move_ai: Will S&P 500 (SPY) hit (HIGH) $740 Week of December 7 2026? -> Yes at 0.249 ($5.00)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (24 with a problem).
+Runs in the last 24 hours: 37 (25 with a problem).
 Latest problem: 5 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 93 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
