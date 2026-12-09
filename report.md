@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-09 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-09 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-09 10:47 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 61 | 22/61 | +22.1% | +$65.55 | 18 | 6 | too early |
 | 2 | move_ai | 85 | 30/85 | +14.2% | +$58.99 | 19 | 8 | too early |
 | 3 | nothing_happens_week | 21 | 17/21 | +2.1% | +$2.18 | 2 | 16 | too early |
-| 4 | sports_favourite | 1573 | 1130/1573 | -2.4% | -$185.52 | 8 | 51 | too early |
+| 4 | sports_favourite | 1579 | 1135/1579 | -2.3% | -$184.84 | 8 | 53 | too early |
 | 5 | crypto_model | 45 | 29/45 | -9.3% | -$20.47 | 7 | 12 | too early |
 | 6 | nothing_happens | 35 | 24/35 | -11.4% | -$19.99 | 6 | 4 | too early |
 | 7 | crypto_touch | 15 | 7/15 | -29.9% | -$22.43 | 6 | 3 | too early |
 | 8 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 9 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8188 | 4070/8188 | -3.3% | -$1334.65 | 34 | 256 | yardstick |
+| 11 | coin_flip | 8195 | 4073/8195 | -3.3% | -$1340.38 | 34 | 257 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 |  |  |  | -$40.81 |  | +$6.56 | -$3.78 |  |  | +$26.25 |
+| 2026-12-09 |  |  |  | -$40.13 |  | +$6.56 | -$3.78 |  |  | +$20.51 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
 | 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$7.80 | -$13.42 | +$2.48 |  |  | +$34.14 |
 | 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-09 move_ai_clean: Solana Up or Down on December 9? -> Down at 0.161 ($5.00)
 - 2026-12-09 move_ai: Solana Up or Down on December 9? -> Down at 0.161 ($5.00)
 - 2026-12-09 nothing_happens_week: Will Trump insult a G20 world leader during the G20? -> No at 0.772 ($5.00)
-- 2026-12-09 sports_favourite: Spread: Ratchaburi FC (-1.5) -> Manila Digger FC at 0.701 ($5.00)
+- 2026-12-09 sports_favourite: W35 Sharm ElSheikh: Alyssa Reguer vs Victoria Milovanova -> Victoria Milovanova at 0.837 ($5.00)
 - 2026-12-09 crypto_model: Will the price of Solana be between $50 and $60 on December 9? -> Yes at 0.322 ($1.77)
 - 2026-12-09 nothing_happens: Will Obama say "Trump" during his Democracy Forum keynote? -> No at 0.692 ($5.00)
 - 2026-12-09 crypto_touch: Will Solana reach $65 on December 9? -> Yes at 0.121 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-09 coin_flip: KAS Eupen vs. Jeugd KAA Gent B: O/U 3.5 -> Over at 0.472 ($4.72)
+- 2026-12-09 coin_flip: WTI Crude Oil Up or Down - December 9, 11:45AM-12:00PM ET -> Up at 0.512 ($5.00)
 - 2026-12-08 move_ai_clean: Will S&P 500 (SPY) hit (HIGH) $740 Week of December 7 2026? -> Yes at 0.249 ($5.00)
 - 2026-12-08 move_ai: Will Elon Musk post 115-139 tweets from December 7 to December 9, 2026? -> No at 0.492 ($5.00)
 
