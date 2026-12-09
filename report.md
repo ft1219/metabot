@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-09 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-09 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-09 15:27 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 61 | 22/61 | +22.1% | +$65.55 | 18 | 7 | too early |
 | 2 | move_ai | 85 | 30/85 | +14.2% | +$58.99 | 19 | 9 | too early |
 | 3 | nothing_happens_week | 21 | 17/21 | +2.1% | +$2.18 | 2 | 16 | too early |
-| 4 | sports_favourite | 1611 | 1159/1611 | -2.3% | -$181.34 | 8 | 68 | too early |
-| 5 | crypto_model | 45 | 29/45 | -9.3% | -$20.47 | 7 | 14 | too early |
+| 4 | sports_favourite | 1613 | 1161/1613 | -2.2% | -$175.00 | 8 | 74 | too early |
+| 5 | crypto_model | 45 | 29/45 | -9.3% | -$20.47 | 7 | 15 | too early |
 | 6 | nothing_happens | 35 | 24/35 | -11.4% | -$19.99 | 6 | 4 | too early |
 | 7 | crypto_touch | 15 | 7/15 | -29.9% | -$22.43 | 6 | 3 | too early |
 | 8 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 9 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8227 | 4092/8227 | -3.2% | -$1314.04 | 34 | 273 | yardstick |
+| 11 | coin_flip | 8232 | 4095/8232 | -3.2% | -$1309.77 | 34 | 276 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-09 |  |  |  | -$36.63 |  | +$6.56 | -$3.78 |  |  | +$46.86 |
+| 2026-12-09 |  |  |  | -$30.29 |  | +$6.56 | -$3.78 |  |  | +$51.12 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
 | 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$7.80 | -$13.42 | +$2.48 |  |  | +$34.14 |
 | 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-09 move_ai_clean: Will SpaceX (SPCX) hit (LOW) $120 Week of December 7 2026? -> Yes at 0.152 ($5.00)
 - 2026-12-09 move_ai: Will SpaceX (SPCX) hit (LOW) $120 Week of December 7 2026? -> Yes at 0.152 ($5.00)
 - 2026-12-09 nothing_happens_week: Will Trump insult a G20 world leader during the G20? -> No at 0.772 ($5.00)
-- 2026-12-09 sports_favourite: Dota 2: Amaru Gaming vs Hokori (BO3) - Esports Pro Circuit  Decider -> Amaru Gaming at 0.681 ($5.00)
-- 2026-12-09 crypto_model: Will the price of Solana be between $60 and $70 on December 10? -> No at 0.232 ($5.00)
+- 2026-12-09 sports_favourite: Rocket League: Spacestation Gaming vs Geekay Esports (BO5) - RLCS Club Championship Kick-Off Playoffs -> Spacestation Gaming at 0.642 ($5.00)
+- 2026-12-09 crypto_model: Will the price of Solana be between $60 and $70 on December 11? -> No at 0.322 ($5.00)
 - 2026-12-09 nothing_happens: Will Obama say "Trump" during his Democracy Forum keynote? -> No at 0.692 ($5.00)
 - 2026-12-09 crypto_touch: Will Solana reach $65 on December 9? -> Yes at 0.121 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-09 coin_flip: Spread: Toledo Rockets (-3.5) -> Toledo Rockets at 0.502 ($5.00)
+- 2026-12-09 coin_flip: Real Betis Balompié vs. Como 1907: Real Betis Balompié O/U 4.5 Corners -> Over at 0.482 ($5.00)
 - 2026-12-09 move_ai_clean: Solana Up or Down on December 9? -> Down at 0.161 ($5.00)
 - 2026-12-09 move_ai: Solana Up or Down on December 9? -> Down at 0.161 ($5.00)
 
