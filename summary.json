@@ -33,16 +33,16 @@
    "break_even_rate": 0.512,
    "days": 34,
    "days_running": 34.6,
-   "open": 264,
-   "open_cost": 1305.73,
-   "p_luck": 0.9967445176826989,
-   "pnl": -1337.33,
-   "roi": -0.03286836882806526,
-   "settled": 8212,
-   "staked": 40687.54,
-   "trades": 8476,
+   "open": 269,
+   "open_cost": 1330.73,
+   "p_luck": 0.9968526032699813,
+   "pnl": -1342.58,
+   "roi": -0.032985090239993096,
+   "settled": 8215,
+   "staked": 40702.54,
+   "trades": 8484,
    "verdict": "yardstick",
-   "wins": 4082
+   "wins": 4083
   },
   "crypto_model": {
    "active": true,
@@ -305,16 +305,16 @@
    "break_even_rate": 0.7402,
    "days": 8,
    "days_running": 7.6,
-   "open": 63,
-   "open_cost": 315.0,
-   "p_luck": 0.972698893043032,
-   "pnl": -180.5,
-   "roi": -0.022684709922596802,
-   "settled": 1592,
-   "staked": 7956.71,
-   "trades": 1655,
+   "open": 66,
+   "open_cost": 330.0,
+   "p_luck": 0.9749246240847644,
+   "pnl": -186.84,
+   "roi": -0.023408585688848103,
+   "settled": 1597,
+   "staked": 7981.71,
+   "trades": 1663,
    "verdict": "too early",
-   "wins": 1145
+   "wins": 1148
   },
   "sports_underdog": {
    "active": false,
@@ -365,6 +365,6 @@
    "wins": 858
   }
  },
- "updated": 1796822845,
+ "updated": 1796825244,
  "waiting_on_polymarket": 98
 }
