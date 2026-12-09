@@ -1,1 +1,1 @@
-2026-12-09 Leaderboard rank and OpenRouter credit (status check)
+2026-12-09 Per-question scores (status check)

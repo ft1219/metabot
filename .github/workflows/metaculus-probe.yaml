@@ -7,17 +7,12 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: OpenRouter credit used
-        continue-on-error: true
-        run: python3 -u probe/openrouter_credits.py
-        env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-      - name: Leaderboard rank and score
-        run: python3 -u probe/model_board.py
+      - name: Our scores per resolved question
+        run: python3 -u probe/score_report.py
         env:
           METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}

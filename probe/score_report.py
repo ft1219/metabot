@@ -95,7 +95,7 @@ print(f"== me: id={uid} username={uname}", flush=True)
 leaderboard(33121, uid, uname)
 
 # Main tournament: our resolved questions, their scores and when we forecast them.
-rows, url = [], f"/posts/?tournaments=33121&forecaster_id={uid}&statuses=resolved&limit=100"
+rows, url = [], f"/posts/?tournaments=33121&forecaster_id={uid}&statuses=resolved&limit=100&with_cp=true"
 while url:
     status, body = get(url)
     if status != 200 or not isinstance(body, dict):
@@ -111,7 +111,7 @@ while url:
             first = min((h.get("start_time") for h in hist if h.get("start_time")), default=None)
             if not rows:
                 print("   score_data keys:", sorted(sd.keys()), "| history keys:", sorted(hist[0].keys()) if hist else None, flush=True)
-            rows.append((q.get("id"), first, q.get("resolution"), sd, (post.get("title") or "")[:50], q.get("actual_resolve_time") or q.get("resolution_set_time")))
+            rows.append((q.get("id"), first, q.get("resolution"), sd, (q.get("type") or "") + " | " + (post.get("title") or "")[:60], q.get("actual_resolve_time") or q.get("resolution_set_time")))
     url = body.get("next")
 print(f"== main-tournament resolved questions we forecast: {len(rows)}", flush=True)
 for qid, first, res, sd, title, rt in sorted(rows, key=lambda r: str(r[1])):
@@ -119,7 +119,7 @@ for qid, first, res, sd, title, rt in sorted(rows, key=lambda r: str(r[1])):
         v = sd.get(k)
         return None if v is None else round(v, 1)
     first_s = first if isinstance(first, str) else (__import__("datetime").datetime.utcfromtimestamp(first).strftime("%Y-%m-%dT%H:%MZ") if first else None)
-    print(f"ROW\t{qid}\t{first_s}\t{res}\tspot_peer={g('spot_peer_score')}\tpeer={g('peer_score')}\tspot_base={g('spot_baseline_score')}\tbase={g('baseline_score')}\t{title}", flush=True)
+    print(f"ROW\t{qid}\t{first_s}\t{res}\tspot_peer={g('spot_peer_score')}\tpeer={g('peer_score')}\tspot_base={g('spot_baseline_score')}\tbase={g('baseline_score')}\tresolved={rt}\t{title}", flush=True)
 
 # MiniBench: find its current project id from one of our MiniBench posts, then its scores and leaderboard.
 status, body = get(f"/posts/?tournaments=minibench&forecaster_id={uid}&statuses=resolved&limit=50")
