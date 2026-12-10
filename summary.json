@@ -6,10 +6,10 @@
    "market_error": 0.2033,
    "n": 155
   },
-  "answered": 182,
+  "answered": 183,
   "bought": 97,
-  "checks": 182,
-  "checks_today": 3,
+  "checks": 183,
+  "checks_today": 4,
   "clean": {
    "ai_closer": 45,
    "ai_error": 0.2374,
@@ -20,29 +20,29 @@
   "left_out": 3,
   "rule_said_buy": 99,
   "saw_odds": 49,
-  "spent": 18.04,
-  "spent_today": 0.28,
-  "waiting": 27,
+  "spent": 18.15,
+  "spent_today": 0.38,
+  "waiting": 28,
   "wrong_question": 0
  },
- "runs_24h": 37,
- "runs_with_problems_24h": 37,
+ "runs_24h": 36,
+ "runs_with_problems_24h": 36,
  "strategies": {
   "coin_flip": {
    "active": true,
-   "break_even_rate": 0.512,
+   "break_even_rate": 0.5121,
    "days": 35,
    "days_running": 35.3,
-   "open": 254,
-   "open_cost": 1247.34,
-   "p_luck": 0.9963245338199782,
-   "pnl": -1348.78,
-   "roi": -0.03228821995744989,
-   "settled": 8430,
-   "staked": 41773.24,
-   "trades": 8684,
+   "open": 258,
+   "open_cost": 1267.34,
+   "p_luck": 0.9964220256915517,
+   "pnl": -1348.6,
+   "roi": -0.03226838595127123,
+   "settled": 8434,
+   "staked": 41793.24,
+   "trades": 8692,
    "verdict": "yardstick",
-   "wins": 4194
+   "wins": 4196
   },
   "crypto_model": {
    "active": true,
@@ -302,19 +302,19 @@
   },
   "sports_favourite": {
    "active": true,
-   "break_even_rate": 0.7395,
+   "break_even_rate": 0.7394,
    "days": 9,
    "days_running": 8.3,
-   "open": 38,
-   "open_cost": 190.0,
-   "p_luck": 0.9443231128670503,
-   "pnl": -153.37,
-   "roi": -0.017267957052201365,
-   "settled": 1777,
-   "staked": 8881.71,
-   "trades": 1815,
+   "open": 39,
+   "open_cost": 195.0,
+   "p_luck": 0.9502306993859345,
+   "pnl": -156.26,
+   "roi": -0.01752494857269425,
+   "settled": 1784,
+   "staked": 8916.71,
+   "trades": 1823,
    "verdict": "too early",
-   "wins": 1285
+   "wins": 1289
   },
   "sports_underdog": {
    "active": false,
@@ -365,6 +365,6 @@
    "wins": 858
   }
  },
- "updated": 1796885243,
+ "updated": 1796887647,
  "waiting_on_polymarket": 97
 }
