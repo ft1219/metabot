@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-10 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-10 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-10 06:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 62 | 22/62 | +20.1% | +$60.55 | 19 | 8 | too early |
 | 2 | move_ai | 87 | 31/87 | +13.9% | +$59.15 | 20 | 10 | too early |
 | 3 | nothing_happens_week | 21 | 17/21 | +2.1% | +$2.18 | 2 | 16 | too early |
-| 4 | sports_favourite | 1770 | 1281/1770 | -1.7% | -$148.23 | 9 | 44 | too early |
+| 4 | sports_favourite | 1777 | 1285/1777 | -1.7% | -$153.37 | 9 | 38 | too early |
 | 5 | nothing_happens | 36 | 24/36 | -13.9% | -$24.99 | 6 | 3 | too early |
 | 6 | crypto_model | 50 | 30/50 | -14.8% | -$35.71 | 8 | 15 | too early |
 | 7 | crypto_touch | 18 | 9/18 | -28.1% | -$25.01 | 7 | 1 | too early |
 | 8 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 9 | ladder_gap | 1 | 1/1 | +0.6% | +$0.03 | 1 | 1 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8422 | 4189/8422 | -3.2% | -$1355.15 | 35 | 254 | yardstick |
+| 11 | coin_flip | 8430 | 4194/8430 | -3.2% | -$1348.78 | 35 | 254 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | price_gap | ladder_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 |  |  |  | +$5.22 |  |  | -$2.58 |  |  | -$23.78 |
+| 2026-12-10 |  |  |  | +$0.08 |  |  | -$2.58 |  |  | -$17.42 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | +$1.56 | -$15.24 | -$3.78 |  |  | +$29.53 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$10.47 | -$2.17 | +$5.16 |  |  | +$53.95 |
 | 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$13.42 | -$7.80 | +$2.48 |  |  | +$34.14 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-09 move_ai_clean: Will the price of Ethereum be above $1,400 on December 12? -> No at 0.151 ($5.00)
 - 2026-12-10 move_ai: Ethereum Up or Down on December 10? -> Up at 0.352 ($3.52)
 - 2026-12-09 nothing_happens_week: Will Trump insult a G20 world leader during the G20? -> No at 0.772 ($5.00)
-- 2026-12-10 sports_favourite: Dota 2: 4ikibamboni vs Troll Division (BO3) - Esports Pro Circuit  Decider -> 4ikibamboni at 0.818 ($5.00)
+- 2026-12-10 sports_favourite: M25 Singapore: Yeongseok Jeong vs Aaron Funk -> Aaron Funk at 0.750 ($5.00)
 - 2026-12-09 nothing_happens: Will Obama say "Trump" during his Democracy Forum keynote? -> No at 0.692 ($5.00)
 - 2026-12-10 crypto_model: Will the price of XRP be between $0.80 and $0.90 on December 16? -> No at 0.632 ($5.00)
 - 2026-12-10 crypto_touch: Will Bitcoin dip to $46,000 on December 10? -> No at 0.802 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-10 coin_flip: BNB Up or Down - December 10, 9:25PM-9:30PM ET -> Down at 0.512 ($5.00)
+- 2026-12-10 coin_flip: Will Manisa Futbol Kulubu win on 2026-12-11? -> No at 0.791 ($5.00)
 - 2026-12-09 move_ai_clean: Will the price of Bitcoin be above $46,000 on December 14? -> No at 0.151 ($5.00)
 - 2026-12-09 move_ai: Will the price of Ethereum be above $1,400 on December 12? -> No at 0.151 ($5.00)
 
