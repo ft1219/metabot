@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-10 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-10 20:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-10 20:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 63 | 22/63 | +18.1% | +$55.55 | 20 | 10 | too early |
 | 2 | move_ai | 89 | 31/89 | +11.6% | +$50.62 | 21 | 11 | too early |
 | 3 | nothing_happens_week | 21 | 17/21 | +2.1% | +$2.18 | 2 | 17 | too early |
-| 4 | sports_favourite | 1869 | 1352/1869 | -1.7% | -$157.20 | 9 | 77 | too early |
+| 4 | sports_favourite | 1873 | 1355/1873 | -1.7% | -$158.31 | 9 | 73 | too early |
 | 5 | crypto_model | 55 | 33/55 | -9.7% | -$25.68 | 9 | 12 | too early |
 | 6 | nothing_happens | 36 | 24/36 | -13.9% | -$24.99 | 6 | 3 | too early |
 | 7 | crypto_touch | 18 | 9/18 | -28.1% | -$25.01 | 7 | 4 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8530 | 4235/8530 | -3.4% | -$1446.76 | 35 | 314 | yardstick |
+| 11 | coin_flip | 8535 | 4239/8535 | -3.4% | -$1427.52 | 35 | 317 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-10 | -$5.00 | -$8.52 |  | -$3.75 | +$10.03 |  | -$2.58 | +$0.03 |  | -$115.40 |
+| 2026-12-10 | -$5.00 | -$8.52 |  | -$4.85 | +$10.03 |  | -$2.58 | +$0.03 |  | -$96.16 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
 | 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$7.80 | -$13.42 | +$2.48 |  |  | +$34.14 |
@@ -60,7 +60,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-10 crypto_touch: Will XRP reach $0.85 on December 10? -> Yes at 0.171 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-10 coin_flip: Hyperliquid Up or Down - December 11, 9:45AM-9:50AM ET -> Up at 0.512 ($5.00)
+- 2026-12-10 coin_flip: Will the highest temperature in New York City be between 50-51°F on December 11? -> No at 0.472 ($5.00)
 - 2026-12-10 move_ai_clean: Will the price of Ethereum be above $1,400 on December 15? -> No at 0.342 ($5.00)
 - 2026-12-10 move_ai: Will the price of Ethereum be above $1,400 on December 15? -> No at 0.342 ($5.00)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 5 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 96 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
