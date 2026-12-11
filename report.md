@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-11 12:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-11 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-11 12:47 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 64 | 22/64 | +16.2% | +$50.55 | 21 | 12 | too early |
 | 2 | move_ai | 90 | 31/90 | +10.4% | +$45.62 | 22 | 14 | too early |
 | 3 | nothing_happens_week | 21 | 17/21 | +2.1% | +$2.18 | 2 | 18 | too early |
-| 4 | sports_favourite | 2009 | 1448/2009 | -2.0% | -$200.04 | 10 | 41 | too early |
-| 5 | crypto_model | 55 | 33/55 | -9.7% | -$25.68 | 9 | 15 | too early |
+| 4 | sports_favourite | 2013 | 1451/2013 | -2.0% | -$198.50 | 10 | 41 | too early |
+| 5 | crypto_model | 55 | 33/55 | -9.7% | -$25.68 | 9 | 16 | too early |
 | 6 | nothing_happens | 36 | 24/36 | -13.9% | -$24.99 | 6 | 8 | too early |
 | 7 | crypto_touch | 21 | 11/21 | -27.3% | -$28.28 | 8 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8726 | 4324/8726 | -3.5% | -$1512.46 | 36 | 318 | yardstick |
+| 11 | coin_flip | 8729 | 4326/8729 | -3.5% | -$1507.95 | 36 | 323 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-11 | -$5.00 | -$5.00 |  | -$26.89 |  |  | -$3.27 |  |  | -$99.79 |
+| 2026-12-11 | -$5.00 | -$5.00 |  | -$25.35 |  |  | -$3.27 |  |  | -$95.27 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-11 move_ai_clean: Will the price of Solana be between $50 and $60 on December 11? -> No at 0.101 ($5.00)
 - 2026-12-11 move_ai: Will 7+ ships transit the Strait of Hormuz on any day week of December 7? -> Yes at 0.622 ($5.00)
 - 2026-12-11 nothing_happens_week: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
-- 2026-12-11 sports_favourite: Counter-Strike: Fire Flux Esports vs JUMBO TEAM (BO3) - ESEA Advanced Europe Playoffs -> Fire Flux Esports at 0.694 ($5.00)
-- 2026-12-11 crypto_model: Will the price of XRP be between $0.70 and $0.80 on December 14? -> No at 0.442 ($5.00)
+- 2026-12-11 sports_favourite: Counter-Strike: OLDBOYS- vs B8 Academy (BO3) - ESEA Advanced Europe Playoffs -> OLDBOYS- at 0.612 ($5.00)
+- 2026-12-11 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 11? -> Yes at 0.901 ($5.00)
 - 2026-12-11 nothing_happens: Will 1550+ ships transit the Malacca Strait week of December 7? -> No at 0.602 ($5.00)
 - 2026-12-11 crypto_touch: Will Bitcoin dip to $44,000 on December 11? -> No at 0.792 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-11 coin_flip: Dogecoin Up or Down - December 11, 6:00PM-6:05PM ET -> Up at 0.512 ($5.00)
+- 2026-12-11 coin_flip: XRP Up or Down - December 11, 5:15PM-5:20PM ET -> Up at 0.502 ($5.00)
 - 2026-12-11 move_ai_clean: Will Andi Amran Sulaiman be the next Vice President of Indonesia? -> No at 0.831 ($5.00)
 - 2026-12-11 move_ai: Will the price of Solana be between $50 and $60 on December 11? -> No at 0.101 ($5.00)
 
