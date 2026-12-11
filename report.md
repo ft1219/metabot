@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-11 22:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-11 23:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-11 22:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 68 | 22/68 | +9.2% | +$30.55 | 21 | 10 | too early |
 | 2 | move_ai | 95 | 31/95 | +4.4% | +$20.62 | 22 | 12 | too early |
-| 3 | nothing_happens_week | 22 | 18/22 | +3.3% | +$3.58 | 3 | 17 | too early |
-| 4 | sports_favourite | 2095 | 1508/2095 | -2.1% | -$222.03 | 10 | 54 | too early |
+| 3 | nothing_happens_week | 22 | 18/22 | +3.3% | +$3.58 | 3 | 18 | too early |
+| 4 | sports_favourite | 2103 | 1513/2103 | -2.2% | -$229.98 | 10 | 52 | too early |
 | 5 | crypto_model | 59 | 36/59 | -5.2% | -$14.74 | 10 | 27 | too early |
 | 6 | nothing_happens | 37 | 25/37 | -12.3% | -$22.76 | 7 | 8 | too early |
 | 7 | crypto_touch | 21 | 11/21 | -27.3% | -$28.28 | 8 | 5 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8829 | 4386/8829 | -3.3% | -$1431.44 | 36 | 335 | yardstick |
+| 11 | coin_flip | 8840 | 4392/8840 | -3.3% | -$1434.28 | 36 | 332 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$48.88 | +$10.94 | +$2.22 | -$3.27 |  |  | -$18.77 |
+| 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
@@ -53,23 +53,23 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-11 move_ai_clean: Will the price of Bitcoin be between $46,000 and $48,000 on December 13? -> No at 0.512 ($5.00)
 - 2026-12-11 move_ai: Will 310+ ships transit the Suez Canal week of December 7? -> Yes at 0.652 ($5.00)
-- 2026-12-11 nothing_happens_week: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
-- 2026-12-11 sports_favourite: Spread: Colorado State Rams (-3.5) -> Wyoming Cowboys at 0.652 ($5.00)
+- 2026-12-11 nothing_happens_week: Will Trump say "Chip" or "Data Center" during his bilateral meeting with Xi Jinping? -> No at 0.692 ($5.00)
+- 2026-12-11 sports_favourite: Call of Duty: Houston Empire vs Vancouver Surge (BO5) - Call of Duty League Kickoff Classic Playoffs -> Houston Empire at 0.701 ($5.00)
 - 2026-12-11 crypto_model: Will the price of Bitcoin be between $46,000 and $48,000 on December 14? -> No at 0.662 ($5.00)
 - 2026-12-11 nothing_happens: Will 320+ ships transit the Suez Canal week of December 7? -> No at 0.632 ($5.00)
 - 2026-12-11 crypto_touch: Will XRP reach $0.80 on December 11? -> Yes at 0.071 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-11 coin_flip: XRP Up or Down - December 12, 9:40AM-9:45AM ET -> Down at 0.512 ($5.00)
+- 2026-12-11 coin_flip: XRP Up or Down - December 12, 10:45AM-11:00AM ET -> Down at 0.512 ($5.00)
 - 2026-12-11 move_ai_clean: Will "Trinity: Season 1" be the top global Netflix show this week? -> No at 0.662 ($5.00)
 - 2026-12-11 move_ai: Will the price of Bitcoin be between $46,000 and $48,000 on December 13? -> No at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 9 checks, $0.84 of OpenAI credit (limit $1.00 a day). Since the start: 198 checks ($19.49 spent in all); on 109 the AI beat the price by 5c or more and 107 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 52 of the 198 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 173 with a result: AI error 0.244, market price 0.197 (lower is better; always saying 50% scores 0.250); the AI was closer on 64.
-- Checks where it saw no betting odds, 126 with a result: AI error 0.227, market price 0.190 (lower is better; always saying 50% scores 0.250); the AI was closer on 49.
-25 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+- All checked markets, 174 with a result: AI error 0.246, market price 0.199 (lower is better; always saying 50% scores 0.250); the AI was closer on 64.
+- Checks where it saw no betting odds, 127 with a result: AI error 0.230, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 49.
+24 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
