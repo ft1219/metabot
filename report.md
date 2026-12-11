@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-11 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-11 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-11 05:27 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 63 | 22/63 | +18.1% | +$55.55 | 20 | 12 | too early |
 | 2 | move_ai | 89 | 31/89 | +11.6% | +$50.62 | 21 | 13 | too early |
 | 3 | nothing_happens_week | 21 | 17/21 | +2.1% | +$2.18 | 2 | 18 | too early |
-| 4 | sports_favourite | 1976 | 1428/1976 | -1.8% | -$177.73 | 10 | 26 | too early |
+| 4 | sports_favourite | 1985 | 1434/1985 | -1.8% | -$177.82 | 10 | 24 | too early |
 | 5 | crypto_model | 55 | 33/55 | -9.7% | -$25.68 | 9 | 12 | too early |
 | 6 | nothing_happens | 36 | 24/36 | -13.9% | -$24.99 | 6 | 7 | too early |
-| 7 | crypto_touch | 18 | 9/18 | -28.1% | -$25.01 | 7 | 4 | too early |
+| 7 | crypto_touch | 21 | 11/21 | -27.3% | -$28.28 | 8 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8682 | 4305/8682 | -3.4% | -$1474.46 | 36 | 274 | yardstick |
+| 11 | coin_flip | 8686 | 4307/8686 | -3.4% | -$1477.94 | 36 | 278 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-11 |  |  |  | -$4.58 |  |  |  |  |  | -$61.78 |
+| 2026-12-11 |  |  |  | -$4.67 |  |  | -$3.27 |  |  | -$65.27 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-11 move_ai_clean: Will Andi Amran Sulaiman be the next Vice President of Indonesia? -> No at 0.831 ($5.00)
 - 2026-12-11 move_ai: Will Andi Amran Sulaiman be the next Vice President of Indonesia? -> No at 0.831 ($5.00)
 - 2026-12-11 nothing_happens_week: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
-- 2026-12-11 sports_favourite: Nonthaburi 3: Max Purcell vs Filip Peliwo -> Max Purcell at 0.866 ($5.00)
+- 2026-12-11 sports_favourite: Nonthaburi 3 (Doubles): Jones/Padgham vs Isaro/Sornlaksup -> Isaro/Sornlaksup at 0.762 ($5.00)
 - 2026-12-10 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 10? -> Yes at 0.802 ($5.00)
 - 2026-12-11 nothing_happens: Will 190+ ships transit the Bab el-Mandeb Strait week of December 7? -> No at 0.652 ($5.00)
-- 2026-12-10 crypto_touch: Will XRP reach $0.85 on December 10? -> Yes at 0.171 ($5.00)
+- 2026-12-11 crypto_touch: Will Bitcoin dip to $44,000 on December 11? -> No at 0.792 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-11 coin_flip: Spread: FC Luzern (-1.5) -> Servette Geneva at 0.762 ($5.00)
+- 2026-12-11 coin_flip: BNB Up or Down - December 11, 10:45PM-11:00PM ET -> Down at 0.512 ($5.00)
 - 2026-12-11 move_ai_clean: Will the price of Solana be above $60 on December 16? -> Yes at 0.362 ($5.00)
 - 2026-12-11 move_ai: Will the price of Solana be above $60 on December 16? -> Yes at 0.362 ($5.00)
 
