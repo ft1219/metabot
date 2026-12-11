@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-11 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-11 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-11 00:47 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 63 | 22/63 | +18.1% | +$55.55 | 20 | 12 | too early |
 | 2 | move_ai | 89 | 31/89 | +11.6% | +$50.62 | 21 | 13 | too early |
 | 3 | nothing_happens_week | 21 | 17/21 | +2.1% | +$2.18 | 2 | 17 | too early |
-| 4 | sports_favourite | 1931 | 1396/1931 | -1.8% | -$171.19 | 10 | 62 | too early |
+| 4 | sports_favourite | 1934 | 1399/1934 | -1.7% | -$166.91 | 10 | 59 | too early |
 | 5 | crypto_model | 55 | 33/55 | -9.7% | -$25.68 | 9 | 12 | too early |
 | 6 | nothing_happens | 36 | 24/36 | -13.9% | -$24.99 | 6 | 3 | too early |
 | 7 | crypto_touch | 18 | 9/18 | -28.1% | -$25.01 | 7 | 4 | too early |
-| 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 0 | too early |
+| 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8627 | 4281/8627 | -3.3% | -$1422.33 | 36 | 273 | yardstick |
+| 11 | coin_flip | 8630 | 4283/8630 | -3.3% | -$1417.82 | 36 | 278 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-11 |  |  |  | +$1.96 |  |  |  |  |  | -$9.65 |
+| 2026-12-11 |  |  |  | +$6.24 |  |  |  |  |  | -$5.14 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
@@ -58,9 +58,9 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-10 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 10? -> Yes at 0.802 ($5.00)
 - 2026-12-09 nothing_happens: Will Obama say "Trump" during his Democracy Forum keynote? -> No at 0.692 ($5.00)
 - 2026-12-10 crypto_touch: Will XRP reach $0.85 on December 10? -> Yes at 0.171 ($5.00)
-- 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
+- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-11 coin_flip: Solana Up or Down - December 11, 6:00AM-6:15AM ET -> Down at 0.512 ($5.00)
+- 2026-12-11 coin_flip: Ethereum Up or Down - December 11, 3:55AM-4:00AM ET -> Down at 0.512 ($5.00)
 - 2026-12-11 move_ai_clean: Will the price of Solana be above $60 on December 16? -> Yes at 0.362 ($5.00)
 - 2026-12-11 move_ai: Will the price of Solana be above $60 on December 16? -> Yes at 0.362 ($5.00)
 
