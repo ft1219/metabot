@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-12 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-12 18:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-12 18:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 71 | 22/71 | +4.6% | +$15.95 | 22 | 11 | too early |
 | 2 | move_ai | 99 | 31/99 | +0.2% | +$1.02 | 23 | 14 | too early |
 | 3 | nothing_happens_week | 25 | 20/25 | +0.1% | +$0.12 | 4 | 16 | too early |
-| 4 | sports_favourite | 2253 | 1622/2253 | -2.2% | -$242.74 | 11 | 62 | too early |
+| 4 | sports_favourite | 2263 | 1631/2263 | -2.0% | -$230.14 | 11 | 60 | too early |
 | 5 | crypto_model | 65 | 37/65 | -11.2% | -$34.99 | 11 | 25 | too early |
 | 6 | nothing_happens | 38 | 25/38 | -14.6% | -$27.76 | 8 | 8 | too early |
 | 7 | crypto_touch | 26 | 12/26 | -35.1% | -$44.15 | 9 | 4 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9054 | 4498/9054 | -3.3% | -$1500.66 | 37 | 342 | yardstick |
+| 11 | coin_flip | 9078 | 4512/9078 | -3.3% | -$1480.72 | 37 | 326 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | -$12.75 | -$20.24 | -$5.00 | -$15.87 |  |  | -$66.39 |
+| 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | -$0.16 | -$20.24 | -$5.00 | -$15.87 |  |  | -$46.44 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-12 move_ai_clean: Will Howard Lutnick say "Xi" or "Jinping" during his Senate hearing? -> Yes at 0.522 ($5.00)
 - 2026-12-12 move_ai: Will Howard Lutnick say "Xi" or "Jinping" during his Senate hearing? -> Yes at 0.522 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
-- 2026-12-12 sports_favourite: Spread: Notre Dame Fighting Irish (-3.5) -> Ohio State Buckeyes at 0.622 ($5.00)
+- 2026-12-12 sports_favourite: Spread: Southeast Missouri State Redhawks (-3.5) -> Kansas City Roos at 0.612 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-12 nothing_happens: Will Dario Amodei say "Zuckerberg" during "60 Minutes" extended interview? -> No at 0.851 ($5.00)
 - 2026-12-12 crypto_touch: Will XRP dip to $0.75 on December 12? -> Yes at 0.227 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-12 coin_flip: FK Jablonec vs. Bohemians Praha 1905: Draw at halftime? -> No at 0.612 ($5.00)
+- 2026-12-12 coin_flip: BNB Up or Down - December 12, 7:20PM-7:25PM ET -> Up at 0.512 ($5.00)
 - 2026-12-12 move_ai_clean: Will the price of Ethereum be above $1,400 on December 17? -> No at 0.272 ($5.00)
 - 2026-12-12 move_ai: Will the price of Ethereum be above $1,400 on December 17? -> No at 0.272 ($5.00)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 60 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
