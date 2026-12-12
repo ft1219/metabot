@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-12 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-12 12:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-12 11:27 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 69 | 22/69 | +7.7% | +$25.95 | 22 | 11 | too early |
 | 2 | move_ai | 96 | 31/96 | +3.4% | +$16.02 | 23 | 15 | too early |
 | 3 | nothing_happens_week | 25 | 20/25 | +0.1% | +$0.12 | 4 | 16 | too early |
-| 4 | sports_favourite | 2182 | 1568/2182 | -2.3% | -$250.44 | 11 | 53 | too early |
+| 4 | sports_favourite | 2184 | 1569/2184 | -2.3% | -$252.77 | 11 | 59 | too early |
 | 5 | crypto_model | 59 | 36/59 | -5.2% | -$14.74 | 10 | 31 | too early |
 | 6 | nothing_happens | 38 | 25/38 | -14.6% | -$27.76 | 8 | 8 | too early |
-| 7 | crypto_touch | 25 | 12/25 | -32.4% | -$39.15 | 9 | 5 | too early |
+| 7 | crypto_touch | 26 | 12/26 | -35.1% | -$44.15 | 9 | 4 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8931 | 4436/8931 | -3.3% | -$1469.33 | 37 | 385 | yardstick |
+| 11 | coin_flip | 8937 | 4440/8937 | -3.3% | -$1460.11 | 37 | 387 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-12 | -$4.61 | -$4.61 | -$3.45 | -$20.46 |  | -$5.00 | -$10.87 |  |  | -$35.05 |
+| 2026-12-12 | -$4.61 | -$4.61 | -$3.45 | -$22.79 |  | -$5.00 | -$15.87 |  |  | -$25.83 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-12 move_ai_clean: Will "The Hunger Games: Sunrise on the Reaping" 4th Weekend Box Office be between 11m and 14m? -> No at 0.101 ($5.00)
 - 2026-12-12 move_ai: Will "The Hunger Games: Sunrise on the Reaping" 4th Weekend Box Office be between 11m and 14m? -> No at 0.101 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
-- 2026-12-12 sports_favourite: Spread: Buriram United (-1.5) -> Ayutthaya United FC at 0.632 ($5.00)
+- 2026-12-12 sports_favourite: Spread: Huddersfield Town AFC (-2.5) -> Leyton Orient FC at 0.798 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-12 nothing_happens: Will Dario Amodei say "Zuckerberg" during "60 Minutes" extended interview? -> No at 0.851 ($5.00)
 - 2026-12-12 crypto_touch: Will XRP dip to $0.75 on December 12? -> Yes at 0.227 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-12 coin_flip: Brighton & Hove Albion FC vs. Everton FC: Everton FC O/U 3.5 Corners -> Under at 0.552 ($5.00)
+- 2026-12-12 coin_flip: Solana Up or Down - December 12, 7:15PM-7:30PM ET -> Up at 0.512 ($5.00)
 - 2026-12-12 move_ai_clean: Will the price of Solana be between $50 and $60 on December 13? -> No at 0.192 ($5.00)
 - 2026-12-12 move_ai: Will Elon Musk post 90-114 tweets from December 10 to December 12, 2026? -> Yes at 0.141 ($5.00)
 
@@ -79,10 +79,10 @@ These were judged and failed, so they make no new trades. Their trades still ope
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5934 | 5498/5934 | -1.1% | -$328.24 | 31 | 12 | FAIL |
 | 2 | safe_no_week | 2536 | 2387/2536 | -1.7% | -$214.00 | 37 | 8 | FAIL |
-| 3 | follow_move | 1185 | 703/1185 | -6.3% | -$374.29 | 36 | 16 | FAIL |
-| 4 | fade_move | 1323 | 443/1323 | -6.4% | -$423.65 | 37 | 16 | FAIL |
-| 5 | follow_move_big | 594 | 379/594 | -8.6% | -$254.42 | 25 | 3 | FAIL |
-| 6 | follow_move_2 | 754 | 434/754 | -10.4% | -$390.25 | 25 | 13 | FAIL |
+| 3 | fade_move | 1324 | 444/1324 | -6.1% | -$403.82 | 37 | 15 | FAIL |
+| 4 | follow_move | 1186 | 703/1186 | -6.4% | -$379.29 | 36 | 15 | FAIL |
+| 5 | follow_move_big | 595 | 379/595 | -8.7% | -$259.42 | 25 | 2 | FAIL |
+| 6 | follow_move_2 | 755 | 434/755 | -10.5% | -$395.25 | 25 | 12 | FAIL |
 | 7 | sports_underdog | 4486 | 1082/4486 | -11.0% | -$2452.82 | 29 | 2 | FAIL |
 | 8 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 9 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
@@ -90,8 +90,8 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **safe_no_week** (stopped 2026-12-02): Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
-- **follow_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went up.
 - **fade_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went down.
+- **follow_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went up.
 - **follow_move_big** (stopped 2026-12-02): follow_move, only after a 20c+ move in a day (from 17 Nov).
 - **follow_move_2** (stopped 2026-12-02): Same as follow_move, restarted on 17 Nov so it is judged on new trades only.
 - **sports_underdog** (stopped 2026-12-02): Buy the cheap side (15-35c) of sports games in the 3 hours before kick-off (history says this loses; kept as a check).
@@ -105,4 +105,4 @@ No near-gaps today.
 
 Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-80 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+76 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
