@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-12 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-12 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-12 10:47 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 69 | 22/69 | +7.7% | +$25.95 | 22 | 11 | too early |
 | 2 | move_ai | 96 | 31/96 | +3.4% | +$16.02 | 23 | 15 | too early |
 | 3 | nothing_happens_week | 25 | 20/25 | +0.1% | +$0.12 | 4 | 16 | too early |
-| 4 | sports_favourite | 2180 | 1567/2180 | -2.3% | -$246.94 | 11 | 47 | too early |
+| 4 | sports_favourite | 2182 | 1568/2182 | -2.3% | -$250.44 | 11 | 53 | too early |
 | 5 | crypto_model | 59 | 36/59 | -5.2% | -$14.74 | 10 | 31 | too early |
 | 6 | nothing_happens | 38 | 25/38 | -14.6% | -$27.76 | 8 | 8 | too early |
 | 7 | crypto_touch | 25 | 12/25 | -32.4% | -$39.15 | 9 | 5 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8929 | 4434/8929 | -3.3% | -$1478.84 | 37 | 379 | yardstick |
+| 11 | coin_flip | 8931 | 4436/8931 | -3.3% | -$1469.33 | 37 | 385 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-12 | -$4.61 | -$4.61 | -$3.45 | -$16.96 |  | -$5.00 | -$10.87 |  |  | -$44.56 |
+| 2026-12-12 | -$4.61 | -$4.61 | -$3.45 | -$20.46 |  | -$5.00 | -$10.87 |  |  | -$35.05 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
@@ -54,22 +54,22 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-12 move_ai_clean: Will "The Hunger Games: Sunrise on the Reaping" 4th Weekend Box Office be between 11m and 14m? -> No at 0.101 ($5.00)
 - 2026-12-12 move_ai: Will "The Hunger Games: Sunrise on the Reaping" 4th Weekend Box Office be between 11m and 14m? -> No at 0.101 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
-- 2026-12-12 sports_favourite: Spread: Casertana FC (-1.5) -> AZ Picerno at 0.827 ($5.00)
+- 2026-12-12 sports_favourite: Spread: Buriram United (-1.5) -> Ayutthaya United FC at 0.632 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-12 nothing_happens: Will Dario Amodei say "Zuckerberg" during "60 Minutes" extended interview? -> No at 0.851 ($5.00)
 - 2026-12-12 crypto_touch: Will XRP dip to $0.75 on December 12? -> Yes at 0.227 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-12 coin_flip: 1. FSV Mainz 05 vs. SC Freiburg: O/U 9.5 Total Corners -> Under at 0.572 ($5.00)
+- 2026-12-12 coin_flip: Brighton & Hove Albion FC vs. Everton FC: Everton FC O/U 3.5 Corners -> Under at 0.552 ($5.00)
 - 2026-12-12 move_ai_clean: Will the price of Solana be between $50 and $60 on December 13? -> No at 0.192 ($5.00)
 - 2026-12-12 move_ai: Will Elon Musk post 90-114 tweets from December 10 to December 12, 2026? -> Yes at 0.141 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 4 checks, $0.40 of OpenAI credit (limit $1.00 a day). Since the start: 202 checks ($19.89 spent in all); on 113 the AI beat the price by 5c or more and 111 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 54 of the 202 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 5 checks, $0.50 of OpenAI credit (limit $1.00 a day). Since the start: 203 checks ($19.99 spent in all); on 113 the AI beat the price by 5c or more and 111 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 55 of the 203 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 178 with a result: AI error 0.246, market price 0.199 (lower is better; always saying 50% scores 0.250); the AI was closer on 64.
 - Checks where it saw no betting odds, 130 with a result: AI error 0.232, market price 0.194 (lower is better; always saying 50% scores 0.250); the AI was closer on 49.
-24 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+25 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
