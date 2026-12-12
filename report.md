@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-12 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-12 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-12 15:27 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 70 | 22/70 | +6.1% | +$20.95 | 22 | 11 | too early |
 | 2 | move_ai | 97 | 31/97 | +2.3% | +$11.02 | 23 | 15 | too early |
 | 3 | nothing_happens_week | 25 | 20/25 | +0.1% | +$0.12 | 4 | 16 | too early |
-| 4 | sports_favourite | 2208 | 1587/2208 | -2.3% | -$250.61 | 11 | 75 | too early |
+| 4 | sports_favourite | 2221 | 1598/2221 | -2.2% | -$238.69 | 11 | 70 | too early |
 | 5 | crypto_model | 59 | 36/59 | -5.2% | -$14.74 | 10 | 31 | too early |
 | 6 | nothing_happens | 38 | 25/38 | -14.6% | -$27.76 | 8 | 8 | too early |
 | 7 | crypto_touch | 26 | 12/26 | -35.1% | -$44.15 | 9 | 4 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8966 | 4453/8966 | -3.3% | -$1481.24 | 37 | 398 | yardstick |
+| 11 | coin_flip | 8985 | 4463/8985 | -3.3% | -$1471.97 | 37 | 387 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-12 | -$9.61 | -$9.61 | -$3.45 | -$20.63 |  | -$5.00 | -$15.87 |  |  | -$46.97 |
+| 2026-12-12 | -$9.61 | -$9.61 | -$3.45 | -$8.71 |  | -$5.00 | -$15.87 |  |  | -$37.69 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-12 move_ai_clean: Will the price of Ethereum be above $1,400 on December 17? -> No at 0.272 ($5.00)
 - 2026-12-12 move_ai: Will the price of Ethereum be above $1,400 on December 17? -> No at 0.272 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
-- 2026-12-12 sports_favourite: Spread: S.S.D. Casarano Calcio (-1.5) -> Cosenza Calcio at 0.827 ($5.00)
+- 2026-12-12 sports_favourite: Spread: UC Sampdoria (-1.5) -> L.R. Vicenza at 0.711 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-12 nothing_happens: Will Dario Amodei say "Zuckerberg" during "60 Minutes" extended interview? -> No at 0.851 ($5.00)
 - 2026-12-12 crypto_touch: Will XRP dip to $0.75 on December 12? -> Yes at 0.227 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-12 coin_flip: Willem II Tilburg vs. ADO Den Haag: Willem II Tilburg 1st Half O/U 0.5 -> Under at 0.552 ($2.76)
+- 2026-12-12 coin_flip: West Ham United FC vs. Aston Villa WFC: 1st Half O/U 1.5 -> Over at 0.402 ($2.01)
 - 2026-12-12 move_ai_clean: Will "The Hunger Games: Sunrise on the Reaping" 4th Weekend Box Office be between 11m and 14m? -> No at 0.101 ($5.00)
 - 2026-12-12 move_ai: Will "The Hunger Games: Sunrise on the Reaping" 4th Weekend Box Office be between 11m and 14m? -> No at 0.101 ($5.00)
 
@@ -77,7 +77,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | sure_thing | 5939 | 5503/5939 | -1.1% | -$326.49 | 32 | 7 | FAIL |
+| 1 | sure_thing | 5940 | 5503/5940 | -1.1% | -$331.49 | 32 | 6 | FAIL |
 | 2 | safe_no_week | 2536 | 2387/2536 | -1.7% | -$214.00 | 37 | 8 | FAIL |
 | 3 | fade_move | 1325 | 445/1325 | -6.1% | -$401.37 | 37 | 14 | FAIL |
 | 4 | follow_move | 1187 | 703/1187 | -6.5% | -$384.29 | 36 | 14 | FAIL |
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-61 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+60 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
