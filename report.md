@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-12 09:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-12 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-12 09:27 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 69 | 22/69 | +7.7% | +$25.95 | 22 | 11 | too early |
 | 2 | move_ai | 96 | 31/96 | +3.4% | +$16.02 | 23 | 15 | too early |
 | 3 | nothing_happens_week | 25 | 20/25 | +0.1% | +$0.12 | 4 | 16 | too early |
-| 4 | sports_favourite | 2177 | 1564/2177 | -2.3% | -$252.90 | 11 | 35 | too early |
+| 4 | sports_favourite | 2180 | 1567/2180 | -2.3% | -$246.94 | 11 | 39 | too early |
 | 5 | crypto_model | 59 | 36/59 | -5.2% | -$14.74 | 10 | 31 | too early |
 | 6 | nothing_happens | 38 | 25/38 | -14.6% | -$27.76 | 8 | 8 | too early |
 | 7 | crypto_touch | 25 | 12/25 | -32.4% | -$39.15 | 9 | 5 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 8919 | 4429/8919 | -3.4% | -$1488.53 | 37 | 373 | yardstick |
+| 11 | coin_flip | 8926 | 4431/8926 | -3.4% | -$1501.03 | 37 | 374 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-12 | -$4.61 | -$4.61 | -$3.45 | -$22.92 |  | -$5.00 | -$10.87 |  |  | -$54.25 |
+| 2026-12-12 | -$4.61 | -$4.61 | -$3.45 | -$16.96 |  | -$5.00 | -$10.87 |  |  | -$66.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-12 move_ai_clean: Will "The Hunger Games: Sunrise on the Reaping" 4th Weekend Box Office be between 11m and 14m? -> No at 0.101 ($5.00)
 - 2026-12-12 move_ai: Will "The Hunger Games: Sunrise on the Reaping" 4th Weekend Box Office be between 11m and 14m? -> No at 0.101 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
-- 2026-12-12 sports_favourite: Spread: FC Cartagena (-1.5) -> Atletico Madrid B at 0.681 ($5.00)
+- 2026-12-12 sports_favourite: Monastir 3: Felix Balshaw vs Pavel Lagutin -> Felix Balshaw at 0.661 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-12 nothing_happens: Will Dario Amodei say "Zuckerberg" during "60 Minutes" extended interview? -> No at 0.851 ($5.00)
 - 2026-12-12 crypto_touch: Will XRP dip to $0.75 on December 12? -> Yes at 0.227 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-12 coin_flip: Ethereum Up or Down - December 12, 2:00PM-2:05PM ET -> Down at 0.512 ($5.00)
+- 2026-12-12 coin_flip: Manchester City FC vs. Chelsea FC: O/U 3.5 -> Under at 0.582 ($5.00)
 - 2026-12-12 move_ai_clean: Will the price of Solana be between $50 and $60 on December 13? -> No at 0.192 ($5.00)
 - 2026-12-12 move_ai: Will Elon Musk post 90-114 tweets from December 10 to December 12, 2026? -> Yes at 0.141 ($5.00)
 
@@ -78,7 +78,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5934 | 5498/5934 | -1.1% | -$328.24 | 31 | 12 | FAIL |
-| 2 | safe_no_week | 2533 | 2384/2533 | -1.7% | -$214.41 | 36 | 11 | FAIL |
+| 2 | safe_no_week | 2535 | 2386/2535 | -1.7% | -$214.09 | 37 | 9 | FAIL |
 | 3 | fade_move | 1322 | 443/1322 | -6.3% | -$418.65 | 36 | 17 | FAIL |
 | 4 | follow_move | 1184 | 702/1184 | -6.3% | -$375.55 | 35 | 17 | FAIL |
 | 5 | follow_move_big | 593 | 378/593 | -8.6% | -$256.18 | 24 | 4 | FAIL |
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-87 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+85 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.

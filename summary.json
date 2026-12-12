@@ -25,24 +25,24 @@
   "waiting": 24,
   "wrong_question": 0
  },
- "runs_24h": 37,
- "runs_with_problems_24h": 37,
+ "runs_24h": 36,
+ "runs_with_problems_24h": 36,
  "strategies": {
   "coin_flip": {
    "active": true,
-   "break_even_rate": 0.5119,
+   "break_even_rate": 0.5118,
    "days": 37,
    "days_running": 37.4,
-   "open": 373,
-   "open_cost": 1811.2,
-   "p_luck": 0.9981300123623468,
-   "pnl": -1488.53,
-   "roi": -0.03367454114489518,
-   "settled": 8919,
-   "staked": 44203.38,
-   "trades": 9292,
+   "open": 374,
+   "open_cost": 1816.2,
+   "p_luck": 0.9982811281961091,
+   "pnl": -1501.03,
+   "roi": -0.033930483861940405,
+   "settled": 8926,
+   "staked": 44238.38,
+   "trades": 9300,
    "verdict": "yardstick",
-   "wins": 4429
+   "wins": 4431
   },
   "crypto_model": {
    "active": true,
@@ -286,35 +286,35 @@
   },
   "safe_no_week": {
    "active": false,
-   "break_even_rate": 0.9574,
-   "days": 36,
+   "break_even_rate": 0.9575,
+   "days": 37,
    "days_running": 37.4,
-   "open": 11,
-   "open_cost": 55.0,
-   "p_luck": 0.9999520203214154,
-   "pnl": -214.41,
-   "roi": -0.01693264062386205,
-   "settled": 2533,
-   "staked": 12662.56,
+   "open": 9,
+   "open_cost": 45.0,
+   "p_luck": 0.9999507334980852,
+   "pnl": -214.09,
+   "roi": -0.016894375627669173,
+   "settled": 2535,
+   "staked": 12672.56,
    "trades": 2544,
    "verdict": "FAIL",
-   "wins": 2384
+   "wins": 2386
   },
   "sports_favourite": {
    "active": true,
    "break_even_rate": 0.7381,
    "days": 11,
    "days_running": 10.4,
-   "open": 35,
-   "open_cost": 175.0,
-   "p_luck": 0.9821475825406919,
-   "pnl": -252.9,
-   "roi": -0.023241079839225673,
-   "settled": 2177,
-   "staked": 10881.71,
-   "trades": 2212,
+   "open": 39,
+   "open_cost": 195.0,
+   "p_luck": 0.9802518749702822,
+   "pnl": -246.94,
+   "roi": -0.022662081889377187,
+   "settled": 2180,
+   "staked": 10896.71,
+   "trades": 2219,
    "verdict": "too early",
-   "wins": 1564
+   "wins": 1567
   },
   "sports_underdog": {
    "active": false,
@@ -365,6 +365,6 @@
    "wins": 858
   }
  },
- "updated": 1797067641,
- "waiting_on_polymarket": 87
+ "updated": 1797070045,
+ "waiting_on_polymarket": 85
 }
