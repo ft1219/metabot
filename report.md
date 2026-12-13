@@ -1,28 +1,28 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-13 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-13 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 71 | 22/71 | +4.6% | +$15.95 | 22 | 13 | too early |
-| 2 | move_ai | 99 | 31/99 | +0.2% | +$1.02 | 23 | 16 | too early |
-| 3 | nothing_happens_week | 25 | 20/25 | +0.1% | +$0.12 | 4 | 17 | too early |
-| 4 | sports_favourite | 2397 | 1725/2397 | -1.9% | -$232.11 | 12 | 33 | too early |
+| 2 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 16 | too early |
+| 3 | move_ai | 99 | 31/99 | +0.2% | +$1.02 | 23 | 16 | too early |
+| 4 | sports_favourite | 2405 | 1732/2405 | -1.9% | -$224.00 | 12 | 27 | too early |
 | 5 | crypto_model | 67 | 37/67 | -13.9% | -$44.99 | 11 | 23 | too early |
-| 6 | nothing_happens | 38 | 25/38 | -14.6% | -$27.76 | 8 | 12 | too early |
+| 6 | nothing_happens | 39 | 26/39 | -14.0% | -$27.21 | 9 | 11 | too early |
 | 7 | crypto_touch | 30 | 12/30 | -44.0% | -$64.15 | 10 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9264 | 4604/9264 | -3.3% | -$1511.26 | 38 | 284 | yardstick |
+| 11 | coin_flip | 9273 | 4606/9273 | -3.4% | -$1539.09 | 38 | 283 | yardstick |
 
 What each one does:
 
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
-- **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
+- **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
 - **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **nothing_happens**: Stand-alone Yes/No questions outside sports and prices ("Will X say Y?", "Will Z happen by Friday?"), 1-3 days before the end: buy No at 60-90c ("nothing ever happens": people overpay for Yes).
@@ -36,33 +36,33 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
+| Day | move_ai_clean | nothing_happens_week | move_ai | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 |  |  |  | -$33.02 |  |  | -$20.00 |  |  | -$34.23 |
-| 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$30.24 | -$5.00 | -$15.87 |  |  | -$42.75 |
-| 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
-| 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
-| 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
-| 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
-| 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$7.80 | -$13.42 | +$2.48 |  |  | +$34.14 |
-| 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
-| 2026-12-05 | +$19.97 | +$9.97 |  | +$37.85 | -$24.95 | -$5.00 | -$10.00 | +$0.03 |  | -$46.26 |
-| 2026-12-04 | +$4.01 | -$5.99 |  | -$9.97 | +$15.24 | -$1.70 | -$6.29 |  |  | -$18.90 |
+| 2026-12-13 |  | +$0.68 |  | -$24.91 |  | +$0.55 | -$20.00 |  |  | -$62.06 |
+| 2026-12-12 | -$14.61 | -$3.45 | -$19.61 | +$30.89 | -$30.24 | -$5.00 | -$15.87 |  |  | -$42.75 |
+| 2026-12-11 | -$25.00 | +$1.40 | -$30.00 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
+| 2026-12-10 | -$5.00 |  | -$8.52 | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
+| 2026-12-09 | -$5.00 |  | +$0.15 | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
+| 2026-12-08 | -$12.71 | -$10.02 | -$18.18 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
+| 2026-12-07 | +$9.85 | +$12.20 | +$9.85 | -$60.53 | -$7.80 | -$13.42 | +$2.48 |  |  | +$34.14 |
+| 2026-12-06 | +$52.17 |  | +$52.17 | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
+| 2026-12-05 | +$19.97 |  | +$9.97 | +$37.85 | -$24.95 | -$5.00 | -$10.00 | +$0.03 |  | -$46.26 |
+| 2026-12-04 | +$4.01 |  | -$5.99 | -$9.97 | +$15.24 | -$1.70 | -$6.29 |  |  | -$18.90 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-13 move_ai_clean: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
-- 2026-12-13 move_ai: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Trump say "Drone" during his G20 press conference? -> No at 0.662 ($5.00)
-- 2026-12-13 sports_favourite: Nonthaburi 4: Grigoriy Lomakin vs S D Prajwal Dev -> S D Prajwal Dev at 0.789 ($5.00)
+- 2026-12-13 move_ai: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
+- 2026-12-13 sports_favourite: Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs -> FURIA at 0.622 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-13 crypto_touch: Will Ethereum reach $1,500 on December 13? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-13 coin_flip: Dogecoin Up or Down - December 14, 12:30AM-12:45AM ET -> Up at 0.512 ($5.00)
+- 2026-12-13 coin_flip: Bitcoin Up or Down - December 13, 10:20AM-10:25AM ET -> Down at 0.522 ($5.00)
 - 2026-12-13 move_ai_clean: Ethereum Up or Down on December 13? -> Up at 0.392 ($5.00)
-- 2026-12-13 move_ai: Ethereum Up or Down on December 13? -> Up at 0.392 ($5.00)
+- 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
