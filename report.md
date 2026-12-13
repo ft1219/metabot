@@ -1,31 +1,31 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-13 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-13 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 71 | 22/71 | +4.6% | +$15.95 | 22 | 14 | too early |
-| 2 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 16 | too early |
-| 3 | move_ai | 99 | 31/99 | +0.2% | +$1.02 | 23 | 18 | too early |
-| 4 | sports_favourite | 2480 | 1788/2480 | -1.9% | -$232.10 | 12 | 63 | too early |
-| 5 | crypto_model | 67 | 37/67 | -13.9% | -$44.99 | 11 | 23 | too early |
-| 6 | nothing_happens | 39 | 26/39 | -14.0% | -$27.21 | 9 | 11 | too early |
+| 1 | move_ai_clean | 75 | 24/75 | +9.1% | +$33.49 | 23 | 10 | too early |
+| 2 | move_ai | 103 | 33/103 | +3.7% | +$18.56 | 24 | 14 | too early |
+| 3 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 16 | too early |
+| 4 | sports_favourite | 2490 | 1795/2490 | -1.9% | -$231.84 | 12 | 61 | too early |
+| 5 | nothing_happens | 39 | 26/39 | -14.0% | -$27.21 | 9 | 11 | too early |
+| 6 | crypto_model | 75 | 38/75 | -19.6% | -$70.60 | 12 | 15 | too early |
 | 7 | crypto_touch | 30 | 12/30 | -44.0% | -$64.15 | 10 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9397 | 4671/9397 | -3.3% | -$1544.34 | 38 | 269 | yardstick |
+| 11 | coin_flip | 9406 | 4674/9406 | -3.4% | -$1563.94 | 38 | 268 | yardstick |
 
 What each one does:
 
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
-- **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
+- **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
-- **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **nothing_happens**: Stand-alone Yes/No questions outside sports and prices ("Will X say Y?", "Will Z happen by Friday?"), 1-3 days before the end: buy No at 60-90c ("nothing ever happens": people overpay for Yes).
+- **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **crypto_touch**: Daily "What price will Bitcoin (Ethereum, Solana, XRP) hit today?" markets, during the day: work out the chance of touching each level with the options formula and buy the side it rates at least 7c above its price.
 - **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
@@ -36,40 +36,40 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai_clean | nothing_happens_week | move_ai | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
+| Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 |  | +$0.68 |  | -$33.01 |  | +$0.55 | -$20.00 |  |  | -$67.31 |
-| 2026-12-12 | -$14.61 | -$3.45 | -$19.61 | +$30.89 | -$30.24 | -$5.00 | -$15.87 |  |  | -$42.75 |
-| 2026-12-11 | -$25.00 | +$1.40 | -$30.00 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
-| 2026-12-10 | -$5.00 |  | -$8.52 | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
-| 2026-12-09 | -$5.00 |  | +$0.15 | -$8.74 | -$15.24 | +$1.56 | -$3.78 |  |  | +$29.53 |
-| 2026-12-08 | -$12.71 | -$10.02 | -$18.18 | -$61.19 | -$2.17 | -$10.47 | +$5.16 |  |  | +$53.95 |
-| 2026-12-07 | +$9.85 | +$12.20 | +$9.85 | -$60.53 | -$7.80 | -$13.42 | +$2.48 |  |  | +$34.14 |
-| 2026-12-06 | +$52.17 |  | +$52.17 | +$52.92 | +$0.76 |  |  |  |  | -$30.80 |
-| 2026-12-05 | +$19.97 |  | +$9.97 | +$37.85 | -$24.95 | -$5.00 | -$10.00 | +$0.03 |  | -$46.26 |
-| 2026-12-04 | +$4.01 |  | -$5.99 | -$9.97 | +$15.24 | -$1.70 | -$6.29 |  |  | -$18.90 |
+| 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$32.75 | +$0.55 | -$25.62 | -$20.00 |  |  | -$86.92 |
+| 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
+| 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
+| 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 |  | +$10.03 | -$2.58 | +$0.03 |  | -$81.31 |
+| 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | +$1.56 | -$15.24 | -$3.78 |  |  | +$29.53 |
+| 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$10.47 | -$2.17 | +$5.16 |  |  | +$53.95 |
+| 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$13.42 | -$7.80 | +$2.48 |  |  | +$34.14 |
+| 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 |  | +$0.76 |  |  |  | -$30.80 |
+| 2026-12-05 | +$19.97 | +$9.97 |  | +$37.85 | -$5.00 | -$24.95 | -$10.00 | +$0.03 |  | -$46.26 |
+| 2026-12-04 | +$4.01 | -$5.99 |  | -$9.97 | -$1.70 | +$15.24 | -$6.29 |  |  | -$18.90 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-13 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 13? -> No at 0.202 ($5.00)
-- 2026-12-12 nothing_happens_week: Will Trump say "Drone" during his G20 press conference? -> No at 0.662 ($5.00)
 - 2026-12-13 move_ai: Will 1550+ ships transit the Malacca Strait week of December 7? -> Yes at 0.502 ($5.00)
-- 2026-12-13 sports_favourite: Pittsburgh Panthers vs. Georgia Tech Yellow Jackets (W) -> Georgia Tech Yellow Jackets at 0.750 ($5.00)
-- 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
+- 2026-12-12 nothing_happens_week: Will Trump say "Drone" during his G20 press conference? -> No at 0.662 ($5.00)
+- 2026-12-13 sports_favourite: East Carolina Pirates vs. Appalachian State Mountaineers -> Appalachian State Mountaineers at 0.691 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
+- 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-13 crypto_touch: Will Ethereum reach $1,500 on December 13? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-13 coin_flip: Will Hercules de Alicante CF win on 2026-12-13? -> No at 0.632 ($5.00)
+- 2026-12-13 coin_flip: Manchester City FC vs. Bradford City AFC: O/U 3.5 -> Over at 0.612 ($5.00)
 - 2026-12-13 move_ai_clean: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
-- 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
+- 2026-12-13 move_ai: Will the price of Bitcoin be above $48,000 on December 13? -> No at 0.202 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 6 checks, $0.58 of OpenAI credit (limit $1.00 a day). Since the start: 212 checks ($20.90 spent in all); on 119 the AI beat the price by 5c or more and 117 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 57 of the 212 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 184 with a result: AI error 0.243, market price 0.196 (lower is better; always saying 50% scores 0.250); the AI was closer on 66.
-- Checks where it saw no betting odds, 134 with a result: AI error 0.230, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 50.
-28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+Today: 7 checks, $0.66 of OpenAI credit (limit $1.00 a day). Since the start: 213 checks ($20.98 spent in all); on 119 the AI beat the price by 5c or more and 117 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 57 of the 213 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+- All checked markets, 191 with a result: AI error 0.243, market price 0.198 (lower is better; always saying 50% scores 0.250); the AI was closer on 68.
+- Checks where it saw no betting odds, 141 with a result: AI error 0.232, market price 0.196 (lower is better; always saying 50% scores 0.250); the AI was closer on 52.
+22 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
