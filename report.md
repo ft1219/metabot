@@ -1,22 +1,22 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-13 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-13 08:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 71 | 22/71 | +4.6% | +$15.95 | 22 | 13 | too early |
+| 1 | move_ai_clean | 71 | 22/71 | +4.6% | +$15.95 | 22 | 14 | too early |
 | 2 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 16 | too early |
-| 3 | move_ai | 99 | 31/99 | +0.2% | +$1.02 | 23 | 16 | too early |
-| 4 | sports_favourite | 2405 | 1732/2405 | -1.9% | -$224.00 | 12 | 27 | too early |
+| 3 | move_ai | 99 | 31/99 | +0.2% | +$1.02 | 23 | 17 | too early |
+| 4 | sports_favourite | 2414 | 1741/2414 | -1.8% | -$211.49 | 12 | 26 | too early |
 | 5 | crypto_model | 67 | 37/67 | -13.9% | -$44.99 | 11 | 23 | too early |
 | 6 | nothing_happens | 39 | 26/39 | -14.0% | -$27.21 | 9 | 11 | too early |
 | 7 | crypto_touch | 30 | 12/30 | -44.0% | -$64.15 | 10 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9273 | 4606/9273 | -3.4% | -$1539.09 | 38 | 283 | yardstick |
+| 11 | coin_flip | 9274 | 4606/9274 | -3.4% | -$1544.09 | 38 | 289 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | nothing_happens_week | move_ai | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 |  | +$0.68 |  | -$24.91 |  | +$0.55 | -$20.00 |  |  | -$62.06 |
+| 2026-12-13 |  | +$0.68 |  | -$12.40 |  | +$0.55 | -$20.00 |  |  | -$67.06 |
 | 2026-12-12 | -$14.61 | -$3.45 | -$19.61 | +$30.89 | -$30.24 | -$5.00 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | +$1.40 | -$30.00 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 |  | -$8.52 | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
@@ -51,25 +51,25 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-13 move_ai_clean: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
+- 2026-12-13 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 13? -> No at 0.202 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Trump say "Drone" during his G20 press conference? -> No at 0.662 ($5.00)
-- 2026-12-13 move_ai: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
-- 2026-12-13 sports_favourite: Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs -> FURIA at 0.622 ($5.00)
+- 2026-12-13 move_ai: Will the price of Bitcoin be above $48,000 on December 13? -> No at 0.202 ($5.00)
+- 2026-12-13 sports_favourite: M15 Sharm ElSheikh: Saba Purtseladze vs Aristarkh Safonov -> Saba Purtseladze at 0.769 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-13 crypto_touch: Will Ethereum reach $1,500 on December 13? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-13 coin_flip: Bitcoin Up or Down - December 13, 10:20AM-10:25AM ET -> Down at 0.522 ($5.00)
-- 2026-12-13 move_ai_clean: Ethereum Up or Down on December 13? -> Up at 0.392 ($5.00)
+- 2026-12-13 coin_flip: Dogecoin Up or Down - December 13, 6:00PM-7:00PM ET -> Up at 0.512 ($5.00)
+- 2026-12-13 move_ai_clean: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 3 checks, $0.30 of OpenAI credit (limit $1.00 a day). Since the start: 209 checks ($20.62 spent in all); on 117 the AI beat the price by 5c or more and 115 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 55 of the 209 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 4 checks, $0.37 of OpenAI credit (limit $1.00 a day). Since the start: 210 checks ($20.69 spent in all); on 118 the AI beat the price by 5c or more and 116 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 55 of the 210 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 183 with a result: AI error 0.244, market price 0.197 (lower is better; always saying 50% scores 0.250); the AI was closer on 65.
 - Checks where it saw no betting odds, 134 with a result: AI error 0.230, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 50.
-26 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+27 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
