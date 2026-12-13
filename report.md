@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-13 03:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-13 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-13 03:27 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 71 | 22/71 | +4.6% | +$15.95 | 22 | 13 | too early |
 | 2 | move_ai | 99 | 31/99 | +0.2% | +$1.02 | 23 | 16 | too early |
 | 3 | nothing_happens_week | 25 | 20/25 | +0.1% | +$0.12 | 4 | 17 | too early |
-| 4 | sports_favourite | 2352 | 1698/2352 | -1.7% | -$200.07 | 12 | 63 | too early |
+| 4 | sports_favourite | 2363 | 1705/2363 | -1.7% | -$201.93 | 12 | 58 | too early |
 | 5 | crypto_model | 67 | 37/67 | -13.9% | -$44.99 | 11 | 23 | too early |
 | 6 | nothing_happens | 38 | 25/38 | -14.6% | -$27.76 | 8 | 8 | too early |
 | 7 | crypto_touch | 26 | 12/26 | -35.1% | -$44.15 | 9 | 4 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9226 | 4586/9226 | -3.3% | -$1494.67 | 38 | 282 | yardstick |
+| 11 | coin_flip | 9234 | 4591/9234 | -3.3% | -$1488.88 | 38 | 282 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 |  |  |  | -$0.99 |  |  |  |  |  | -$17.64 |
+| 2026-12-13 |  |  |  | -$2.84 |  |  |  |  |  | -$11.86 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$30.24 | -$5.00 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
@@ -54,22 +54,22 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-13 move_ai_clean: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
 - 2026-12-13 move_ai: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Trump say "Drone" during his G20 press conference? -> No at 0.662 ($5.00)
-- 2026-12-13 sports_favourite: W50 Tauranga: Sarah Munroe vs Caitlin Baker -> Caitlin Baker at 0.837 ($5.00)
+- 2026-12-13 sports_favourite: Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs -> G2 at 0.671 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-12 nothing_happens: Will Dario Amodei say "Zuckerberg" during "60 Minutes" extended interview? -> No at 0.851 ($5.00)
 - 2026-12-12 crypto_touch: Will XRP dip to $0.75 on December 12? -> Yes at 0.227 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-13 coin_flip: Dogecoin Up or Down - December 13, 1:15AM-1:20AM ET -> Down at 0.512 ($5.00)
+- 2026-12-13 coin_flip: KSC Lokeren-Temse vs. Club NXT: 1st Half O/U 1.5 -> Under at 0.577 ($5.00)
 - 2026-12-13 move_ai_clean: Ethereum Up or Down on December 13? -> Up at 0.392 ($5.00)
 - 2026-12-13 move_ai: Ethereum Up or Down on December 13? -> Up at 0.392 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 2 checks, $0.22 of OpenAI credit (limit $1.00 a day). Since the start: 208 checks ($20.54 spent in all); on 117 the AI beat the price by 5c or more and 115 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 55 of the 208 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 182 with a result: AI error 0.244, market price 0.197 (lower is better; always saying 50% scores 0.250); the AI was closer on 64.
-- Checks where it saw no betting odds, 133 with a result: AI error 0.231, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 49.
-26 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+- All checked markets, 183 with a result: AI error 0.244, market price 0.197 (lower is better; always saying 50% scores 0.250); the AI was closer on 65.
+- Checks where it saw no betting odds, 134 with a result: AI error 0.230, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 50.
+25 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
