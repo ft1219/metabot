@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-13 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-13 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-13 10:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 71 | 22/71 | +4.6% | +$15.95 | 22 | 14 | too early |
 | 2 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 16 | too early |
 | 3 | move_ai | 99 | 31/99 | +0.2% | +$1.02 | 23 | 18 | too early |
-| 4 | sports_favourite | 2420 | 1745/2420 | -1.8% | -$216.36 | 12 | 44 | too early |
+| 4 | sports_favourite | 2424 | 1749/2424 | -1.7% | -$209.70 | 12 | 48 | too early |
 | 5 | crypto_model | 67 | 37/67 | -13.9% | -$44.99 | 11 | 23 | too early |
 | 6 | nothing_happens | 39 | 26/39 | -14.0% | -$27.21 | 9 | 11 | too early |
 | 7 | crypto_touch | 30 | 12/30 | -44.0% | -$64.15 | 10 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9297 | 4620/9297 | -3.3% | -$1524.65 | 38 | 290 | yardstick |
+| 11 | coin_flip | 9300 | 4620/9300 | -3.3% | -$1539.65 | 38 | 295 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | nothing_happens_week | move_ai | sports_favourite | crypto_model | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 |  | +$0.68 |  | -$17.27 |  | +$0.55 | -$20.00 |  |  | -$47.62 |
+| 2026-12-13 |  | +$0.68 |  | -$10.61 |  | +$0.55 | -$20.00 |  |  | -$62.62 |
 | 2026-12-12 | -$14.61 | -$3.45 | -$19.61 | +$30.89 | -$30.24 | -$5.00 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | +$1.40 | -$30.00 | -$56.83 | +$10.94 | +$2.22 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 |  | -$8.52 | -$19.70 | +$10.03 |  | -$2.58 | +$0.03 |  | -$81.31 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-13 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 13? -> No at 0.202 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Trump say "Drone" during his G20 press conference? -> No at 0.662 ($5.00)
 - 2026-12-13 move_ai: Will 1550+ ships transit the Malacca Strait week of December 7? -> Yes at 0.502 ($5.00)
-- 2026-12-13 sports_favourite: Spread: Umraniyespor (-1.5) -> Batman Petrolspor at 0.847 ($5.00)
+- 2026-12-13 sports_favourite: Spread: AS Cittadella (-1.5) -> Alcione Milano at 0.652 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-13 crypto_touch: Will Ethereum reach $1,500 on December 13? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-13 coin_flip: Bitcoin Up or Down - December 13, 9:45PM-9:50PM ET -> Down at 0.522 ($5.00)
+- 2026-12-13 coin_flip: BNB Up or Down - December 13, 4:55PM-5:00PM ET -> Down at 0.512 ($5.00)
 - 2026-12-13 move_ai_clean: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Doctor Strange die in Avengers: Doomsday? -> No at 0.832 ($5.00)
 
