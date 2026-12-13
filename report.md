@@ -1,22 +1,22 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-13 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-13 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 75 | 24/75 | +9.1% | +$33.49 | 23 | 10 | too early |
-| 2 | move_ai | 103 | 33/103 | +3.7% | +$18.56 | 24 | 14 | too early |
+| 2 | move_ai | 103 | 33/103 | +3.7% | +$18.56 | 24 | 15 | too early |
 | 3 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 16 | too early |
-| 4 | sports_favourite | 2517 | 1811/2517 | -2.1% | -$259.20 | 12 | 57 | too early |
+| 4 | sports_favourite | 2520 | 1813/2520 | -2.1% | -$260.41 | 12 | 62 | too early |
 | 5 | nothing_happens | 39 | 26/39 | -14.0% | -$27.21 | 9 | 11 | too early |
 | 6 | crypto_model | 75 | 38/75 | -19.6% | -$70.60 | 12 | 15 | too early |
 | 7 | crypto_touch | 30 | 12/30 | -44.0% | -$64.15 | 10 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9462 | 4701/9462 | -3.4% | -$1587.12 | 38 | 235 | yardstick |
+| 11 | coin_flip | 9478 | 4710/9478 | -3.4% | -$1583.03 | 38 | 227 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$60.11 | +$0.55 | -$25.62 | -$20.00 |  |  | -$110.09 |
+| 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$61.32 | +$0.55 | -$25.62 | -$20.00 |  |  | -$106.01 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
 | 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 |  | +$10.03 | -$2.58 | +$0.03 |  | -$81.31 |
@@ -52,24 +52,24 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-13 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 13? -> No at 0.202 ($5.00)
-- 2026-12-13 move_ai: Will 1550+ ships transit the Malacca Strait week of December 7? -> Yes at 0.502 ($5.00)
+- 2026-12-13 move_ai: Will "Dr. Seuss' The Grinch" be the #2 US Netflix movie this week? -> Yes at 0.141 ($5.00)
 - 2026-12-12 nothing_happens_week: Will Trump say "Drone" during his G20 press conference? -> No at 0.662 ($5.00)
-- 2026-12-13 sports_favourite: Spread: Auburn Tigers (-45.5) -> Alabama State Hornets at 0.779 ($5.00)
+- 2026-12-13 sports_favourite: Pistons vs. Pacers: O/U 214.5 -> Over at 0.622 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
 - 2026-12-13 crypto_touch: Will Ethereum reach $1,500 on December 13? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-13 coin_flip: Zcash Up or Down - December 14, 3:15AM-3:30AM ET -> Up at 0.512 ($5.00)
+- 2026-12-13 coin_flip: Bitcoin Up or Down - December 14, 2:45PM-3:00PM ET -> Down at 0.522 ($5.00)
 - 2026-12-13 move_ai_clean: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
-- 2026-12-13 move_ai: Will the price of Bitcoin be above $48,000 on December 13? -> No at 0.202 ($5.00)
+- 2026-12-13 move_ai: Will 1550+ ships transit the Malacca Strait week of December 7? -> Yes at 0.502 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 7 checks, $0.66 of OpenAI credit (limit $1.00 a day). Since the start: 213 checks ($20.98 spent in all); on 119 the AI beat the price by 5c or more and 117 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 57 of the 213 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 8 checks, $0.80 of OpenAI credit (limit $1.00 a day). Since the start: 214 checks ($21.12 spent in all); on 120 the AI beat the price by 5c or more and 118 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 58 of the 214 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 191 with a result: AI error 0.243, market price 0.198 (lower is better; always saying 50% scores 0.250); the AI was closer on 68.
 - Checks where it saw no betting odds, 141 with a result: AI error 0.232, market price 0.196 (lower is better; always saying 50% scores 0.250); the AI was closer on 52.
-22 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+23 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
