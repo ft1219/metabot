@@ -33,16 +33,16 @@
    "break_even_rate": 0.5117,
    "days": 39,
    "days_running": 39.9,
-   "open": 205,
-   "open_cost": 1021.24,
-   "p_luck": 0.9922260367824298,
-   "pnl": -1397.36,
-   "roi": -0.028783345534298156,
-   "settled": 9804,
-   "staked": 48547.55,
-   "trades": 10009,
+   "open": 201,
+   "open_cost": 1001.24,
+   "p_luck": 0.9927606754798081,
+   "pnl": -1413.17,
+   "roi": -0.029073007437651482,
+   "settled": 9816,
+   "staked": 48607.55,
+   "trades": 10017,
    "verdict": "yardstick",
-   "wins": 4897
+   "wins": 4902
   },
   "crypto_model": {
    "active": true,
@@ -65,14 +65,14 @@
    "break_even_rate": 0.5042,
    "days": 11,
    "days_running": 12.9,
-   "open": 1,
-   "open_cost": 5.0,
+   "open": 2,
+   "open_cost": 10.0,
    "p_luck": 0.9256770707837373,
    "pnl": -67.59,
    "roi": -0.42046034677264116,
    "settled": 33,
    "staked": 160.75,
-   "trades": 34,
+   "trades": 35,
    "verdict": "too early",
    "wins": 13
   },
@@ -305,16 +305,16 @@
    "break_even_rate": 0.7377,
    "days": 13,
    "days_running": 12.9,
-   "open": 38,
-   "open_cost": 190.0,
-   "p_luck": 0.9891141191998637,
-   "pnl": -288.41,
-   "roi": -0.021529036250885692,
-   "settled": 2680,
-   "staked": 13396.14,
-   "trades": 2718,
+   "open": 40,
+   "open_cost": 200.0,
+   "p_luck": 0.9895640252747899,
+   "pnl": -292.26,
+   "roi": -0.021768201727750635,
+   "settled": 2686,
+   "staked": 13426.14,
+   "trades": 2726,
    "verdict": "too early",
-   "wins": 1925
+   "wins": 1929
   },
   "sports_underdog": {
    "active": false,
@@ -337,16 +337,16 @@
    "break_even_rate": 0.9389,
    "days": 33,
    "days_running": 39.9,
-   "open": 5,
-   "open_cost": 25.0,
-   "p_luck": 0.9999560702703286,
-   "pnl": -331.16,
-   "roi": -0.011152481832643437,
-   "settled": 5941,
-   "staked": 29693.72,
+   "open": 4,
+   "open_cost": 20.0,
+   "p_luck": 0.9999554804026167,
+   "pnl": -330.86,
+   "roi": -0.011140393723788292,
+   "settled": 5942,
+   "staked": 29698.72,
    "trades": 5946,
    "verdict": "FAIL",
-   "wins": 5504
+   "wins": 5505
   },
   "weather_forecast": {
    "active": false,
@@ -365,6 +365,6 @@
    "wins": 858
   }
  },
- "updated": 1797283646,
- "waiting_on_polymarket": 50
+ "updated": 1797286046,
+ "waiting_on_polymarket": 49
 }
