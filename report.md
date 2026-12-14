@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-14 12:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-14 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-14 12:47 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 76 | 24/76 | +7.7% | +$28.49 | 24 | 12 | too early |
 | 2 | move_ai | 104 | 33/104 | +2.7% | +$13.56 | 25 | 18 | too early |
 | 3 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 23 | too early |
-| 4 | sports_favourite | 2620 | 1888/2620 | -1.8% | -$241.12 | 13 | 29 | too early |
+| 4 | sports_favourite | 2621 | 1888/2621 | -1.9% | -$246.12 | 13 | 33 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 10 | too early |
 | 6 | crypto_model | 75 | 38/75 | -19.6% | -$70.60 | 12 | 17 | too early |
 | 7 | crypto_touch | 33 | 13/33 | -42.0% | -$67.59 | 11 | 1 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9691 | 4828/9691 | -3.1% | -$1501.85 | 39 | 214 | yardstick |
+| 11 | coin_flip | 9698 | 4832/9698 | -3.1% | -$1497.82 | 39 | 215 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | -$5.00 | -$5.00 |  | +$28.16 | +$0.87 |  | -$3.44 |  |  | +$82.53 |
+| 2026-12-14 | -$5.00 | -$5.00 |  | +$23.16 | +$0.87 |  | -$3.44 |  |  | +$86.56 |
 | 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$70.18 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-14 move_ai_clean: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 move_ai: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 nothing_happens_week: Will 330+ ships transit the Suez Canal week of December 14? -> No at 0.782 ($5.00)
-- 2026-12-14 sports_favourite: Neftchi Baku PFC vs. Imisli FK: O/U 1.5 -> Over at 0.837 ($5.00)
+- 2026-12-14 sports_favourite: FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih: O/U 1.5 -> Over at 0.808 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-14 crypto_model: Will the price of Ethereum be above $1,400 on December 20? -> No at 0.302 ($5.00)
 - 2026-12-14 crypto_touch: Will Bitcoin reach $49,000 on December 14? -> Yes at 0.302 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-14 coin_flip: BNB Up or Down - December 14, 12:50PM-12:55PM ET -> Down at 0.512 ($5.00)
+- 2026-12-14 coin_flip: FK Karpaty Lviv vs. FK Kryvbas Kryvyi Rih: O/U 3.5 -> Under at 0.684 ($5.00)
 - 2026-12-14 move_ai_clean: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 - 2026-12-14 move_ai: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 
@@ -77,12 +77,12 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | sure_thing | 5940 | 5503/5940 | -1.1% | -$331.49 | 32 | 6 | FAIL |
+| 1 | sure_thing | 5941 | 5504/5941 | -1.1% | -$331.16 | 33 | 5 | FAIL |
 | 2 | safe_no_week | 2538 | 2388/2538 | -1.7% | -$218.88 | 38 | 6 | FAIL |
-| 3 | fade_move | 1326 | 445/1326 | -6.1% | -$406.37 | 38 | 13 | FAIL |
-| 4 | follow_move | 1188 | 704/1188 | -6.4% | -$381.12 | 37 | 13 | FAIL |
+| 3 | fade_move | 1327 | 445/1327 | -6.2% | -$411.37 | 38 | 12 | FAIL |
+| 4 | follow_move | 1189 | 705/1189 | -6.4% | -$379.85 | 37 | 12 | FAIL |
 | 5 | follow_move_big | 595 | 379/595 | -8.7% | -$259.42 | 25 | 2 | FAIL |
-| 6 | follow_move_2 | 757 | 435/757 | -10.5% | -$397.08 | 26 | 10 | FAIL |
+| 6 | follow_move_2 | 758 | 436/758 | -10.5% | -$395.82 | 26 | 9 | FAIL |
 | 7 | sports_underdog | 4486 | 1082/4486 | -11.0% | -$2452.82 | 29 | 2 | FAIL |
 | 8 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 9 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
@@ -105,4 +105,4 @@ No near-gaps today.
 
 Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-54 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+50 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
