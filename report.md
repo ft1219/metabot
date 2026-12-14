@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-14 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-14 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-14 05:27 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 76 | 24/76 | +7.7% | +$28.49 | 24 | 11 | too early |
 | 2 | move_ai | 104 | 33/104 | +2.7% | +$13.56 | 25 | 17 | too early |
 | 3 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 21 | too early |
-| 4 | sports_favourite | 2604 | 1877/2604 | -1.8% | -$236.58 | 13 | 14 | too early |
+| 4 | sports_favourite | 2606 | 1879/2606 | -1.8% | -$234.20 | 13 | 15 | too early |
 | 5 | nothing_happens | 39 | 26/39 | -14.0% | -$27.21 | 9 | 11 | too early |
 | 6 | crypto_model | 75 | 38/75 | -19.6% | -$70.60 | 12 | 15 | too early |
-| 7 | crypto_touch | 32 | 12/32 | -47.6% | -$74.15 | 11 | 0 | too early |
+| 7 | crypto_touch | 32 | 12/32 | -47.6% | -$74.15 | 11 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9620 | 4784/9620 | -3.3% | -$1570.84 | 39 | 197 | yardstick |
+| 11 | coin_flip | 9628 | 4789/9628 | -3.3% | -$1568.53 | 39 | 197 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | -$5.00 | -$5.00 |  | +$32.69 |  |  | -$10.00 |  |  | +$13.54 |
+| 2026-12-14 | -$5.00 | -$5.00 |  | +$35.07 |  |  | -$10.00 |  |  | +$15.85 |
 | 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$70.18 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-14 move_ai_clean: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 - 2026-12-14 move_ai: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 - 2026-12-14 nothing_happens_week: Will 20+ ships transit the Strait of Hormuz week of December 14? -> No at 0.632 ($5.00)
-- 2026-12-14 sports_favourite: Dota 2: Team Synapse vs 4Pirates (BO3) - CIS Battle Group Stage -> Team Synapse at 0.856 ($5.00)
+- 2026-12-14 sports_favourite: Nonthaburi 4: Karan Singh vs Robert Strombachs -> Robert Strombachs at 0.632 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-12 crypto_model: Will the price of Bitcoin be above $46,000 on December 15? -> No at 0.252 ($5.00)
-- 2026-12-13 crypto_touch: Will Ethereum reach $1,500 on December 13? -> Yes at 0.762 ($5.00)
+- 2026-12-14 crypto_touch: Will Bitcoin reach $49,000 on December 14? -> Yes at 0.302 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-14 coin_flip: BNB Up or Down - December 14, 2:15AM-2:30AM ET -> Up at 0.512 ($5.00)
+- 2026-12-14 coin_flip: Gold Up or Down - December 14, 9:45AM-10:00AM ET -> Up at 0.512 ($5.00)
 - 2026-12-14 move_ai_clean: Will the price of XRP be between $0.70 and $0.80 on December 14? -> No at 0.232 ($5.00)
 - 2026-12-14 move_ai: Will the price of XRP be between $0.70 and $0.80 on December 14? -> No at 0.232 ($5.00)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 61 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
