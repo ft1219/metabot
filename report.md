@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-14 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-14 20:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,22 +8,22 @@ Updated 2026-12-14 20:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 79 | 24/79 | +3.5% | +$13.49 | 24 | 10 | too early |
 | 2 | move_ai | 107 | 33/107 | -0.3% | -$1.44 | 25 | 17 | too early |
-| 3 | sports_favourite | 2659 | 1913/2659 | -2.0% | -$263.73 | 13 | 51 | too early |
-| 4 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 21 | too early |
+| 3 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 21 | too early |
+| 4 | sports_favourite | 2672 | 1918/2672 | -2.2% | -$294.43 | 13 | 38 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 10 | too early |
 | 6 | crypto_model | 82 | 38/82 | -26.7% | -$105.60 | 13 | 11 | too early |
 | 7 | crypto_touch | 33 | 13/33 | -42.0% | -$67.59 | 11 | 1 | too early |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9786 | 4884/9786 | -2.9% | -$1418.06 | 39 | 207 | yardstick |
+| 11 | coin_flip | 9797 | 4891/9797 | -2.9% | -$1413.96 | 39 | 204 | yardstick |
 
 What each one does:
 
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
-- **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
 - **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
+- **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
 - **nothing_happens**: Stand-alone Yes/No questions outside sports and prices ("Will X say Y?", "Will Z happen by Friday?"), 1-3 days before the end: buy No at 60-90c ("nothing ever happens": people overpay for Yes).
 - **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **crypto_touch**: Daily "What price will Bitcoin (Ethereum, Solana, XRP) hit today?" markets, during the day: work out the chance of touching each level with the options formula and buy the side it rates at least 7c above its price.
@@ -36,31 +36,31 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
+| Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | -$20.00 | -$20.00 | +$5.54 | -$3.76 | +$0.87 | -$35.00 | -$3.44 | +$0.05 |  | +$166.32 |
-| 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
-| 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
-| 2026-12-11 | -$25.00 | -$30.00 | -$56.83 | +$1.40 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
-| 2026-12-10 | -$5.00 | -$8.52 | -$19.70 |  |  | +$10.03 | -$2.58 | +$0.03 |  | -$81.31 |
-| 2026-12-09 | -$5.00 | +$0.15 | -$8.74 |  | +$1.56 | -$15.24 | -$3.78 |  |  | +$29.53 |
-| 2026-12-08 | -$12.71 | -$18.18 | -$61.19 | -$10.02 | -$10.47 | -$2.17 | +$5.16 |  |  | +$53.95 |
-| 2026-12-07 | +$9.85 | +$9.85 | -$60.53 | +$12.20 | -$13.42 | -$7.80 | +$2.48 |  |  | +$34.14 |
-| 2026-12-06 | +$52.17 | +$52.17 | +$52.92 |  |  | +$0.76 |  |  |  | -$30.80 |
-| 2026-12-05 | +$19.97 | +$9.97 | +$37.85 |  | -$5.00 | -$24.95 | -$10.00 | +$0.03 |  | -$46.26 |
+| 2026-12-14 | -$20.00 | -$20.00 | -$3.76 | -$25.16 | +$0.87 | -$35.00 | -$3.44 | +$0.05 |  | +$170.42 |
+| 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$70.18 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
+| 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
+| 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
+| 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 |  | +$10.03 | -$2.58 | +$0.03 |  | -$81.31 |
+| 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | +$1.56 | -$15.24 | -$3.78 |  |  | +$29.53 |
+| 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$10.47 | -$2.17 | +$5.16 |  |  | +$53.95 |
+| 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$13.42 | -$7.80 | +$2.48 |  |  | +$34.14 |
+| 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 |  | +$0.76 |  |  |  | -$30.80 |
+| 2026-12-05 | +$19.97 | +$9.97 |  | +$37.85 | -$5.00 | -$24.95 | -$10.00 | +$0.03 |  | -$46.26 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-14 move_ai_clean: Will the price of XRP be between $0.70 and $0.80 on December 17? -> No at 0.312 ($5.00)
 - 2026-12-14 move_ai: Will the price of XRP be between $0.70 and $0.80 on December 17? -> No at 0.312 ($5.00)
-- 2026-12-14 sports_favourite: Cleveland State Vikings vs. Akron Zips (W) -> Akron Zips at 0.701 ($5.00)
 - 2026-12-14 nothing_happens_week: Will 330+ ships transit the Suez Canal week of December 14? -> No at 0.782 ($5.00)
+- 2026-12-14 sports_favourite: Cleveland State Vikings vs. Akron Zips (W) -> Akron Zips at 0.701 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-14 crypto_model: Will the price of XRP be between $0.70 and $0.80 on December 17? -> Yes at 0.652 ($3.26)
 - 2026-12-14 crypto_touch: Will Bitcoin reach $49,000 on December 14? -> Yes at 0.302 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-14 coin_flip: UE Sant Andreu vs. Valencia CF: O/U 2.5 -> Over at 0.542 ($5.00)
+- 2026-12-14 coin_flip: Ethereum Up or Down - December 15, 9:00AM-10:00AM ET -> Up at 0.512 ($5.00)
 - 2026-12-14 move_ai_clean: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 move_ai: Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? -> Yes at 0.412 ($5.00)
 
