@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-14 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-14 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-14 10:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 76 | 24/76 | +7.7% | +$28.49 | 24 | 12 | too early |
 | 2 | move_ai | 104 | 33/104 | +2.7% | +$13.56 | 25 | 18 | too early |
 | 3 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 23 | too early |
-| 4 | sports_favourite | 2613 | 1883/2613 | -1.9% | -$244.37 | 13 | 20 | too early |
+| 4 | sports_favourite | 2615 | 1885/2615 | -1.8% | -$241.33 | 13 | 19 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 10 | too early |
 | 6 | crypto_model | 75 | 38/75 | -19.6% | -$70.60 | 12 | 16 | too early |
 | 7 | crypto_touch | 32 | 12/32 | -47.6% | -$74.15 | 11 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9666 | 4811/9666 | -3.2% | -$1542.99 | 39 | 207 | yardstick |
+| 11 | coin_flip | 9675 | 4818/9675 | -3.2% | -$1519.41 | 39 | 206 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | -$5.00 | -$5.00 |  | +$24.90 | +$0.87 |  | -$10.00 |  |  | +$41.39 |
+| 2026-12-14 | -$5.00 | -$5.00 |  | +$27.94 | +$0.87 |  | -$10.00 |  |  | +$64.97 |
 | 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$70.18 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-14 move_ai_clean: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 move_ai: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 nothing_happens_week: Will 330+ ships transit the Suez Canal week of December 14? -> No at 0.782 ($5.00)
-- 2026-12-14 sports_favourite: M15 Monastir: Aristotelis Bezianis vs Ioan Alexandru Teglas -> Aristotelis Bezianis at 0.612 ($5.00)
+- 2026-12-14 sports_favourite: Guanzate: Matisse Bobichon vs Millen Hurrion -> Matisse Bobichon at 0.671 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-14 crypto_model: Will the price of XRP be between $0.70 and $0.80 on December 15? -> Yes at 0.712 ($5.00)
 - 2026-12-14 crypto_touch: Will Bitcoin reach $49,000 on December 14? -> Yes at 0.302 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-14 coin_flip: Will the highest temperature in Singapore be 31°C on December 15? -> Yes at 0.212 ($5.00)
+- 2026-12-14 coin_flip: FC Andorra to score first vs. CD Eldense? -> Yes at 0.478 ($5.00)
 - 2026-12-14 move_ai_clean: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 - 2026-12-14 move_ai: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 
@@ -105,4 +105,4 @@ No near-gaps today.
 
 Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-56 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+55 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
