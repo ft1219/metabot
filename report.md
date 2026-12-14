@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-14 08:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-14 09:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-14 08:47 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 76 | 24/76 | +7.7% | +$28.49 | 24 | 12 | too early |
 | 2 | move_ai | 104 | 33/104 | +2.7% | +$13.56 | 25 | 18 | too early |
 | 3 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 22 | too early |
-| 4 | sports_favourite | 2612 | 1883/2612 | -1.8% | -$239.37 | 13 | 13 | too early |
+| 4 | sports_favourite | 2613 | 1883/2613 | -1.9% | -$244.37 | 13 | 16 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 10 | too early |
 | 6 | crypto_model | 75 | 38/75 | -19.6% | -$70.60 | 12 | 16 | too early |
 | 7 | crypto_touch | 32 | 12/32 | -47.6% | -$74.15 | 11 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9651 | 4804/9651 | -3.2% | -$1536.29 | 39 | 206 | yardstick |
+| 11 | coin_flip | 9660 | 4809/9660 | -3.2% | -$1532.51 | 39 | 205 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | -$5.00 | -$5.00 |  | +$29.90 | +$0.87 |  | -$10.00 |  |  | +$48.09 |
+| 2026-12-14 | -$5.00 | -$5.00 |  | +$24.90 | +$0.87 |  | -$10.00 |  |  | +$51.87 |
 | 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$70.18 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-14 move_ai_clean: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 move_ai: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 nothing_happens_week: Will 7+ ships transit the Strait of Hormuz on any day week of December 14? -> No at 0.722 ($5.00)
-- 2026-12-14 sports_favourite: Counter-Strike: Esport Academy Copenhagen vs NEXT (BO3) - United21 Group A -> Esport Academy Copenhagen at 0.848 ($5.00)
+- 2026-12-14 sports_favourite: Dota 2: 4ikibamboni vs old blood (BO3) - Esports Pro Circuit  Playoffs -> 4ikibamboni at 0.691 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-14 crypto_model: Will the price of XRP be between $0.70 and $0.80 on December 15? -> Yes at 0.712 ($5.00)
 - 2026-12-14 crypto_touch: Will Bitcoin reach $49,000 on December 14? -> Yes at 0.302 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-14 coin_flip: Raptors vs. Hornets: O/U 226.5 -> Over at 0.208 ($5.00)
+- 2026-12-14 coin_flip: XRP Up or Down - December 14, 10:15PM-10:30PM ET -> Down at 0.512 ($5.00)
 - 2026-12-14 move_ai_clean: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 - 2026-12-14 move_ai: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 
