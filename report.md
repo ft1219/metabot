@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-14 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-14 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-14 16:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 76 | 24/76 | +7.7% | +$28.49 | 24 | 12 | too early |
 | 2 | move_ai | 104 | 33/104 | +2.7% | +$13.56 | 25 | 19 | too early |
 | 3 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 23 | too early |
-| 4 | sports_favourite | 2632 | 1893/2632 | -2.0% | -$263.61 | 13 | 48 | too early |
+| 4 | sports_favourite | 2634 | 1894/2634 | -2.0% | -$267.71 | 13 | 54 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 10 | too early |
 | 6 | crypto_model | 75 | 38/75 | -19.6% | -$70.60 | 12 | 18 | too early |
 | 7 | crypto_touch | 33 | 13/33 | -42.0% | -$67.59 | 11 | 1 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9730 | 4850/9730 | -3.0% | -$1463.52 | 39 | 215 | yardstick |
+| 11 | coin_flip | 9735 | 4854/9735 | -3.0% | -$1446.68 | 39 | 218 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | -$5.00 | -$5.00 |  | +$5.67 | +$0.87 |  | -$3.44 |  |  | +$120.86 |
+| 2026-12-14 | -$5.00 | -$5.00 |  | +$1.56 | +$0.87 |  | -$3.44 |  |  | +$137.70 |
 | 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$70.18 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-14 move_ai_clean: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 move_ai: Will 190+ ships transit the Bab el-Mandeb Strait week of December 14? -> Yes at 0.412 ($5.00)
 - 2026-12-14 nothing_happens_week: Will 330+ ships transit the Suez Canal week of December 14? -> No at 0.782 ($5.00)
-- 2026-12-14 sports_favourite: La Paz 2: Samuel Heredia vs Preston Brown -> Samuel Heredia at 0.885 ($5.00)
+- 2026-12-14 sports_favourite: Counter-Strike: Rise Esports vs TravaMonaco (BO3) - CCT Europe Contenders #12 Playoffs -> TravaMonaco at 0.769 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-14 crypto_model: Will the price of XRP be between $0.70 and $0.80 on December 17? -> Yes at 0.652 ($3.26)
 - 2026-12-14 crypto_touch: Will Bitcoin reach $49,000 on December 14? -> Yes at 0.302 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-14 coin_flip: AHL: Providence Bruins vs. Springfield Thunderbirds -> Springfield Thunderbirds at 0.414 ($5.00)
+- 2026-12-14 coin_flip: Solana Up or Down - December 15, 12:15AM-12:30AM ET -> Up at 0.512 ($5.00)
 - 2026-12-14 move_ai_clean: Will Apple (AAPL) close above $335 on December 14? -> No at 0.167 ($5.00)
 - 2026-12-14 move_ai: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 
