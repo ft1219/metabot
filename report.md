@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-14 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-14 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,14 +9,14 @@ Updated 2026-12-14 00:47 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 75 | 24/75 | +9.1% | +$33.49 | 23 | 10 | too early |
 | 2 | move_ai | 103 | 33/103 | +3.7% | +$18.56 | 24 | 16 | too early |
 | 3 | nothing_happens_week | 26 | 21/26 | +0.6% | +$0.80 | 5 | 16 | too early |
-| 4 | sports_favourite | 2566 | 1845/2566 | -2.1% | -$269.66 | 13 | 42 | too early |
+| 4 | sports_favourite | 2576 | 1852/2576 | -2.1% | -$271.93 | 13 | 32 | too early |
 | 5 | nothing_happens | 39 | 26/39 | -14.0% | -$27.21 | 9 | 11 | too early |
 | 6 | crypto_model | 75 | 38/75 | -19.6% | -$70.60 | 12 | 15 | too early |
 | 7 | crypto_touch | 30 | 12/30 | -44.0% | -$64.15 | 10 | 2 | too early |
 | 8 | ladder_gap | 2 | 2/2 | +0.6% | +$0.06 | 2 | 1 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9563 | 4753/9563 | -3.4% | -$1590.89 | 39 | 198 | yardstick |
+| 11 | coin_flip | 9573 | 4756/9573 | -3.4% | -$1611.81 | 39 | 196 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 |  |  |  | -$0.39 |  |  |  |  |  | -$6.51 |
+| 2026-12-14 |  |  |  | -$2.65 |  |  |  |  |  | -$27.43 |
 | 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$70.18 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
@@ -60,7 +60,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-13 crypto_touch: Will Ethereum reach $1,500 on December 13? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-14 coin_flip: Bitcoin Up or Down - December 14, 2:00PM-2:05PM ET -> Up at 0.522 ($5.00)
+- 2026-12-14 coin_flip: NL: Geneve-Servette vs. ZSC Lions -> ZSC Lions at 0.622 ($5.00)
 - 2026-12-13 move_ai_clean: Will Oracle (ORCL) beat quarterly earnings? -> No at 0.322 ($5.00)
 - 2026-12-13 move_ai: Will "Dr. Seuss' The Grinch" be the #2 US Netflix movie this week? -> Yes at 0.141 ($5.00)
 
