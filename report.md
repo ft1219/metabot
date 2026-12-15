@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-15 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,7 +8,7 @@ Updated 2026-12-15 05:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 82 | 25/82 | +7.1% | +$28.48 | 24 | 8 | too early |
 | 2 | move_ai | 110 | 34/110 | +2.5% | +$13.55 | 25 | 16 | too early |
-| 3 | sports_favourite | 2729 | 1963/2729 | -2.0% | -$270.05 | 14 | 21 | too early |
+| 3 | sports_favourite | 2735 | 1965/2735 | -2.1% | -$285.84 | 14 | 20 | too early |
 | 4 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 24 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 11 | too early |
 | 6 | crypto_model | 82 | 38/82 | -26.7% | -$105.60 | 13 | 15 | too early |
@@ -16,7 +16,7 @@ Updated 2026-12-15 05:27 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9901 | 4941/9901 | -3.0% | -$1463.52 | 40 | 204 | yardstick |
+| 11 | coin_flip | 9914 | 4944/9914 | -3.1% | -$1501.24 | 40 | 199 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 |  |  | +$20.24 |  |  |  | -$5.00 |  |  | -$26.42 |
+| 2026-12-15 |  |  | +$4.44 |  |  |  | -$5.00 |  |  | -$64.13 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-15 move_ai_clean: Will the price of Bitcoin be above $44,000 on December 20? -> No at 0.332 ($5.00)
 - 2026-12-15 move_ai: Will the price of Bitcoin be above $44,000 on December 20? -> No at 0.332 ($5.00)
-- 2026-12-15 sports_favourite: Dota 2: 7Hope eSports vs Legends Gaming (BO3) - CIS Battle Group Stage -> Legends Gaming at 0.652 ($5.00)
+- 2026-12-15 sports_favourite: Spread: Adelaide United FC (-1.5) -> Brisbane Roar FC at 0.808 ($5.00)
 - 2026-12-15 nothing_happens_week: Trump announces China tariff decrease by December 18? -> No at 0.900 ($5.00)
 - 2026-12-15 nothing_happens: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
 - 2026-12-15 crypto_model: Will the price of Solana be between $50 and $60 on December 18? -> Yes at 0.762 ($5.00)
 - 2026-12-15 crypto_touch: Will Bitcoin dip to $42,000 on December 15? -> No at 0.792 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: XRP Up or Down - December 15, 3:45PM-3:50PM ET -> Up at 0.502 ($5.00)
+- 2026-12-15 coin_flip: Doncaster Rovers FC vs. Oxford United FC: Oxford United FC O/U 0.5 -> Under at 0.216 ($5.00)
 - 2026-12-14 move_ai_clean: Will the price of XRP be between $0.70 and $0.80 on December 17? -> No at 0.312 ($5.00)
 - 2026-12-14 move_ai: Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026? -> No at 0.542 ($5.00)
 
@@ -101,7 +101,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 ## Price gaps seen today
 
-No near-gaps today.
+2 near-gaps recorded (full sets within a few cents of their payout). Cheapest: "Avengers: Doomsday" Opening Weekend Box Office (yes), 1.004 for a $1 payout.
 
 Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
