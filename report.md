@@ -1,22 +1,22 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 20:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-15 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 83 | 26/83 | +9.4% | +$38.09 | 25 | 9 | too early |
-| 2 | move_ai | 115 | 39/115 | +8.5% | +$48.09 | 26 | 14 | too early |
-| 3 | sports_favourite | 2807 | 2018/2807 | -2.1% | -$290.66 | 14 | 61 | too early |
+| 2 | move_ai | 115 | 39/115 | +8.5% | +$48.09 | 26 | 15 | too early |
+| 3 | sports_favourite | 2814 | 2024/2814 | -2.0% | -$285.47 | 14 | 62 | too early |
 | 4 | nothing_happens_week | 34 | 24/34 | -12.2% | -$20.75 | 7 | 19 | too early |
-| 5 | nothing_happens | 43 | 28/43 | -16.2% | -$34.78 | 11 | 8 | too early |
+| 5 | nothing_happens | 44 | 29/44 | -14.5% | -$31.87 | 11 | 7 | too early |
 | 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 13 | too early |
 | 7 | crypto_touch | 36 | 14/36 | -38.3% | -$67.24 | 12 | 1 | too early |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10049 | 5009/10049 | -3.1% | -$1534.47 | 40 | 238 | yardstick |
+| 11 | coin_flip | 10060 | 5014/10060 | -3.1% | -$1538.39 | 40 | 235 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | +$9.61 | +$34.54 | -$0.37 | -$17.78 | -$8.44 | +$28.61 | -$10.00 |  |  | -$97.37 |
+| 2026-12-15 | +$9.61 | +$34.54 | +$4.82 | -$17.78 | -$5.53 | +$28.61 | -$10.00 |  |  | -$101.28 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
@@ -52,24 +52,24 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-15 move_ai_clean: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
-- 2026-12-15 move_ai: Will UK annual inflation be between 3.7% and 3.8% in November? -> No at 0.492 ($5.00)
-- 2026-12-15 sports_favourite: Northern Colorado Bears vs. Omaha Mavericks (W) -> Northern Colorado Bears at 0.885 ($5.00)
+- 2026-12-15 move_ai: Will "Dune: Part Three" Opening Weekend Box Office be between 70m and 90m? -> No at 0.502 ($5.00)
+- 2026-12-15 sports_favourite: Cincinnati Bearcats vs. Xavier Musketeers (W) -> Xavier Musketeers at 0.612 ($5.00)
 - 2026-12-15 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 18, 2026? -> No at 0.612 ($5.00)
 - 2026-12-15 nothing_happens: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
 - 2026-12-15 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 20? -> No at 0.632 ($5.00)
 - 2026-12-15 crypto_touch: Will Ethereum reach $1,400 on December 15? -> No at 0.482 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: Hyperliquid Up or Down - December 15, 6:10PM-6:15PM ET -> Up at 0.512 ($5.00)
+- 2026-12-15 coin_flip: Will FC Bayern München win on 2026-12-18? -> Yes at 0.750 ($5.00)
 - 2026-12-15 move_ai_clean: Will the price of Solana be between $50 and $60 on December 16? -> No at 0.111 ($5.00)
-- 2026-12-15 move_ai: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
+- 2026-12-15 move_ai: Will UK annual inflation be between 3.7% and 3.8% in November? -> No at 0.492 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 8 checks, $0.72 of OpenAI credit (limit $1.00 a day). Since the start: 230 checks ($22.63 spent in all); on 131 the AI beat the price by 5c or more and 129 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 62 of the 230 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 9 checks, $0.85 of OpenAI credit (limit $1.00 a day). Since the start: 231 checks ($22.76 spent in all); on 132 the AI beat the price by 5c or more and 130 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 63 of the 231 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 208 with a result: AI error 0.235, market price 0.196 (lower is better; always saying 50% scores 0.250); the AI was closer on 75.
 - Checks where it saw no betting odds, 152 with a result: AI error 0.226, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 54.
-22 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+23 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 2 near-gaps recorded (full sets within a few cents of their payout). Cheapest: "Avengers: Doomsday" Opening Weekend Box Office (yes), 1.004 for a $1 payout.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 48 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
