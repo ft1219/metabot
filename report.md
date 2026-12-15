@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-15 20:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-15 20:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 83 | 26/83 | +9.4% | +$38.09 | 25 | 9 | too early |
 | 2 | move_ai | 115 | 39/115 | +8.5% | +$48.09 | 26 | 14 | too early |
-| 3 | sports_favourite | 2798 | 2012/2798 | -2.0% | -$282.35 | 14 | 67 | too early |
+| 3 | sports_favourite | 2807 | 2018/2807 | -2.1% | -$290.66 | 14 | 61 | too early |
 | 4 | nothing_happens_week | 34 | 24/34 | -12.2% | -$20.75 | 7 | 19 | too early |
 | 5 | nothing_happens | 43 | 28/43 | -16.2% | -$34.78 | 11 | 8 | too early |
-| 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 12 | too early |
+| 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 13 | too early |
 | 7 | crypto_touch | 36 | 14/36 | -38.3% | -$67.24 | 12 | 1 | too early |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10041 | 5004/10041 | -3.1% | -$1545.24 | 40 | 238 | yardstick |
+| 11 | coin_flip | 10049 | 5009/10049 | -3.1% | -$1534.47 | 40 | 238 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | +$9.61 | +$34.54 | +$7.94 | -$17.78 | -$8.44 | +$28.61 | -$10.00 |  |  | -$108.14 |
+| 2026-12-15 | +$9.61 | +$34.54 | -$0.37 | -$17.78 | -$8.44 | +$28.61 | -$10.00 |  |  | -$97.37 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-15 move_ai_clean: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
 - 2026-12-15 move_ai: Will UK annual inflation be between 3.7% and 3.8% in November? -> No at 0.492 ($5.00)
-- 2026-12-15 sports_favourite: Spread: Ohio State Buckeyes (-22.5) -> Stony Brook Seawolves at 0.642 ($5.00)
+- 2026-12-15 sports_favourite: Northern Colorado Bears vs. Omaha Mavericks (W) -> Northern Colorado Bears at 0.885 ($5.00)
 - 2026-12-15 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 18, 2026? -> No at 0.612 ($5.00)
 - 2026-12-15 nothing_happens: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
-- 2026-12-15 crypto_model: Will the price of Ethereum be above $1,400 on December 15? -> No at 0.672 ($5.00)
+- 2026-12-15 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 20? -> No at 0.632 ($5.00)
 - 2026-12-15 crypto_touch: Will Ethereum reach $1,400 on December 15? -> No at 0.482 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: Solana Up or Down - December 16, 2:10AM-2:15AM ET -> Down at 0.512 ($5.00)
+- 2026-12-15 coin_flip: Hyperliquid Up or Down - December 15, 6:10PM-6:15PM ET -> Up at 0.512 ($5.00)
 - 2026-12-15 move_ai_clean: Will the price of Solana be between $50 and $60 on December 16? -> No at 0.111 ($5.00)
 - 2026-12-15 move_ai: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
 
