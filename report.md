@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-15 18:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,7 +8,7 @@ Updated 2026-12-15 18:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 83 | 26/83 | +9.4% | +$38.09 | 25 | 9 | too early |
 | 2 | move_ai | 111 | 35/111 | +4.3% | +$23.16 | 26 | 18 | too early |
-| 3 | sports_favourite | 2785 | 2002/2785 | -2.0% | -$285.23 | 14 | 72 | too early |
+| 3 | sports_favourite | 2788 | 2004/2788 | -2.1% | -$287.85 | 14 | 71 | too early |
 | 4 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 25 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 11 | too early |
 | 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 12 | too early |
@@ -16,7 +16,7 @@ Updated 2026-12-15 18:07 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10024 | 4994/10024 | -3.1% | -$1555.46 | 40 | 231 | yardstick |
+| 11 | coin_flip | 10028 | 4996/10028 | -3.1% | -$1555.94 | 40 | 235 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | +$9.61 | +$9.61 | +$5.06 |  |  | +$28.61 | -$10.00 |  |  | -$118.35 |
+| 2026-12-15 | +$9.61 | +$9.61 | +$2.44 |  |  | +$28.61 | -$10.00 |  |  | -$118.84 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-15 move_ai_clean: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
 - 2026-12-15 move_ai: Will UK annual inflation be between 3.7% and 3.8% in November? -> No at 0.492 ($5.00)
-- 2026-12-15 sports_favourite: Spread: Sevilla FC (-1.5) -> FC Cartagena at 0.661 ($5.00)
+- 2026-12-15 sports_favourite: Counter-Strike: Fortress vs Young27 (BO3) - CCT Europe Contenders #12 Playoffs -> Young27 at 0.750 ($5.00)
 - 2026-12-15 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 18, 2026? -> No at 0.612 ($5.00)
 - 2026-12-15 nothing_happens: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
 - 2026-12-15 crypto_model: Will the price of Ethereum be above $1,400 on December 15? -> No at 0.672 ($5.00)
 - 2026-12-15 crypto_touch: Will Ethereum reach $1,400 on December 15? -> No at 0.482 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: SHL: Bjoerkloeven vs. Rögle -> Bjoerkloeven at 0.404 ($5.00)
+- 2026-12-15 coin_flip: Solana Up or Down - December 16, 11:55AM-12:00PM ET -> Down at 0.512 ($5.00)
 - 2026-12-15 move_ai_clean: Will the price of Solana be between $50 and $60 on December 16? -> No at 0.111 ($5.00)
 - 2026-12-15 move_ai: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
 
