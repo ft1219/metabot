@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-15 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-15 00:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 82 | 25/82 | +7.1% | +$28.48 | 24 | 7 | too early |
 | 2 | move_ai | 110 | 34/110 | +2.5% | +$13.55 | 25 | 15 | too early |
-| 3 | sports_favourite | 2705 | 1945/2705 | -2.1% | -$277.24 | 14 | 38 | too early |
-| 4 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 23 | too early |
+| 3 | sports_favourite | 2706 | 1946/2706 | -2.0% | -$275.90 | 14 | 37 | too early |
+| 4 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 24 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 10 | too early |
 | 6 | crypto_model | 82 | 38/82 | -26.7% | -$105.60 | 13 | 15 | too early |
 | 7 | crypto_touch | 34 | 14/34 | -34.5% | -$57.24 | 11 | 1 | too early |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9849 | 4916/9849 | -3.0% | -$1448.51 | 40 | 200 | yardstick |
+| 11 | coin_flip | 9852 | 4918/9852 | -3.0% | -$1444.00 | 40 | 205 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 |  |  | +$13.05 |  |  |  |  |  |  | -$11.41 |
+| 2026-12-15 |  |  | +$14.39 |  |  |  |  |  |  | -$6.89 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
@@ -54,13 +54,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-14 move_ai_clean: Will the price of XRP be between $0.70 and $0.80 on December 17? -> No at 0.312 ($5.00)
 - 2026-12-14 move_ai: Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026? -> No at 0.542 ($5.00)
 - 2026-12-15 sports_favourite: UTEP Miners vs. Bakersfield Roadrunners (W) -> UTEP Miners at 0.681 ($5.00)
-- 2026-12-15 nothing_happens_week: Will "Avengers: Doomsday" score at least 85 on the Rotten Tomatoes Tomatometer? -> No at 0.662 ($5.00)
+- 2026-12-15 nothing_happens_week: Trump announces China tariff decrease by December 18? -> No at 0.900 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
 - 2026-12-15 crypto_model: Will the price of Solana be between $50 and $60 on December 18? -> Yes at 0.762 ($5.00)
 - 2026-12-14 crypto_touch: Will XRP dip to $0.75 on December 14? -> Yes at 0.326 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: Solana Up or Down - December 15, 12:20PM-12:25PM ET -> Down at 0.512 ($5.00)
+- 2026-12-15 coin_flip: Bitcoin Up or Down - December 14, 10:20PM-10:25PM ET -> Down at 0.522 ($5.00)
 - 2026-12-14 move_ai_clean: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 move_ai: Will the price of XRP be between $0.70 and $0.80 on December 17? -> No at 0.312 ($5.00)
 
