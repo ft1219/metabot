@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 12:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-15 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-15 12:47 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 82 | 25/82 | +7.1% | +$28.48 | 24 | 10 | too early |
 | 2 | move_ai | 110 | 34/110 | +2.5% | +$13.55 | 25 | 18 | too early |
-| 3 | sports_favourite | 2752 | 1977/2752 | -2.1% | -$289.09 | 14 | 56 | too early |
+| 3 | sports_favourite | 2753 | 1978/2753 | -2.1% | -$288.26 | 14 | 58 | too early |
 | 4 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 24 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 11 | too early |
 | 6 | crypto_model | 82 | 38/82 | -26.7% | -$105.60 | 13 | 18 | too early |
-| 7 | crypto_touch | 35 | 14/35 | -36.4% | -$62.24 | 12 | 2 | too early |
+| 7 | crypto_touch | 36 | 14/36 | -38.3% | -$67.24 | 12 | 1 | too early |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9967 | 4965/9967 | -3.2% | -$1565.11 | 40 | 226 | yardstick |
+| 11 | coin_flip | 9973 | 4967/9973 | -3.2% | -$1575.60 | 40 | 228 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 |  |  | +$1.19 |  |  |  | -$5.00 |  |  | -$128.01 |
+| 2026-12-15 |  |  | +$2.03 |  |  |  | -$10.00 |  |  | -$138.50 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-15 move_ai_clean: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
 - 2026-12-15 move_ai: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
-- 2026-12-15 sports_favourite: La Paz 2: Franco Agamenone vs Alex Hernandez -> Franco Agamenone at 0.720 ($5.00)
+- 2026-12-15 sports_favourite: Canisius Golden Griffins vs. Wright State Raiders (W) -> Wright State Raiders at 0.661 ($5.00)
 - 2026-12-15 nothing_happens_week: Trump announces China tariff decrease by December 18? -> No at 0.900 ($5.00)
 - 2026-12-15 nothing_happens: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
 - 2026-12-15 crypto_model: Will the price of Solana be between $50 and $60 on December 19? -> Yes at 0.712 ($5.00)
 - 2026-12-15 crypto_touch: Will Ethereum reach $1,400 on December 15? -> No at 0.482 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: Will Tala'ea El Gaish SC win on 2026-12-16? -> No at 0.711 ($5.00)
+- 2026-12-15 coin_flip: Ethereum Up or Down - December 15, 10:00PM-10:05PM ET -> Up at 0.512 ($5.00)
 - 2026-12-15 move_ai_clean: Will the price of Solana be between $50 and $60 on December 16? -> No at 0.111 ($5.00)
 - 2026-12-15 move_ai: Will the price of Solana be between $50 and $60 on December 16? -> No at 0.111 ($5.00)
 
