@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-15 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,22 +8,22 @@ Updated 2026-12-15 00:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 82 | 25/82 | +7.1% | +$28.48 | 24 | 7 | too early |
 | 2 | move_ai | 110 | 34/110 | +2.5% | +$13.55 | 25 | 15 | too early |
-| 3 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 23 | too early |
-| 4 | sports_favourite | 2700 | 1940/2700 | -2.1% | -$286.46 | 14 | 42 | too early |
+| 3 | sports_favourite | 2705 | 1945/2705 | -2.1% | -$277.24 | 14 | 38 | too early |
+| 4 | nothing_happens_week | 28 | 22/28 | -2.1% | -$2.96 | 6 | 23 | too early |
 | 5 | nothing_happens | 40 | 27/40 | -13.2% | -$26.34 | 10 | 10 | too early |
-| 6 | crypto_model | 82 | 38/82 | -26.7% | -$105.60 | 13 | 14 | too early |
+| 6 | crypto_model | 82 | 38/82 | -26.7% | -$105.60 | 13 | 15 | too early |
 | 7 | crypto_touch | 34 | 14/34 | -34.5% | -$57.24 | 11 | 1 | too early |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 9843 | 4914/9843 | -3.0% | -$1438.02 | 40 | 198 | yardstick |
+| 11 | coin_flip | 9849 | 4916/9849 | -3.0% | -$1448.51 | 40 | 200 | yardstick |
 
 What each one does:
 
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
-- **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **sports_favourite**: Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
+- **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **nothing_happens**: Stand-alone Yes/No questions outside sports and prices ("Will X say Y?", "Will Z happen by Friday?"), 1-3 days before the end: buy No at 60-90c ("nothing ever happens": people overpay for Yes).
 - **crypto_model**: Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **crypto_touch**: Daily "What price will Bitcoin (Ethereum, Solana, XRP) hit today?" markets, during the day: work out the chance of touching each level with the options formula and buy the side it rates at least 7c above its price.
@@ -36,31 +36,31 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai_clean | move_ai | nothing_happens_week | sports_favourite | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
+| Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 |  |  |  | +$3.82 |  |  |  |  |  | -$0.92 |
-| 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | -$21.01 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
-| 2026-12-13 | +$17.54 | +$17.54 | +$0.68 | -$70.18 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
-| 2026-12-12 | -$14.61 | -$19.61 | -$3.45 | +$30.89 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
-| 2026-12-11 | -$25.00 | -$30.00 | +$1.40 | -$56.83 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
-| 2026-12-10 | -$5.00 | -$8.52 |  | -$19.70 |  | +$10.03 | -$2.58 | +$0.03 |  | -$81.31 |
-| 2026-12-09 | -$5.00 | +$0.15 |  | -$8.74 | +$1.56 | -$15.24 | -$3.78 |  |  | +$29.53 |
-| 2026-12-08 | -$12.71 | -$18.18 | -$10.02 | -$61.19 | -$10.47 | -$2.17 | +$5.16 |  |  | +$53.95 |
-| 2026-12-07 | +$9.85 | +$9.85 | +$12.20 | -$60.53 | -$13.42 | -$7.80 | +$2.48 |  |  | +$34.14 |
-| 2026-12-06 | +$52.17 | +$52.17 |  | +$52.92 |  | +$0.76 |  |  |  | -$30.80 |
+| 2026-12-15 |  |  | +$13.05 |  |  |  |  |  |  | -$11.41 |
+| 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
+| 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
+| 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
+| 2026-12-11 | -$25.00 | -$30.00 | -$56.83 | +$1.40 | +$2.22 | +$10.94 | -$3.27 |  |  | -$21.60 |
+| 2026-12-10 | -$5.00 | -$8.52 | -$19.70 |  |  | +$10.03 | -$2.58 | +$0.03 |  | -$81.31 |
+| 2026-12-09 | -$5.00 | +$0.15 | -$8.74 |  | +$1.56 | -$15.24 | -$3.78 |  |  | +$29.53 |
+| 2026-12-08 | -$12.71 | -$18.18 | -$61.19 | -$10.02 | -$10.47 | -$2.17 | +$5.16 |  |  | +$53.95 |
+| 2026-12-07 | +$9.85 | +$9.85 | -$60.53 | +$12.20 | -$13.42 | -$7.80 | +$2.48 |  |  | +$34.14 |
+| 2026-12-06 | +$52.17 | +$52.17 | +$52.92 |  |  | +$0.76 |  |  |  | -$30.80 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-14 move_ai_clean: Will the price of XRP be between $0.70 and $0.80 on December 17? -> No at 0.312 ($5.00)
 - 2026-12-14 move_ai: Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026? -> No at 0.542 ($5.00)
+- 2026-12-15 sports_favourite: UTEP Miners vs. Bakersfield Roadrunners (W) -> UTEP Miners at 0.681 ($5.00)
 - 2026-12-15 nothing_happens_week: Will "Avengers: Doomsday" score at least 85 on the Rotten Tomatoes Tomatometer? -> No at 0.662 ($5.00)
-- 2026-12-15 sports_favourite: Spread: Arizona State Sun Devils (-3.5) -> Oregon State Beavers at 0.622 ($5.00)
 - 2026-12-13 nothing_happens: Will Melania say "Ukraine" during the G20 Fostering the Future Together event? -> No at 0.752 ($5.00)
-- 2026-12-15 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 18? -> No at 0.632 ($5.00)
+- 2026-12-15 crypto_model: Will the price of Solana be between $50 and $60 on December 18? -> Yes at 0.762 ($5.00)
 - 2026-12-14 crypto_touch: Will XRP dip to $0.75 on December 14? -> Yes at 0.326 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: Ethereum Up or Down - December 15, 1:15AM-1:20AM ET -> Up at 0.512 ($5.00)
+- 2026-12-15 coin_flip: Solana Up or Down - December 15, 12:20PM-12:25PM ET -> Down at 0.512 ($5.00)
 - 2026-12-14 move_ai_clean: Will Gold (XAUUSD) hit (HIGH) $3,850 Week of December 14 2026? -> Yes at 0.259 ($5.00)
 - 2026-12-14 move_ai: Will the price of XRP be between $0.70 and $0.80 on December 17? -> No at 0.312 ($5.00)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 49 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
