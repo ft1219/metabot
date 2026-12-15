@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-15 22:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,7 +8,7 @@ Updated 2026-12-15 22:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 84 | 26/84 | +8.0% | +$33.09 | 25 | 8 | too early |
 | 2 | move_ai | 118 | 39/118 | +5.7% | +$33.09 | 26 | 12 | too early |
-| 3 | sports_favourite | 2825 | 2032/2825 | -2.1% | -$293.03 | 14 | 59 | too early |
+| 3 | sports_favourite | 2832 | 2039/2832 | -2.0% | -$278.06 | 14 | 60 | too early |
 | 4 | nothing_happens_week | 34 | 24/34 | -12.2% | -$20.75 | 7 | 19 | too early |
 | 5 | nothing_happens | 44 | 29/44 | -14.5% | -$31.87 | 11 | 7 | too early |
 | 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 14 | too early |
@@ -16,7 +16,7 @@ Updated 2026-12-15 22:07 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10077 | 5027/10077 | -3.0% | -$1498.79 | 40 | 226 | yardstick |
+| 11 | coin_flip | 10086 | 5030/10086 | -3.0% | -$1521.25 | 40 | 225 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-15 | +$4.61 | +$19.54 | -$2.74 | -$17.78 | -$5.53 | +$28.61 | -$10.00 |  |  | -$61.68 |
+| 2026-12-15 | +$4.61 | +$19.54 | +$12.23 | -$17.78 | -$5.53 | +$28.61 | -$10.00 |  |  | -$84.15 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | +$30.89 | -$3.45 | -$5.00 | -$30.24 | -$15.87 |  |  | -$42.75 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-15 move_ai_clean: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
 - 2026-12-15 move_ai: Will "Dune: Part Three" Opening Weekend Box Office be between 70m and 90m? -> No at 0.502 ($5.00)
-- 2026-12-15 sports_favourite: Flames vs. Sabres: O/U 4.5 -> Over at 0.818 ($5.00)
+- 2026-12-15 sports_favourite: Spread: Texas Tech Red Raiders (-38.5) -> Incarnate Word Cardinals at 0.632 ($5.00)
 - 2026-12-15 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 18, 2026? -> No at 0.612 ($5.00)
 - 2026-12-15 nothing_happens: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
 - 2026-12-15 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 21? -> No at 0.652 ($5.00)
 - 2026-12-15 crypto_touch: Will Ethereum reach $1,400 on December 15? -> No at 0.482 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: Solana Up or Down - December 15, 10:20PM-10:25PM ET -> Up at 0.512 ($5.00)
+- 2026-12-15 coin_flip: Zcash Up or Down - December 15, 8:05PM-8:10PM ET -> Down at 0.512 ($5.00)
 - 2026-12-15 move_ai_clean: Will the price of Solana be between $50 and $60 on December 16? -> No at 0.111 ($5.00)
 - 2026-12-15 move_ai: Will UK annual inflation be between 3.7% and 3.8% in November? -> No at 0.492 ($5.00)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 2 near-gaps recorded (full sets within a few cents of their payout). Cheapest: "Avengers: Doomsday" Opening Weekend Box Office (yes), 1.004 for a $1 payout.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 48 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
