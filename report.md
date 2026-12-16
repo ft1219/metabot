@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-16 08:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-16 08:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,7 +8,7 @@ Updated 2026-12-16 08:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 84 | 26/84 | +8.0% | +$33.09 | 25 | 10 | too early |
 | 2 | move_ai | 119 | 39/119 | +4.8% | +$28.09 | 27 | 13 | too early |
-| 3 | sports_favourite | 2911 | 2100/2911 | -1.7% | -$247.12 | 15 | 46 | FAIL |
+| 3 | sports_favourite | 2912 | 2100/2912 | -1.7% | -$252.12 | 15 | 53 | FAIL |
 | 4 | nothing_happens_week | 36 | 26/36 | -9.0% | -$16.17 | 8 | 19 | too early |
 | 5 | nothing_happens | 46 | 30/46 | -14.9% | -$34.20 | 12 | 6 | FAIL |
 | 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 15 | FAIL |
@@ -16,7 +16,7 @@ Updated 2026-12-16 08:07 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10213 | 5084/10213 | -3.3% | -$1648.86 | 41 | 210 | yardstick |
+| 11 | coin_flip | 10218 | 5086/10218 | -3.3% | -$1654.53 | 41 | 213 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 |  | -$5.00 | +$24.40 | +$4.57 | -$2.33 |  | +$1.32 |  |  | -$108.37 |
+| 2026-12-16 |  | -$5.00 | +$19.40 | +$4.57 | -$2.33 |  | +$1.32 |  |  | -$114.05 |
 | 2026-12-15 | +$4.61 | +$19.54 | +$18.77 | -$17.78 | -$5.53 | +$28.61 | -$10.00 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-16 move_ai_clean: Will Ethereum dip to $1,300 December 14-20? -> Yes at 0.412 ($5.00)
 - 2026-12-16 move_ai: Will Ethereum dip to $1,300 December 14-20? -> Yes at 0.412 ($5.00)
-- 2026-12-16 sports_favourite: Counter-Strike: Iran vs Argentina (BO1) - IESF World Championship Group B -> Argentina at 0.622 ($5.00)
+- 2026-12-16 sports_favourite: Counter-Strike: Alliance vs Coinstep United (BO3) - Svenska Cupen Group A -> Alliance at 0.885 ($5.00)
 - 2026-12-16 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $7M on its 5th weekend? -> No at 0.653 ($5.00)
 - 2026-12-16 nothing_happens: Will Trump's approval rating be at least 38.0 on December 18, 2026? -> No at 0.662 ($5.00)
 - 2026-12-16 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 19? -> No at 0.592 ($5.00)
 - 2026-12-16 crypto_touch: Will Bitcoin dip to $42,000 on December 16? -> No at 0.763 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-16 coin_flip: Lipscomb Bisons vs. Western Kentucky Hilltoppers: O/U 160.5 -> Over at 0.586 ($5.00)
+- 2026-12-16 coin_flip: Ethereum Up or Down - December 16, 8:45PM-8:50PM ET -> Down at 0.512 ($5.00)
 - 2026-12-16 move_ai_clean: Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m? -> Yes at 0.250 ($5.00)
 - 2026-12-16 move_ai: Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m? -> Yes at 0.250 ($5.00)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 48 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
