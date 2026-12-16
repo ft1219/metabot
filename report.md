@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-16 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-16 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,7 +8,7 @@ Updated 2026-12-16 04:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 84 | 26/84 | +8.0% | +$33.09 | 25 | 9 | too early |
 | 2 | move_ai | 119 | 39/119 | +4.8% | +$28.09 | 27 | 12 | too early |
-| 3 | sports_favourite | 2869 | 2068/2869 | -1.8% | -$259.35 | 15 | 61 | FAIL |
+| 3 | sports_favourite | 2877 | 2074/2877 | -1.8% | -$259.94 | 15 | 53 | FAIL |
 | 4 | nothing_happens_week | 36 | 26/36 | -9.0% | -$16.17 | 8 | 19 | too early |
 | 5 | nothing_happens | 46 | 30/46 | -14.9% | -$34.20 | 12 | 5 | FAIL |
 | 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 15 | FAIL |
@@ -16,7 +16,7 @@ Updated 2026-12-16 04:07 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10156 | 5060/10156 | -3.2% | -$1593.53 | 41 | 219 | yardstick |
+| 11 | coin_flip | 10165 | 5065/10165 | -3.2% | -$1592.81 | 41 | 218 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 |  | -$5.00 | +$12.16 | +$4.57 | -$2.33 |  |  |  |  | -$53.05 |
+| 2026-12-16 |  | -$5.00 | +$11.58 | +$4.57 | -$2.33 |  |  |  |  | -$52.33 |
 | 2026-12-15 | +$4.61 | +$19.54 | +$18.77 | -$17.78 | -$5.53 | +$28.61 | -$10.00 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
@@ -60,7 +60,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-15 crypto_touch: Will Ethereum reach $1,400 on December 15? -> No at 0.482 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-16 coin_flip: Bitcoin Up or Down - December 16, 8:35AM-8:40AM ET -> Down at 0.522 ($5.00)
+- 2026-12-16 coin_flip: BNB Up or Down - December 16, 1:15PM-1:20PM ET -> Up at 0.512 ($5.00)
 - 2026-12-15 move_ai_clean: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
 - 2026-12-15 move_ai: Will "Dune: Part Three" Opening Weekend Box Office be between 70m and 90m? -> No at 0.502 ($5.00)
 
