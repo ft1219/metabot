@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-16 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-16 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-16 16:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 84 | 26/84 | +8.0% | +$33.09 | 25 | 11 | too early |
 | 2 | move_ai | 120 | 40/120 | +5.6% | +$33.24 | 27 | 14 | too early |
-| 3 | sports_favourite | 2970 | 2145/2970 | -1.7% | -$253.13 | 15 | 82 | FAIL |
+| 3 | sports_favourite | 2973 | 2147/2973 | -1.7% | -$256.19 | 15 | 87 | FAIL |
 | 4 | nothing_happens_week | 36 | 26/36 | -9.0% | -$16.17 | 8 | 19 | too early |
 | 5 | nothing_happens | 46 | 30/46 | -14.9% | -$34.20 | 12 | 7 | FAIL |
-| 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 23 | FAIL |
+| 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 25 | FAIL |
 | 7 | crypto_touch | 37 | 15/37 | -36.5% | -$65.92 | 13 | 2 | FAIL |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10273 | 5115/10273 | -3.2% | -$1643.95 | 41 | 246 | yardstick |
+| 11 | coin_flip | 10282 | 5117/10282 | -3.3% | -$1665.19 | 41 | 245 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 |  | +$0.15 | +$18.39 | +$4.57 | -$2.33 |  | +$1.32 |  |  | -$103.47 |
+| 2026-12-16 |  | +$0.15 | +$15.33 | +$4.57 | -$2.33 |  | +$1.32 |  |  | -$124.70 |
 | 2026-12-15 | +$4.61 | +$19.54 | +$18.77 | -$17.78 | -$5.53 | +$28.61 | -$10.00 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-16 move_ai_clean: Will Microsoft Corporation (MSFT) hit (LOW) $412.50 Week of December 14 2026? -> Yes at 0.661 ($5.00)
 - 2026-12-16 move_ai: Will Microsoft Corporation (MSFT) hit (LOW) $412.50 Week of December 14 2026? -> Yes at 0.661 ($5.00)
-- 2026-12-16 sports_favourite: NL: Bern vs. Lugano -> Bern at 0.672 ($5.00)
+- 2026-12-16 sports_favourite: Counter-Strike: DEFEATERS vs Fever Squad (BO3) - ESEA European Finals Playoffs -> Fever Squad at 0.769 ($5.00)
 - 2026-12-16 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $7M on its 5th weekend? -> No at 0.653 ($5.00)
 - 2026-12-16 nothing_happens: Will Magneto die in Avengers: Doomsday? -> No at 0.825 ($5.00)
-- 2026-12-16 crypto_model: Will the price of Solana be between $50 and $60 on December 22? -> Yes at 0.662 ($5.00)
+- 2026-12-16 crypto_model: Will the price of Solana be above $50 on December 19? -> Yes at 0.821 ($5.00)
 - 2026-12-16 crypto_touch: Will Ethereum dip to $1,300 on December 16? -> No at 0.672 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-16 coin_flip: Spurs vs. Raptors: O/U 227.5 -> Over at 0.321 ($5.00)
+- 2026-12-16 coin_flip: Hyperliquid Up or Down - December 17, 6:10AM-6:15AM ET -> Up at 0.512 ($5.00)
 - 2026-12-16 move_ai_clean: Will Ethereum dip to $1,300 December 14-20? -> Yes at 0.412 ($5.00)
 - 2026-12-16 move_ai: Democratic 2028 presidential odds 66-68% on December 18? -> No at 0.312 ($5.00)
 
@@ -79,14 +79,14 @@ These were judged and failed, so they make no new trades. Their trades still ope
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5942 | 5505/5942 | -1.1% | -$330.86 | 33 | 4 | FAIL |
 | 2 | safe_no_week | 2538 | 2388/2538 | -1.7% | -$218.88 | 38 | 6 | FAIL |
-| 3 | fade_move | 1327 | 445/1327 | -6.2% | -$411.37 | 38 | 12 | FAIL |
-| 4 | follow_move | 1189 | 705/1189 | -6.4% | -$379.85 | 37 | 12 | FAIL |
+| 3 | fade_move | 1328 | 445/1328 | -6.3% | -$416.37 | 39 | 11 | FAIL |
+| 4 | follow_move | 1190 | 706/1190 | -6.4% | -$378.09 | 38 | 11 | FAIL |
 | 5 | follow_move_big | 595 | 379/595 | -8.7% | -$259.42 | 25 | 2 | FAIL |
-| 6 | follow_move_2 | 758 | 436/758 | -10.5% | -$395.82 | 26 | 9 | FAIL |
+| 6 | follow_move_2 | 759 | 437/759 | -10.4% | -$394.06 | 27 | 8 | FAIL |
 | 7 | sports_underdog | 4487 | 1082/4487 | -11.0% | -$2457.82 | 30 | 1 | FAIL |
 | 8 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 9 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
-| 10 | follow_move_cheap | 462 | 130/462 | -23.2% | -$535.54 | 25 | 5 | FAIL |
+| 10 | follow_move_cheap | 463 | 130/463 | -23.3% | -$540.54 | 26 | 4 | FAIL |
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **safe_no_week** (stopped 2026-12-02): Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
@@ -105,4 +105,4 @@ No near-gaps today.
 
 Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-48 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+44 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
