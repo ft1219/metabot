@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-16 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-16 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-16 17:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 86 | 26/86 | +5.5% | +$23.09 | 26 | 9 | too early |
 | 2 | move_ai | 122 | 40/122 | +3.9% | +$23.24 | 27 | 12 | too early |
-| 3 | sports_favourite | 2986 | 2158/2986 | -1.7% | -$248.42 | 15 | 82 | FAIL |
+| 3 | sports_favourite | 2992 | 2164/2992 | -1.6% | -$236.28 | 15 | 84 | FAIL |
 | 4 | crypto_model | 96 | 51/96 | -5.9% | -$27.45 | 15 | 18 | FAIL |
 | 5 | nothing_happens_week | 36 | 26/36 | -9.0% | -$16.17 | 8 | 19 | too early |
 | 6 | nothing_happens | 46 | 30/46 | -14.9% | -$34.20 | 12 | 7 | FAIL |
-| 7 | crypto_touch | 37 | 15/37 | -36.5% | -$65.92 | 13 | 2 | FAIL |
+| 7 | crypto_touch | 37 | 15/37 | -36.5% | -$65.92 | 13 | 3 | FAIL |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10295 | 5126/10295 | -3.2% | -$1632.04 | 41 | 240 | yardstick |
+| 11 | coin_flip | 10302 | 5129/10302 | -3.2% | -$1637.77 | 41 | 241 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | crypto_model | nothing_happens_week | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 | -$10.00 | -$9.85 | +$23.09 | +$49.54 | +$4.57 | -$2.33 | +$1.32 |  |  | -$91.55 |
+| 2026-12-16 | -$10.00 | -$9.85 | +$35.24 | +$49.54 | +$4.57 | -$2.33 | +$1.32 |  |  | -$97.28 |
 | 2026-12-15 | +$4.61 | +$19.54 | +$18.77 | +$28.61 | -$17.78 | -$5.53 | -$10.00 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$35.00 | -$3.76 | +$0.87 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | -$25.62 | +$0.68 | +$0.55 | -$20.00 |  |  | -$107.35 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-16 move_ai_clean: Will Microsoft Corporation (MSFT) hit (LOW) $412.50 Week of December 14 2026? -> Yes at 0.661 ($5.00)
 - 2026-12-16 move_ai: Will Microsoft Corporation (MSFT) hit (LOW) $412.50 Week of December 14 2026? -> Yes at 0.661 ($5.00)
-- 2026-12-16 sports_favourite: Spread: FC Barcelona (-2.5) -> FC Bayern München at 0.769 ($5.00)
+- 2026-12-16 sports_favourite: Spread: Arsenal WFC (-2.5) -> FC Internazionale Milano at 0.750 ($5.00)
 - 2026-12-16 crypto_model: Will the price of Solana be above $50 on December 19? -> Yes at 0.821 ($5.00)
 - 2026-12-16 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $7M on its 5th weekend? -> No at 0.653 ($5.00)
 - 2026-12-16 nothing_happens: Will Magneto die in Avengers: Doomsday? -> No at 0.825 ($5.00)
-- 2026-12-16 crypto_touch: Will Ethereum dip to $1,300 on December 16? -> No at 0.672 ($5.00)
+- 2026-12-16 crypto_touch: Will Solana dip to $50 on December 16? -> No at 0.893 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-16 coin_flip: Will the lowest temperature in London be 7°C on December 18? -> No at 0.682 ($5.00)
+- 2026-12-16 coin_flip: Valencia CF vs. RCD Espanyol de Barcelona: O/U 1.5 -> Over at 0.730 ($5.00)
 - 2026-12-16 move_ai_clean: Will Ethereum dip to $1,300 December 14-20? -> Yes at 0.412 ($5.00)
 - 2026-12-16 move_ai: Democratic 2028 presidential odds 66-68% on December 18? -> No at 0.312 ($5.00)
 
