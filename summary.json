@@ -6,10 +6,10 @@
    "market_error": 0.1966,
    "n": 209
   },
-  "answered": 232,
+  "answered": 233,
   "bought": 131,
-  "checks": 232,
-  "checks_today": 1,
+  "checks": 233,
+  "checks_today": 2,
   "clean": {
    "ai_closer": 54,
    "ai_error": 0.2263,
@@ -18,15 +18,15 @@
   },
   "failed": 0,
   "left_out": 3,
-  "rule_said_buy": 133,
-  "saw_odds": 63,
-  "spent": 22.89,
-  "spent_today": 0.12,
-  "waiting": 23,
+  "rule_said_buy": 134,
+  "saw_odds": 64,
+  "spent": 23.0,
+  "spent_today": 0.24,
+  "waiting": 24,
   "wrong_question": 0
  },
- "runs_24h": 37,
- "runs_with_problems_24h": 37,
+ "runs_24h": 36,
+ "runs_with_problems_24h": 36,
  "strategies": {
   "coin_flip": {
    "active": true,
@@ -35,14 +35,14 @@
    "days_running": 41.1,
    "open": 231,
    "open_cost": 1137.32,
-   "p_luck": 0.9972936327537255,
-   "pnl": -1598.75,
-   "roi": -0.031900285167785,
-   "settled": 10120,
-   "staked": 50116.97,
-   "trades": 10351,
+   "p_luck": 0.9973059471118378,
+   "pnl": -1600.1,
+   "roi": -0.0319018448233802,
+   "settled": 10128,
+   "staked": 50156.97,
+   "trades": 10359,
    "verdict": "yardstick",
-   "wins": 5040
+   "wins": 5044
   },
   "crypto_model": {
    "active": true,
@@ -257,14 +257,14 @@
    "break_even_rate": 0.7767,
    "days": 8,
    "days_running": 14.1,
-   "open": 17,
-   "open_cost": 85.0,
+   "open": 19,
+   "open_cost": 95.0,
    "p_luck": 0.8383582071889161,
    "pnl": -16.17,
    "roi": -0.08985915555555556,
    "settled": 36,
    "staked": 180.0,
-   "trades": 53,
+   "trades": 55,
    "verdict": "too early",
    "wins": 26
   },
@@ -305,16 +305,16 @@
    "break_even_rate": 0.7379,
    "days": 15,
    "days_running": 14.1,
-   "open": 80,
-   "open_cost": 400.0,
-   "p_luck": 0.9815844589406071,
-   "pnl": -262.9,
-   "roi": -0.018499845075752513,
-   "settled": 2843,
-   "staked": 14211.14,
-   "trades": 2923,
+   "open": 77,
+   "open_cost": 385.0,
+   "p_luck": 0.9817625367719303,
+   "pnl": -263.71,
+   "roi": -0.01853015376021662,
+   "settled": 2847,
+   "staked": 14231.14,
+   "trades": 2924,
    "verdict": "FAIL",
-   "wins": 2049
+   "wins": 2052
   },
   "sports_underdog": {
    "active": false,
@@ -365,6 +365,6 @@
    "wins": 858
   }
  },
- "updated": 1797386843,
+ "updated": 1797389243,
  "waiting_on_polymarket": 48
 }
