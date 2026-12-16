@@ -472,7 +472,7 @@ def test_nothing_to_judge_is_not_stored_and_gives_way_to_trades(tmp_path):
 
 def test_full_run_with_fake_api(tmp_path, monkeypatch):
     serial(monkeypatch)
-    m = gamma(cid="0xfav", end_h=48, bid=0.20, ask=0.22)  # No costs 80c two days out: nothing_happens buys it
+    m = gamma(cid="0xfav", end_h=100, bid=0.20, ask=0.22)  # No costs 80c four days out: nothing_happens_week buys it
 
     def fetch(url, body):
         if "/markets?" in url and "closed=true" in url:
@@ -489,7 +489,7 @@ def test_full_run_with_fake_api(tmp_path, monkeypatch):
     assert "nothing_happens" in text
     assert list((tmp_path / "trades").glob("*.jsonl"))
     state = json.loads((tmp_path / "state.json").read_text())
-    assert state["traded_events"]["nothing_happens"] and isinstance(state["traded_events"]["nothing_happens"], dict)
+    assert state["traded_events"]["nothing_happens_week"] and isinstance(state["traded_events"]["nothing_happens_week"], dict)
     assert not state["traded_events"].get("sure_thing")  # stopped rules buy nothing
     # a second run does not buy the same event again
     row2 = lab.run(tmp_path, NOW + 2400, fetch, seed=2)
@@ -498,7 +498,7 @@ def test_full_run_with_fake_api(tmp_path, monkeypatch):
 
 def test_report_failure_is_recorded_and_leaves_a_stub_report(tmp_path, monkeypatch):
     serial(monkeypatch)
-    m = gamma(cid="0xfav", end_h=48, bid=0.20, ask=0.22)  # No costs 80c two days out: nothing_happens buys it
+    m = gamma(cid="0xfav", end_h=100, bid=0.20, ask=0.22)  # No costs 80c four days out: nothing_happens_week buys it
 
     def fetch(url, body):
         if "/markets?" in url and "closed=true" in url:

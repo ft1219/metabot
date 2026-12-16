@@ -745,6 +745,12 @@ def run(data: Path, now: float | None = None, fetch=pmapi.http_json, seed: int |
             except pmapi.ApiError as e:
                 problems.append(f"kalshi: {e}"[:300])
             lap("kalshi")
+        if S.STRATEGIES["low_temp_favourite"]["active"]:
+            lp = S.low_temp_favourite_picks(views)
+            traded = _traded(state, "low_temp_favourite")
+            lp = [p for p in lp if p[0]["event_id"] not in traded]
+            rng.shuffle(lp)
+            picks["low_temp_favourite"] = lp[: S.MAX_NEW_PER_RUN]
         wanted = {v["tokens"][i] for c in picks.values() for v, i, _, _ in c}
         books: dict = {}
         try:
