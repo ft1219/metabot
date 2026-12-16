@@ -1,22 +1,22 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-15 23:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-16 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 84 | 26/84 | +8.0% | +$33.09 | 25 | 8 | too early |
-| 2 | move_ai | 118 | 39/118 | +5.7% | +$33.09 | 26 | 12 | too early |
-| 3 | sports_favourite | 2835 | 2042/2835 | -1.9% | -$271.52 | 14 | 65 | too early |
-| 4 | nothing_happens_week | 34 | 24/34 | -12.2% | -$20.75 | 7 | 19 | too early |
-| 5 | nothing_happens | 44 | 29/44 | -14.5% | -$31.87 | 11 | 7 | too early |
-| 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 14 | too early |
-| 7 | crypto_touch | 36 | 14/36 | -38.3% | -$67.24 | 12 | 1 | too early |
+| 1 | move_ai_clean | 84 | 26/84 | +8.0% | +$33.09 | 25 | 9 | too early |
+| 2 | move_ai | 119 | 39/119 | +4.8% | +$28.09 | 27 | 12 | too early |
+| 3 | sports_favourite | 2840 | 2047/2840 | -1.8% | -$262.07 | 15 | 68 | FAIL |
+| 4 | nothing_happens_week | 35 | 25/35 | -10.7% | -$18.72 | 8 | 18 | too early |
+| 5 | nothing_happens | 45 | 30/45 | -13.0% | -$29.20 | 12 | 6 | FAIL |
+| 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 14 | FAIL |
+| 7 | crypto_touch | 36 | 14/36 | -38.3% | -$67.24 | 12 | 1 | FAIL |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10095 | 5033/10095 | -3.1% | -$1540.48 | 40 | 224 | yardstick |
+| 11 | coin_flip | 10100 | 5035/10100 | -3.1% | -$1547.34 | 41 | 227 | yardstick |
 
 What each one does:
 
@@ -38,6 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 |  | -$5.00 | +$9.44 | +$2.02 | +$2.67 |  |  |  |  | -$6.86 |
 | 2026-12-15 | +$4.61 | +$19.54 | +$18.77 | -$17.78 | -$5.53 | +$28.61 | -$10.00 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
@@ -47,27 +48,26 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 | 2026-12-09 | -$5.00 | +$0.15 | -$8.74 |  | +$1.56 | -$15.24 | -$3.78 |  |  | +$29.53 |
 | 2026-12-08 | -$12.71 | -$18.18 | -$61.19 | -$10.02 | -$10.47 | -$2.17 | +$5.16 |  |  | +$53.95 |
 | 2026-12-07 | +$9.85 | +$9.85 | -$60.53 | +$12.20 | -$13.42 | -$7.80 | +$2.48 |  |  | +$34.14 |
-| 2026-12-06 | +$52.17 | +$52.17 | +$52.92 |  |  | +$0.76 |  |  |  | -$30.80 |
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-15 move_ai_clean: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
-- 2026-12-15 move_ai: Will "Dune: Part Three" Opening Weekend Box Office be between 70m and 90m? -> No at 0.502 ($5.00)
-- 2026-12-15 sports_favourite: AHL: Ontario Reign vs. Tucson Roadrunners -> Tucson Roadrunners at 0.616 ($5.00)
+- 2026-12-16 move_ai_clean: Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m? -> Yes at 0.250 ($5.00)
+- 2026-12-16 move_ai: Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m? -> Yes at 0.250 ($5.00)
+- 2026-12-16 sports_favourite: Spread: Mississippi State Bulldogs (-34.5) -> Mississippi Valley State Delta Devils at 0.681 ($5.00)
 - 2026-12-15 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 18, 2026? -> No at 0.612 ($5.00)
 - 2026-12-15 nothing_happens: Will Howard Lutnick say "Trump" 10+ times during his Senate hearing? -> No at 0.602 ($5.00)
 - 2026-12-15 crypto_model: Will the price of Ethereum be between $1,400 and $1,500 on December 21? -> No at 0.652 ($5.00)
 - 2026-12-15 crypto_touch: Will Ethereum reach $1,400 on December 15? -> No at 0.482 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-15 coin_flip: Will Crewe Alexandra FC win on 2026-12-17? -> Yes at 0.321 ($5.00)
-- 2026-12-15 move_ai_clean: Will the price of Solana be between $50 and $60 on December 16? -> No at 0.111 ($5.00)
-- 2026-12-15 move_ai: Will UK annual inflation be between 3.7% and 3.8% in November? -> No at 0.492 ($5.00)
+- 2026-12-16 coin_flip: Solana Up or Down - December 16, 4:10PM-4:15PM ET -> Down at 0.512 ($5.00)
+- 2026-12-15 move_ai_clean: Will Trump's approval rating be between 37.5 and 37.9 on December 18, 2026? -> No at 0.655 ($5.00)
+- 2026-12-15 move_ai: Will "Dune: Part Three" Opening Weekend Box Office be between 70m and 90m? -> No at 0.502 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 9 checks, $0.85 of OpenAI credit (limit $1.00 a day). Since the start: 231 checks ($22.76 spent in all); on 132 the AI beat the price by 5c or more and 130 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 63 of the 231 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 208 with a result: AI error 0.235, market price 0.196 (lower is better; always saying 50% scores 0.250); the AI was closer on 75.
+Today: 1 checks, $0.12 of OpenAI credit (limit $1.00 a day). Since the start: 232 checks ($22.89 spent in all); on 133 the AI beat the price by 5c or more and 131 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 63 of the 232 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+- All checked markets, 209 with a result: AI error 0.237, market price 0.197 (lower is better; always saying 50% scores 0.250); the AI was closer on 75.
 - Checks where it saw no betting odds, 152 with a result: AI error 0.226, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 54.
 23 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
@@ -101,8 +101,8 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 ## Price gaps seen today
 
-2 near-gaps recorded (full sets within a few cents of their payout). Cheapest: "Avengers: Doomsday" Opening Weekend Box Office (yes), 1.004 for a $1 payout.
+No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 48 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
