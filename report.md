@@ -1,14 +1,14 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-16 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-16 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 84 | 26/84 | +8.0% | +$33.09 | 25 | 10 | too early |
-| 2 | move_ai | 120 | 40/120 | +5.6% | +$33.24 | 27 | 12 | too early |
-| 3 | sports_favourite | 2917 | 2104/2917 | -1.7% | -$252.09 | 15 | 64 | FAIL |
+| 2 | move_ai | 120 | 40/120 | +5.6% | +$33.24 | 27 | 13 | too early |
+| 3 | sports_favourite | 2920 | 2106/2920 | -1.8% | -$255.73 | 15 | 69 | FAIL |
 | 4 | nothing_happens_week | 36 | 26/36 | -9.0% | -$16.17 | 8 | 19 | too early |
 | 5 | nothing_happens | 46 | 30/46 | -14.9% | -$34.20 | 12 | 6 | FAIL |
 | 6 | crypto_model | 89 | 44/89 | -17.9% | -$76.99 | 14 | 17 | FAIL |
@@ -16,7 +16,7 @@ Updated 2026-12-16 10:07 UTC. Each pretend trade is $5, bought at the real askin
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10233 | 5096/10233 | -3.2% | -$1633.23 | 41 | 214 | yardstick |
+| 11 | coin_flip | 10234 | 5096/10234 | -3.2% | -$1638.23 | 41 | 221 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | nothing_happens_week | nothing_happens | crypto_model | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-16 |  | +$0.15 | +$19.43 | +$4.57 | -$2.33 |  | +$1.32 |  |  | -$92.75 |
+| 2026-12-16 |  | +$0.15 | +$15.79 | +$4.57 | -$2.33 |  | +$1.32 |  |  | -$97.75 |
 | 2026-12-15 | +$4.61 | +$19.54 | +$18.77 | -$17.78 | -$5.53 | +$28.61 | -$10.00 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$3.76 | +$0.87 | -$35.00 | +$6.91 | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | -$70.18 | +$0.68 | +$0.55 | -$25.62 | -$20.00 |  |  | -$107.35 |
@@ -52,24 +52,24 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-16 move_ai_clean: Will Ethereum dip to $1,300 December 14-20? -> Yes at 0.412 ($5.00)
-- 2026-12-16 move_ai: Will Ethereum dip to $1,300 December 14-20? -> Yes at 0.412 ($5.00)
-- 2026-12-16 sports_favourite: Guanzate: Benjamin Willwerth vs Buvaysar Gadamauri -> Buvaysar Gadamauri at 0.789 ($5.00)
+- 2026-12-16 move_ai: Democratic 2028 presidential odds 66-68% on December 18? -> No at 0.312 ($5.00)
+- 2026-12-16 sports_favourite: M25 Monastir: Connor Doig vs Stefano D'Agostino -> Stefano D'Agostino at 0.740 ($5.00)
 - 2026-12-16 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $7M on its 5th weekend? -> No at 0.653 ($5.00)
 - 2026-12-16 nothing_happens: Will Trump's approval rating be at least 38.0 on December 18, 2026? -> No at 0.662 ($5.00)
 - 2026-12-16 crypto_model: Will the price of Bitcoin be between $42,000 and $44,000 on December 17? -> Yes at 0.302 ($5.00)
 - 2026-12-16 crypto_touch: Will Ethereum dip to $1,300 on December 16? -> No at 0.672 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-16 coin_flip: Cádiz CF vs. Real Sporting de Gijón: 1st Half O/U 0.5 -> Over at 0.723 ($5.00)
+- 2026-12-16 coin_flip: BNB Up or Down - December 16, 6:50AM-6:55AM ET -> Up at 0.512 ($5.00)
 - 2026-12-16 move_ai_clean: Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m? -> Yes at 0.250 ($5.00)
-- 2026-12-16 move_ai: Will "Avengers: Doomsday" Opening Weekend Box Office be between 360m and 400m? -> Yes at 0.250 ($5.00)
+- 2026-12-16 move_ai: Will Ethereum dip to $1,300 December 14-20? -> Yes at 0.412 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 4 checks, $0.39 of OpenAI credit (limit $1.00 a day). Since the start: 235 checks ($23.15 spent in all); on 135 the AI beat the price by 5c or more and 132 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 64 of the 235 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 5 checks, $0.49 of OpenAI credit (limit $1.00 a day). Since the start: 236 checks ($23.25 spent in all); on 136 the AI beat the price by 5c or more and 133 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 65 of the 236 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 212 with a result: AI error 0.240, market price 0.196 (lower is better; always saying 50% scores 0.250); the AI was closer on 75.
 - Checks where it saw no betting odds, 153 with a result: AI error 0.229, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 54.
-23 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+24 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
