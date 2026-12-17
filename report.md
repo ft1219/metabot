@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 09:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-17 09:27 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 11 | too early |
-| 8 | coin_flip | 10496 | 5224/10496 | -3.2% | -$1647.27 | 42 | 231 | yardstick |
+| 8 | coin_flip | 10501 | 5229/10501 | -3.1% | -$1623.49 | 42 | 234 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 |  |  | +$4.28 |  |  | +$47.04 |
+| 2026-12-17 |  |  | +$4.28 |  |  | +$70.82 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Austin be between 32-33°F on December 18? -> Yes at 0.491 ($5.00)
-- 2026-12-17 coin_flip: Boston United FC vs. Yeovil Town FC: O/U 4.5 -> Over at 0.208 ($5.00)
+- 2026-12-17 coin_flip: Solana Up or Down - December 17, 3:00PM-3:15PM ET -> Up at 0.512 ($5.00)
 - 2026-12-17 move_ai_clean: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
 - 2026-12-17 move_ai: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
 - 2026-12-17 nothing_happens_week: Will Micron Q1 NAND revenue be above $18.0B? -> No at 0.876 ($5.00)
@@ -61,9 +61,9 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 4 checks, $0.37 of OpenAI credit (limit $1.00 a day). Since the start: 244 checks ($23.92 spent in all); on 141 the AI beat the price by 5c or more and 138 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 66 of the 244 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 218 with a result: AI error 0.239, market price 0.197 (lower is better; always saying 50% scores 0.250); the AI was closer on 79.
+- All checked markets, 219 with a result: AI error 0.238, market price 0.196 (lower is better; always saying 50% scores 0.250); the AI was closer on 80.
 - Checks where it saw no betting odds, 158 with a result: AI error 0.228, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 57.
-26 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+25 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 5 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 39 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
