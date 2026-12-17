@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 86 | 26/86 | +5.5% | +$23.09 | 26 | 12 | too early |
-| 2 | move_ai | 122 | 40/122 | +3.9% | +$23.24 | 27 | 16 | too early |
+| 1 | move_ai_clean | 86 | 26/86 | +5.5% | +$23.09 | 26 | 13 | too early |
+| 2 | move_ai | 122 | 40/122 | +3.9% | +$23.24 | 27 | 17 | too early |
 | 3 | nothing_happens_week | 39 | 29/39 | -6.1% | -$11.90 | 9 | 18 | too early |
 | 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 12 | too early |
-| 8 | coin_flip | 10526 | 5243/10526 | -3.1% | -$1616.91 | 42 | 249 | yardstick |
+| 8 | coin_flip | 10531 | 5247/10531 | -3.1% | -$1603.96 | 42 | 252 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 |  |  | +$4.28 |  |  | +$77.40 |
+| 2026-12-17 |  |  | +$4.28 |  |  | +$90.34 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -45,25 +45,25 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-17 move_ai_clean: Will the price of Bitcoin be between $44,000 and $46,000 on December 18? -> No at 0.582 ($5.00)
-- 2026-12-17 move_ai: Will the price of Bitcoin be between $44,000 and $46,000 on December 18? -> No at 0.582 ($5.00)
+- 2026-12-17 move_ai_clean: Will the price of Ethereum be above $1,400 on December 19? -> No at 0.232 ($5.00)
+- 2026-12-17 move_ai: Will the price of Ethereum be above $1,400 on December 19? -> No at 0.232 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Wellington be 15°C on December 18? -> Yes at 0.452 ($5.00)
-- 2026-12-17 coin_flip: Silver Up or Down - December 17, 9:30AM-9:45AM ET -> Down at 0.512 ($5.00)
-- 2026-12-17 move_ai_clean: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
-- 2026-12-17 move_ai: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
+- 2026-12-17 coin_flip: CE Sabadell FC vs. UD Las Palmas: 1st Half O/U 1.5 -> Under at 0.720 ($5.00)
+- 2026-12-17 move_ai_clean: Will the price of Bitcoin be between $44,000 and $46,000 on December 18? -> No at 0.582 ($5.00)
+- 2026-12-17 move_ai: Will the price of Bitcoin be between $44,000 and $46,000 on December 18? -> No at 0.582 ($5.00)
 - 2026-12-17 nothing_happens_week: Will Micron Q1 NAND revenue be above $18.0B? -> No at 0.876 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Austin be between 32-33°F on December 18? -> Yes at 0.491 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 5 checks, $0.48 of OpenAI credit (limit $1.00 a day). Since the start: 245 checks ($24.03 spent in all); on 141 the AI beat the price by 5c or more and 138 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 66 of the 245 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 6 checks, $0.57 of OpenAI credit (limit $1.00 a day). Since the start: 246 checks ($24.12 spent in all); on 142 the AI beat the price by 5c or more and 139 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 66 of the 246 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 219 with a result: AI error 0.238, market price 0.196 (lower is better; always saying 50% scores 0.250); the AI was closer on 80.
 - Checks where it saw no betting odds, 158 with a result: AI error 0.228, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 57.
-26 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+27 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
