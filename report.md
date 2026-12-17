@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-17 04:47 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 8 | too early |
-| 8 | coin_flip | 10449 | 5193/10449 | -3.3% | -$1730.59 | 42 | 222 | yardstick |
+| 8 | coin_flip | 10459 | 5199/10459 | -3.3% | -$1720.55 | 42 | 220 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 |  |  |  |  |  | -$36.29 |
+| 2026-12-17 |  |  |  |  |  | -$26.24 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Milan be 5°C on December 18? -> Yes at 0.572 ($5.00)
-- 2026-12-17 coin_flip: WTI Crude Oil Up or Down - December 17, 1:00PM-1:15PM ET -> Up at 0.512 ($5.00)
+- 2026-12-17 coin_flip: FC Andorra vs. CD Tenerife: O/U 2.5 -> Under at 0.562 ($5.00)
 - 2026-12-16 move_ai_clean: Will the price of Bitcoin be above $40,000 on December 22? -> No at 0.222 ($5.00)
 - 2026-12-17 move_ai: Bitcoin Up or Down on December 17? -> Down at 0.222 ($5.00)
 - 2026-12-16 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $7M on its 5th weekend? -> No at 0.653 ($5.00)
@@ -72,7 +72,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5942 | 5505/5942 | -1.1% | -$330.86 | 33 | 4 | FAIL |
-| 2 | sports_favourite | 3117 | 2257/3117 | -1.4% | -$222.65 | 16 | 47 | FAIL |
+| 2 | sports_favourite | 3127 | 2267/3127 | -1.3% | -$202.39 | 16 | 37 | FAIL |
 | 3 | safe_no_week | 2538 | 2388/2538 | -1.7% | -$218.88 | 38 | 6 | FAIL |
 | 4 | crypto_model | 96 | 51/96 | -5.9% | -$27.45 | 15 | 31 | FAIL |
 | 5 | follow_move | 1191 | 707/1191 | -6.3% | -$376.25 | 38 | 10 | FAIL |
@@ -84,7 +84,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | 11 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 12 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
 | 13 | follow_move_cheap | 464 | 130/464 | -23.5% | -$545.54 | 26 | 3 | FAIL |
-| 14 | crypto_touch | 37 | 15/37 | -36.5% | -$65.92 | 13 | 3 | FAIL |
+| 14 | crypto_touch | 40 | 18/40 | -31.3% | -$61.33 | 14 | 0 | FAIL |
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **sports_favourite** (stopped 2026-12-16): Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
