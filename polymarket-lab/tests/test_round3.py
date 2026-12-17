@@ -28,7 +28,10 @@ def test_the_ten_failed_rules_are_stopped_and_the_new_ones_run():
     for name in ("nothing_happens", "sports_favourite", "kalshi_check"):
         cfg = S.STRATEGIES[name]
         assert cfg["since"] == "2026-12-02" and cfg.get("judge", "bet") == "bet"
-        assert cfg["active"] or name == "kalshi_check"  # switched off for tests by conftest
+    # Judged FAIL on 16 Dec and stopped then; nothing_happens_week and kalshi_check run on.
+    for name in ("nothing_happens", "sports_favourite", "crypto_model", "crypto_touch"):
+        assert not S.STRATEGIES[name]["active"] and S.STRATEGIES[name]["retired"] == "2026-12-16"
+    assert S.STRATEGIES["nothing_happens_week"]["active"]
     for name in ("move_ai", "move_ai_clean", "price_gap", "coin_flip"):
         assert S.STRATEGIES[name]["active"]
 
@@ -130,7 +133,7 @@ def test_report_keeps_stopped_strategies_apart(tmp_path):
     text, summary = report.build(tmp_path, NOW, {"positions": [], "verdicts": {"sure_thing": {"verdict": "FAIL"}}})
     top, stopped = text.split("## Stopped strategies (results kept)")
     assert "| sure_thing |" in stopped and "| sure_thing |" not in top
-    assert "| nothing_happens |" in top
+    assert "| nothing_happens_week |" in top
     assert summary["strategies"]["sure_thing"]["verdict"] == "FAIL" and not summary["strategies"]["sure_thing"]["active"]
 
 

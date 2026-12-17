@@ -302,6 +302,50 @@ def sports_favourite(m: dict, rng: random.Random):
     return None
 
 
+# low_temp_favourite (fourth batch, 2026-12-16): the daily "Lowest
+# temperature in <city> on <date>?" markets, the day before. Buy Yes on the
+# range the market rates most likely when it costs 40-90 cents. Our past
+# check: every lowest-temperature event that closed 10 Nov - 14 Dec 2026
+# (real taker trades from Polymarket's trade record, 22-40 hours before the
+# event's end, i.e. before the station's local day starts): the favourite
+# won often enough to make about +25% to +31% per $1 after fees over ~125
+# buys on 36 days, about the same in November and December (95% range
+# roughly +7% to +49%). The highest-temperature version of the same rule
+# made only about +5% (could be luck, and fading in December), so it is not
+# added. A related hint: weather_forecast, which mostly bought No against
+# the favourite range, lost 18.5% before it was stopped.
+LOW_TEMP_HOURS = (22.0, 40.0)  # hours before the event's end (12:00 UTC on the day): before every station's local day
+LOW_TEMP_PRICE = (0.40, 0.90)
+LOW_TEMP_MAX_SPREAD = 0.10  # weather books are thinner than the rest; still skip dead ones
+
+
+def low_temp_favourite_picks(views: list[dict]) -> list:
+    """[(view, 0, price cap, note)]: per lowest-temperature event, Yes on the favourite range."""
+    events: dict[str, list] = {}
+    for v in views:
+        title = (v.get("event_title") or "").strip()
+        if not title.startswith("Lowest temperature in "):
+            continue
+        if not (LOW_TEMP_HOURS[0] <= v["hours_left"] <= LOW_TEMP_HOURS[1]):
+            continue
+        if [str(o).lower() for o in v.get("outcomes") or []] != ["yes", "no"]:
+            continue
+        try:
+            bid, ask = float(v.get("bestBid")), float(v.get("bestAsk"))
+        except (TypeError, ValueError):
+            continue
+        if not (0 < bid <= ask < 1):
+            continue
+        events.setdefault(v["event_id"], []).append(((bid + ask) / 2, bid, ask, v))
+    out = []
+    for ranges in events.values():
+        mid, bid, ask, v = max(ranges, key=lambda r: r[0])
+        if ask - bid > LOW_TEMP_MAX_SPREAD + 1e-9 or not (LOW_TEMP_PRICE[0] <= ask <= LOW_TEMP_PRICE[1]):
+            continue
+        out.append((v, 0, LOW_TEMP_PRICE[1], {"favourite_mid": round(mid, 4), "ranges": len(ranges)}))
+    return out
+
+
 def coin_flip(m: dict, rng: random.Random):
     """
     Yardstick, not a strategy: a random side of a random market ending within
@@ -357,21 +401,21 @@ STRATEGIES: dict[str, dict] = {
                                   "practice nearly always No against the market favourite"},
     "price_gap": {"rule": None, "active": True, "since": "2026-11-05", "judge": "arbitrage",
                   "plain": "Multi-choice markets whose prices add up to less than $1: buy every choice"},
-    "nothing_happens": {"rule": nothing_happens, "active": True, "since": "2026-12-02",
+    "nothing_happens": {"rule": nothing_happens, "active": False, "retired": "2026-12-16", "since": "2026-12-02",
                         "plain": "Stand-alone Yes/No questions outside sports and prices (\"Will X say Y?\", \"Will Z "
                                  "happen by Friday?\"), 1-3 days before the end: buy No at 60-90c (\"nothing ever "
                                  "happens\": people overpay for Yes)"},
-    "sports_favourite": {"rule": sports_favourite, "active": True, "since": "2026-12-02",
+    "sports_favourite": {"rule": sports_favourite, "active": False, "retired": "2026-12-16", "since": "2026-12-02",
                          "plain": "Team-against-team sports lines in the 3 hours before kick-off: buy the favourite "
                                   "at 60-88c (the other side of sports_underdog, which lost 11%)"},
-    "crypto_model": {"rule": None, "active": True, "since": "2026-12-02",
+    "crypto_model": {"rule": None, "active": False, "retired": "2026-12-16", "since": "2026-12-02",
                      "plain": "Daily Bitcoin, Ethereum, Solana and XRP price ladders (\"above ___ on <day>\", "
                               "\"price on <day>\"): work out each strike's chance with the options formula from "
                               "today's price and volatility, and buy the side it rates at least 7c above its price"},
     "nothing_happens_week": {"rule": nothing_happens_week, "active": True, "since": "2026-12-02",
                              "plain": "nothing_happens further out: the same Yes/No questions 3-7 days before the "
                                       "end, buy No at 60-90c"},
-    "crypto_touch": {"rule": None, "active": True, "since": "2026-12-02",
+    "crypto_touch": {"rule": None, "active": False, "retired": "2026-12-16", "since": "2026-12-02",
                      "plain": "Daily \"What price will Bitcoin (Ethereum, Solana, XRP) hit today?\" markets, during "
                               "the day: work out the chance of touching each level with the options formula and buy "
                               "the side it rates at least 7c above its price"},
@@ -383,6 +427,10 @@ STRATEGIES: dict[str, dict] = {
                      "plain": "NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a "
                               "bigger US prediction market) and buy a team on Polymarket when it costs at least 3c "
                               "less than Kalshi's price for the same team"},
+    "low_temp_favourite": {"rule": None, "active": True, "since": "2026-12-16",
+                           "plain": "Daily \"Lowest temperature in <city>\" markets, the day before (22-40 hours "
+                                    "before the end): buy Yes on the range the market rates most likely, at 40-90c "
+                                    "(past check: about +25-31% per $1 over ~125 buys)"},
     "coin_flip": {"rule": coin_flip, "active": True, "since": "2026-11-05", "judge": "yardstick",
                   "plain": "Yardstick: random side, random market (should lose a little)"},
 }
