@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 86 | 26/86 | +5.5% | +$23.09 | 26 | 11 | too early |
-| 2 | move_ai | 122 | 40/122 | +3.9% | +$23.24 | 27 | 15 | too early |
+| 1 | move_ai_clean | 86 | 26/86 | +5.5% | +$23.09 | 26 | 12 | too early |
+| 2 | move_ai | 122 | 40/122 | +3.9% | +$23.24 | 27 | 16 | too early |
 | 3 | nothing_happens_week | 36 | 26/36 | -9.0% | -$16.17 | 8 | 20 | too early |
 | 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 8 | too early |
-| 8 | coin_flip | 10459 | 5199/10459 | -3.3% | -$1720.55 | 42 | 220 | yardstick |
+| 8 | coin_flip | 10469 | 5206/10469 | -3.3% | -$1696.43 | 42 | 218 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 |  |  |  |  |  | -$26.24 |
+| 2026-12-17 |  |  |  |  |  | -$2.12 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -45,25 +45,25 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-17 move_ai_clean: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
-- 2026-12-17 move_ai: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
+- 2026-12-17 move_ai_clean: Will the price of Bitcoin be between $44,000 and $46,000 on December 18? -> No at 0.582 ($5.00)
+- 2026-12-17 move_ai: Will the price of Bitcoin be between $44,000 and $46,000 on December 18? -> No at 0.582 ($5.00)
 - 2026-12-17 nothing_happens_week: Will Micron Q1 NAND revenue be above $18.0B? -> No at 0.876 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Milan be 5°C on December 18? -> Yes at 0.572 ($5.00)
-- 2026-12-17 coin_flip: FC Andorra vs. CD Tenerife: O/U 2.5 -> Under at 0.562 ($5.00)
-- 2026-12-16 move_ai_clean: Will the price of Bitcoin be above $40,000 on December 22? -> No at 0.222 ($5.00)
-- 2026-12-17 move_ai: Bitcoin Up or Down on December 17? -> Down at 0.222 ($5.00)
+- 2026-12-17 coin_flip: Will Dundee FC win on 2026-12-19? -> No at 0.798 ($5.00)
+- 2026-12-17 move_ai_clean: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
+- 2026-12-17 move_ai: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
 - 2026-12-16 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $7M on its 5th weekend? -> No at 0.653 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Denver be 17°F or below on December 18? -> Yes at 0.412 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 2 checks, $0.22 of OpenAI credit (limit $1.00 a day). Since the start: 242 checks ($23.77 spent in all); on 140 the AI beat the price by 5c or more and 137 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 66 of the 242 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 3 checks, $0.28 of OpenAI credit (limit $1.00 a day). Since the start: 243 checks ($23.83 spent in all); on 141 the AI beat the price by 5c or more and 138 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 66 of the 243 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 218 with a result: AI error 0.239, market price 0.197 (lower is better; always saying 50% scores 0.250); the AI was closer on 79.
 - Checks where it saw no betting odds, 158 with a result: AI error 0.228, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 57.
-24 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+25 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -72,7 +72,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5942 | 5505/5942 | -1.1% | -$330.86 | 33 | 4 | FAIL |
-| 2 | sports_favourite | 3127 | 2267/3127 | -1.3% | -$202.39 | 16 | 37 | FAIL |
+| 2 | sports_favourite | 3137 | 2274/3137 | -1.3% | -$203.02 | 16 | 27 | FAIL |
 | 3 | safe_no_week | 2538 | 2388/2538 | -1.7% | -$218.88 | 38 | 6 | FAIL |
 | 4 | crypto_model | 96 | 51/96 | -5.9% | -$27.45 | 15 | 31 | FAIL |
 | 5 | follow_move | 1191 | 707/1191 | -6.3% | -$376.25 | 38 | 10 | FAIL |
