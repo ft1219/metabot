@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,15 +8,15 @@ Updated 2026-12-17 00:07 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 86 | 26/86 | +5.5% | +$23.09 | 26 | 10 | too early |
 | 2 | move_ai | 122 | 40/122 | +3.9% | +$23.24 | 27 | 14 | too early |
-| 3 | sports_favourite | 3069 | 2219/3069 | -1.7% | -$254.06 | 16 | 75 | FAIL |
-| 4 | crypto_model | 96 | 51/96 | -5.9% | -$27.45 | 15 | 28 | FAIL |
+| 3 | sports_favourite | 3070 | 2220/3070 | -1.6% | -$251.50 | 16 | 82 | FAIL |
+| 4 | crypto_model | 96 | 51/96 | -5.9% | -$27.45 | 15 | 29 | FAIL |
 | 5 | nothing_happens_week | 36 | 26/36 | -9.0% | -$16.17 | 8 | 19 | too early |
 | 6 | nothing_happens | 46 | 30/46 | -14.9% | -$34.20 | 12 | 7 | FAIL |
 | 7 | crypto_touch | 37 | 15/37 | -36.5% | -$65.92 | 13 | 3 | FAIL |
 | 8 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 9 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 10 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 11 | coin_flip | 10380 | 5162/10380 | -3.3% | -$1700.25 | 42 | 235 | yardstick |
+| 11 | coin_flip | 10385 | 5165/10385 | -3.3% | -$1695.99 | 42 | 238 | yardstick |
 
 What each one does:
 
@@ -38,7 +38,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | sports_favourite | crypto_model | nothing_happens_week | nothing_happens | crypto_touch | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-17 |  |  | -$1.83 |  |  |  |  |  |  | -$5.95 |
+| 2026-12-17 |  |  | +$0.73 |  |  |  |  |  |  | -$1.68 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$19.28 | +$49.54 | +$4.57 | -$2.33 | +$1.32 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | +$18.77 | +$28.61 | -$17.78 | -$5.53 | -$10.00 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$21.01 | -$35.00 | -$3.76 | +$0.87 | +$6.91 | +$0.05 |  | +$147.28 |
@@ -53,14 +53,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-16 move_ai_clean: Will the price of Bitcoin be above $40,000 on December 22? -> No at 0.222 ($5.00)
 - 2026-12-17 move_ai: Bitcoin Up or Down on December 17? -> Down at 0.222 ($5.00)
-- 2026-12-17 sports_favourite: Spurs vs. Raptors: O/U 221.5 -> Under at 0.622 ($5.00)
-- 2026-12-16 crypto_model: Will the price of Bitcoin be above $44,000 on December 19? -> No at 0.432 ($5.00)
+- 2026-12-17 sports_favourite: Spread: Louisville Cardinals (-30.5) -> Louisville Cardinals at 0.642 ($5.00)
+- 2026-12-17 crypto_model: Will the price of Solana be between $50 and $60 on December 23? -> Yes at 0.602 ($5.00)
 - 2026-12-16 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $7M on its 5th weekend? -> No at 0.653 ($5.00)
 - 2026-12-16 nothing_happens: Will Magneto die in Avengers: Doomsday? -> No at 0.825 ($5.00)
 - 2026-12-16 crypto_touch: Will Solana dip to $50 on December 16? -> No at 0.893 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-17 coin_flip: PSS Sleman vs. Persijap Jepara: O/U 2.5 -> Under at 0.488 ($5.00)
+- 2026-12-17 coin_flip: XRP Up or Down - December 17, 4:30PM-4:45PM ET -> Down at 0.512 ($5.00)
 - 2026-12-16 move_ai_clean: Will Microsoft Corporation (MSFT) hit (LOW) $412.50 Week of December 14 2026? -> Yes at 0.661 ($5.00)
 - 2026-12-16 move_ai: Will the price of Bitcoin be above $40,000 on December 22? -> No at 0.222 ($5.00)
 
@@ -103,6 +103,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 5 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 39 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
