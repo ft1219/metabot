@@ -30,22 +30,22 @@
  "strategies": {
   "coin_flip": {
    "active": true,
-   "break_even_rate": 0.5117,
+   "break_even_rate": 0.5116,
    "days": 42,
    "days_running": 42.1,
-   "open": 235,
-   "open_cost": 1155.09,
-   "p_luck": 0.9983169738516232,
-   "pnl": -1691.83,
-   "roi": -0.03280766942742574,
-   "settled": 10412,
-   "staked": 51568.13,
-   "trades": 10647,
+   "open": 232,
+   "open_cost": 1143.33,
+   "p_luck": 0.9982777126427849,
+   "pnl": -1681.98,
+   "roi": -0.032584043747761596,
+   "settled": 10423,
+   "staked": 51619.89,
+   "trades": 10655,
    "verdict": "yardstick",
-   "wins": 5179
+   "wins": 5184
   },
   "crypto_model": {
-   "active": true,
+   "active": false,
    "break_even_rate": 0.5544,
    "days": 15,
    "days_running": 15.1,
@@ -61,7 +61,7 @@
    "wins": 51
   },
   "crypto_touch": {
-   "active": true,
+   "active": false,
    "break_even_rate": 0.5011,
    "days": 13,
    "days_running": 15.1,
@@ -204,6 +204,22 @@
    "verdict": "too early",
    "wins": 3
   },
+  "low_temp_favourite": {
+   "active": true,
+   "break_even_rate": 1.0,
+   "days": 0,
+   "days_running": 1.1,
+   "open": 7,
+   "open_cost": 35.0,
+   "p_luck": 1.0,
+   "pnl": 0,
+   "roi": 0.0,
+   "settled": 0,
+   "staked": 0,
+   "trades": 7,
+   "verdict": "too early",
+   "wins": 0
+  },
   "move_ai": {
    "active": true,
    "break_even_rate": 0.3645,
@@ -237,7 +253,7 @@
    "wins": 26
   },
   "nothing_happens": {
-   "active": true,
+   "active": false,
    "break_even_rate": 0.74,
    "days": 12,
    "days_running": 15.1,
@@ -301,20 +317,20 @@
    "wins": 2388
   },
   "sports_favourite": {
-   "active": true,
-   "break_even_rate": 0.7383,
+   "active": false,
+   "break_even_rate": 0.7382,
    "days": 16,
    "days_running": 15.1,
-   "open": 85,
-   "open_cost": 425.0,
-   "p_luck": 0.971883310931382,
-   "pnl": -244.07,
-   "roi": -0.015857985662126668,
-   "settled": 3079,
-   "staked": 15391.14,
+   "open": 77,
+   "open_cost": 385.0,
+   "p_luck": 0.9708477933399688,
+   "pnl": -242.21,
+   "roi": -0.015695987157500087,
+   "settled": 3087,
+   "staked": 15431.14,
    "trades": 3164,
    "verdict": "FAIL",
-   "wins": 2227
+   "wins": 2233
   },
   "sports_underdog": {
    "active": false,
@@ -365,6 +381,6 @@
    "wins": 858
   }
  },
- "updated": 1797475643,
+ "updated": 1797478048,
  "waiting_on_polymarket": 39
 }
