@@ -33,16 +33,16 @@
    "break_even_rate": 0.5117,
    "days": 42,
    "days_running": 42.4,
-   "open": 227,
-   "open_cost": 1114.83,
-   "p_luck": 0.9979788674498374,
-   "pnl": -1646.59,
-   "roi": -0.031686674274725476,
-   "settled": 10492,
-   "staked": 51964.89,
-   "trades": 10719,
+   "open": 231,
+   "open_cost": 1134.83,
+   "p_luck": 0.9979816070124681,
+   "pnl": -1647.27,
+   "roi": -0.03168745680046297,
+   "settled": 10496,
+   "staked": 51984.89,
+   "trades": 10727,
    "verdict": "yardstick",
-   "wins": 5222
+   "wins": 5224
   },
   "crypto_model": {
    "active": false,
@@ -381,6 +381,6 @@
    "wins": 858
   }
  },
- "updated": 1797497245,
+ "updated": 1797499644,
  "waiting_on_polymarket": 39
 }
