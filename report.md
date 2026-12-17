@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -12,8 +12,8 @@ Updated 2026-12-17 04:07 UTC. Each pretend trade is $5, bought at the real askin
 | 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 7 | too early |
-| 8 | coin_flip | 10437 | 5188/10437 | -3.3% | -$1719.20 | 42 | 226 | yardstick |
+| 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 8 | too early |
+| 8 | coin_flip | 10449 | 5193/10449 | -3.3% | -$1730.59 | 42 | 222 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 |  |  |  |  |  | -$24.90 |
+| 2026-12-17 |  |  |  |  |  | -$36.29 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -50,13 +50,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-17 nothing_happens_week: Will Micron Q1 NAND revenue be above $18.0B? -> No at 0.876 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-17 low_temp_favourite: Will the lowest temperature in Denver be 17°F or below on December 18? -> Yes at 0.412 ($5.00)
-- 2026-12-17 coin_flip: BNB Up or Down - December 17, 11:50AM-11:55AM ET -> Down at 0.512 ($5.00)
+- 2026-12-17 low_temp_favourite: Will the lowest temperature in Milan be 5°C on December 18? -> Yes at 0.572 ($5.00)
+- 2026-12-17 coin_flip: WTI Crude Oil Up or Down - December 17, 1:00PM-1:15PM ET -> Up at 0.512 ($5.00)
 - 2026-12-16 move_ai_clean: Will the price of Bitcoin be above $40,000 on December 22? -> No at 0.222 ($5.00)
 - 2026-12-17 move_ai: Bitcoin Up or Down on December 17? -> Down at 0.222 ($5.00)
 - 2026-12-16 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $7M on its 5th weekend? -> No at 0.653 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-17 low_temp_favourite: Will the lowest temperature in Hong Kong be 19°C on December 18? -> Yes at 0.572 ($5.00)
+- 2026-12-17 low_temp_favourite: Will the lowest temperature in Denver be 17°F or below on December 18? -> Yes at 0.412 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -72,7 +72,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5942 | 5505/5942 | -1.1% | -$330.86 | 33 | 4 | FAIL |
-| 2 | sports_favourite | 3107 | 2248/3107 | -1.5% | -$234.69 | 16 | 57 | FAIL |
+| 2 | sports_favourite | 3117 | 2257/3117 | -1.4% | -$222.65 | 16 | 47 | FAIL |
 | 3 | safe_no_week | 2538 | 2388/2538 | -1.7% | -$218.88 | 38 | 6 | FAIL |
 | 4 | crypto_model | 96 | 51/96 | -5.9% | -$27.45 | 15 | 31 | FAIL |
 | 5 | follow_move | 1191 | 707/1191 | -6.3% | -$376.25 | 38 | 10 | FAIL |
