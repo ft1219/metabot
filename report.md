@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-17 15:27 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 12 | too early |
-| 8 | coin_flip | 10540 | 5252/10540 | -3.1% | -$1595.22 | 42 | 258 | yardstick |
+| 8 | coin_flip | 10544 | 5254/10544 | -3.1% | -$1594.88 | 42 | 262 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 |  |  | +$4.28 |  |  | +$99.09 |
+| 2026-12-17 |  |  | +$4.28 |  |  | +$99.43 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Wellington be 15°C on December 18? -> Yes at 0.452 ($5.00)
-- 2026-12-17 coin_flip: Ethereum Up or Down - December 18, 6:05AM-6:10AM ET -> Down at 0.512 ($5.00)
+- 2026-12-17 coin_flip: Sheffield Wednesday FC vs. Luton Town FC: O/U 1.5 -> Under at 0.208 ($5.00)
 - 2026-12-17 move_ai_clean: Will the price of Bitcoin be between $44,000 and $46,000 on December 18? -> No at 0.582 ($5.00)
 - 2026-12-17 move_ai: Will the price of Bitcoin be between $44,000 and $46,000 on December 18? -> No at 0.582 ($5.00)
 - 2026-12-17 nothing_happens_week: Will Micron Q1 NAND revenue be above $18.0B? -> No at 0.876 ($5.00)
@@ -72,7 +72,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
-| 2 | sports_favourite | 3154 | 2286/3154 | -1.3% | -$205.39 | 16 | 10 | FAIL |
+| 2 | sports_favourite | 3156 | 2288/3156 | -1.3% | -$203.16 | 16 | 8 | FAIL |
 | 3 | safe_no_week | 2538 | 2388/2538 | -1.7% | -$218.88 | 38 | 6 | FAIL |
 | 4 | crypto_model | 96 | 51/96 | -5.9% | -$27.45 | 15 | 31 | FAIL |
 | 5 | follow_move | 1191 | 707/1191 | -6.3% | -$376.25 | 38 | 10 | FAIL |
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 5 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 38 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
