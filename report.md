@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -8,12 +8,12 @@ Updated 2026-12-17 19:27 UTC. Each pretend trade is $5, bought at the real askin
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 89 | 27/89 | +4.0% | +$17.66 | 27 | 11 | too early |
 | 2 | move_ai | 126 | 41/126 | +2.1% | +$12.81 | 28 | 14 | too early |
-| 3 | nothing_happens_week | 39 | 29/39 | -6.1% | -$11.90 | 9 | 19 | too early |
+| 3 | nothing_happens_week | 40 | 29/40 | -8.4% | -$16.90 | 9 | 18 | too early |
 | 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 12 | too early |
-| 8 | coin_flip | 10565 | 5267/10565 | -3.0% | -$1578.15 | 42 | 281 | yardstick |
+| 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 18 | too early |
+| 8 | coin_flip | 10570 | 5269/10570 | -3.0% | -$1583.82 | 42 | 284 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | -$5.43 | -$10.43 | +$4.28 |  |  | +$116.16 |
+| 2026-12-17 | -$5.43 | -$10.43 | -$0.72 |  |  | +$110.48 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -50,13 +50,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-17 nothing_happens_week: Will JD Vance say "Catholic" or "Catholicism" during his AmericaFest 2026 speech? -> No at 0.682 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-17 low_temp_favourite: Will the lowest temperature in Wellington be 15°C on December 18? -> Yes at 0.452 ($5.00)
-- 2026-12-17 coin_flip: Solana Up or Down - December 18, 7:30AM-7:45AM ET -> Up at 0.512 ($5.00)
+- 2026-12-17 low_temp_favourite: Will the lowest temperature in Shanghai be 5°C on December 19? -> Yes at 0.422 ($5.00)
+- 2026-12-17 coin_flip: Empoli FC vs. UC Sampdoria: Both Teams to Score -> No at 0.502 ($5.00)
 - 2026-12-17 move_ai_clean: Will the price of Ethereum be above $1,400 on December 19? -> No at 0.232 ($5.00)
 - 2026-12-17 move_ai: Will the price of Ethereum be above $1,400 on December 19? -> No at 0.232 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-17 low_temp_favourite: Will the lowest temperature in Austin be between 32-33°F on December 18? -> Yes at 0.491 ($5.00)
+- 2026-12-17 low_temp_favourite: Will the lowest temperature in Tokyo be 9°C on December 19? -> Yes at 0.442 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -80,7 +80,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | 7 | follow_move_big | 595 | 379/595 | -8.7% | -$259.42 | 25 | 2 | FAIL |
 | 8 | follow_move_2 | 760 | 438/760 | -10.3% | -$392.21 | 27 | 7 | FAIL |
 | 9 | sports_underdog | 4488 | 1083/4488 | -11.0% | -$2455.90 | 31 | 0 | FAIL |
-| 10 | nothing_happens | 49 | 33/49 | -12.7% | -$31.01 | 13 | 4 | FAIL |
+| 10 | nothing_happens | 50 | 33/50 | -14.4% | -$36.01 | 13 | 3 | FAIL |
 | 11 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 12 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
 | 13 | follow_move_cheap | 464 | 130/464 | -23.5% | -$545.54 | 26 | 3 | FAIL |
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 5 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 38 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
