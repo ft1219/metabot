@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 88 | 26/88 | +3.0% | +$13.09 | 27 | 12 | too early |
-| 2 | move_ai | 125 | 40/125 | +1.3% | +$8.24 | 28 | 15 | too early |
-| 3 | nothing_happens_week | 39 | 29/39 | -6.1% | -$11.90 | 9 | 18 | too early |
+| 1 | move_ai_clean | 89 | 27/89 | +4.0% | +$17.66 | 27 | 11 | too early |
+| 2 | move_ai | 126 | 41/126 | +2.1% | +$12.81 | 28 | 14 | too early |
+| 3 | nothing_happens_week | 39 | 29/39 | -6.1% | -$11.90 | 9 | 19 | too early |
 | 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 12 | too early |
-| 8 | coin_flip | 10556 | 5261/10556 | -3.0% | -$1587.84 | 42 | 266 | yardstick |
+| 8 | coin_flip | 10558 | 5263/10558 | -3.0% | -$1578.33 | 42 | 272 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 | -$10.00 | -$15.00 | +$4.28 |  |  | +$106.47 |
+| 2026-12-17 | -$5.43 | -$10.43 | +$4.28 |  |  | +$115.98 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -47,14 +47,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-17 move_ai_clean: Will the price of Solana be above $55 on December 18? -> No at 0.161 ($5.00)
 - 2026-12-17 move_ai: Will the price of Solana be above $55 on December 18? -> No at 0.161 ($5.00)
-- 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
+- 2026-12-17 nothing_happens_week: Will JD Vance say "Catholic" or "Catholicism" during his AmericaFest 2026 speech? -> No at 0.682 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Wellington be 15°C on December 18? -> Yes at 0.452 ($5.00)
-- 2026-12-17 coin_flip: SK Iberia 1999 to score first vs. FK Jablonec? -> Yes at 0.247 ($5.00)
+- 2026-12-17 coin_flip: Zcash Up or Down - December 17, 9:00PM-9:05PM ET -> Down at 0.512 ($5.00)
 - 2026-12-17 move_ai_clean: Will the price of Ethereum be above $1,400 on December 19? -> No at 0.232 ($5.00)
 - 2026-12-17 move_ai: Will the price of Ethereum be above $1,400 on December 19? -> No at 0.232 ($5.00)
-- 2026-12-17 nothing_happens_week: Will Micron Q1 NAND revenue be above $18.0B? -> No at 0.876 ($5.00)
+- 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Austin be between 32-33°F on December 18? -> Yes at 0.491 ($5.00)
 
