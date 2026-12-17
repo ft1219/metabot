@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-17 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-17 08:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -12,8 +12,8 @@ Updated 2026-12-17 07:27 UTC. Each pretend trade is $5, bought at the real askin
 | 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 10 | too early |
-| 8 | coin_flip | 10483 | 5215/10483 | -3.2% | -$1682.42 | 42 | 220 | yardstick |
+| 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 11 | too early |
+| 8 | coin_flip | 10486 | 5217/10486 | -3.2% | -$1665.57 | 42 | 225 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-17 |  |  | +$4.28 |  |  | +$11.88 |
+| 2026-12-17 |  |  | +$4.28 |  |  | +$28.74 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
 | 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
@@ -50,13 +50,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-17 low_temp_favourite: Will the lowest temperature in Tokyo be 8°C on December 18? -> Yes at 0.414 ($5.00)
-- 2026-12-17 coin_flip: Newport County AFC vs. Oldham Athletic AFC: O/U 2.5 -> Over at 0.507 ($5.00)
+- 2026-12-17 low_temp_favourite: Will the lowest temperature in Austin be between 32-33°F on December 18? -> Yes at 0.491 ($5.00)
+- 2026-12-17 coin_flip: Karlsruher SC vs. SG Dynamo Dresden: O/U 2.5 -> Over at 0.632 ($5.00)
 - 2026-12-17 move_ai_clean: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
 - 2026-12-17 move_ai: Will "Zero A.D." gross at least $6.5M on its 2nd weekend? -> Yes at 0.252 ($5.00)
 - 2026-12-17 nothing_happens_week: Will Micron Q1 NAND revenue be above $18.0B? -> No at 0.876 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-17 low_temp_favourite: Will the lowest temperature in Shanghai be 5°C on December 18? -> Yes at 0.442 ($5.00)
+- 2026-12-17 low_temp_favourite: Will the lowest temperature in Tokyo be 8°C on December 18? -> Yes at 0.414 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -72,7 +72,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | sure_thing | 5942 | 5505/5942 | -1.1% | -$330.86 | 33 | 4 | FAIL |
-| 2 | sports_favourite | 3144 | 2278/3144 | -1.3% | -$211.97 | 16 | 20 | FAIL |
+| 2 | sports_favourite | 3147 | 2280/3147 | -1.3% | -$212.28 | 16 | 17 | FAIL |
 | 3 | safe_no_week | 2538 | 2388/2538 | -1.7% | -$218.88 | 38 | 6 | FAIL |
 | 4 | crypto_model | 96 | 51/96 | -5.9% | -$27.45 | 15 | 31 | FAIL |
 | 5 | follow_move | 1191 | 707/1191 | -6.3% | -$376.25 | 38 | 10 | FAIL |
