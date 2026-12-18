@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-18 12:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-18 12:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-18 12:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | low_temp_favourite | 1 | 1/1 | +121.0% | +$6.05 | 1 | 22 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 10733 | 5359/10733 | -2.9% | -$1540.77 | 43 | 312 | yardstick |
+| 8 | coin_flip | 10737 | 5362/10737 | -2.9% | -$1531.40 | 43 | 316 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | low_temp_favourite | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18 |  |  | +$1.01 |  |  | +$6.05 | +$26.23 |
+| 2026-12-18 |  |  | +$1.01 |  |  | +$6.05 | +$35.60 |
 | 2026-12-17 | -$5.43 | -$10.43 | -$0.01 |  |  |  | +$127.31 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  |  | -$103.38 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Wellington be 16°C on December 19? -> Yes at 0.722 ($5.00)
-- 2026-12-18 coin_flip: Spread: Stockport County FC (-1.5) -> Milton Keynes Dons FC at 0.691 ($5.00)
+- 2026-12-18 coin_flip: XRP Up or Down - December 18, 3:15PM-3:30PM ET -> Up at 0.512 ($5.00)
 - 2026-12-18 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 22? -> No at 0.602 ($5.00)
 - 2026-12-18 move_ai: Will XRP dip to $0.70 December 14-20? -> Yes at 0.181 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 33 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
