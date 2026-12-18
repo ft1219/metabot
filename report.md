@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-18 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-18 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-18 04:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 22 | too early |
-| 8 | coin_flip | 10676 | 5332/10676 | -2.9% | -$1525.40 | 43 | 273 | yardstick |
+| 8 | coin_flip | 10678 | 5332/10678 | -2.9% | -$1535.40 | 43 | 279 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-18 |  |  | +$1.01 |  |  | +$41.60 |
+| 2026-12-18 |  |  | +$1.01 |  |  | +$31.60 |
 | 2026-12-17 | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Miami be between 58°F and 59°F on December 19? -> Yes at 0.432 ($5.00)
-- 2026-12-18 coin_flip: Will Volos NPS vs. APO Levadiakos FC end in a draw? -> No at 0.711 ($5.00)
+- 2026-12-18 coin_flip: Ethereum Up or Down - December 18, 6:30PM-6:35PM ET -> Up at 0.512 ($5.00)
 - 2026-12-18 move_ai_clean: Will the price of XRP be above $0.70 on December 21? -> No at 0.101 ($5.00)
 - 2026-12-18 move_ai: Will the price of XRP be above $0.70 on December 21? -> No at 0.101 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
