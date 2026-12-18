@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-18 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-18 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -9,19 +9,19 @@ Updated 2026-12-18 16:07 UTC. Each pretend trade is $5, bought at the real askin
 | 1 | move_ai_clean | 89 | 27/89 | +4.0% | +$17.66 | 27 | 15 | too early |
 | 2 | move_ai | 126 | 41/126 | +2.1% | +$12.81 | 28 | 20 | too early |
 | 3 | nothing_happens_week | 42 | 31/42 | -7.2% | -$15.18 | 10 | 16 | FAIL |
-| 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
-| 5 | low_temp_favourite | 3 | 2/3 | +30.9% | +$4.63 | 1 | 21 | too early |
+| 4 | low_temp_favourite | 4 | 2/4 | -1.8% | -$0.37 | 1 | 20 | too early |
+| 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 10757 | 5369/10757 | -2.9% | -$1563.19 | 43 | 335 | yardstick |
+| 8 | coin_flip | 10763 | 5370/10763 | -3.0% | -$1583.62 | 43 | 336 | yardstick |
 
 What each one does:
 
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
-- **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
 - **low_temp_favourite**: Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
+- **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **kalshi_check**: NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a bigger US prediction market) and buy a team on Polymarket when it costs at least 3c less than Kalshi's price for the same team.
 - **coin_flip**: Yardstick: random side, random market (should lose a little).
@@ -30,17 +30,17 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | low_temp_favourite | price_gap | coin_flip |
+| Day | move_ai_clean | move_ai | nothing_happens_week | low_temp_favourite | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18 |  |  | +$1.01 |  | +$4.63 |  | +$3.81 |
+| 2026-12-18 |  |  | +$1.01 | -$0.37 |  |  | -$16.62 |
 | 2026-12-17 | -$5.43 | -$10.43 | -$0.01 |  |  |  | +$127.31 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  |  | -$103.38 |
-| 2026-12-14 | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  |  | +$147.28 |
+| 2026-12-14 | -$5.01 | -$5.01 | -$3.76 |  | +$0.05 |  | +$147.28 |
 | 2026-12-13 | +$17.54 | +$17.54 | +$0.68 |  |  |  | -$107.35 |
 | 2026-12-12 | -$14.61 | -$19.61 | -$3.45 |  |  |  | -$42.75 |
 | 2026-12-11 | -$25.00 | -$30.00 | +$1.40 |  |  |  | -$21.60 |
-| 2026-12-10 | -$5.00 | -$8.52 |  | +$0.03 |  |  | -$81.31 |
+| 2026-12-10 | -$5.00 | -$8.52 |  |  | +$0.03 |  | -$81.31 |
 | 2026-12-09 | -$5.00 | +$0.15 |  |  |  |  | +$29.53 |
 
 ## Latest pretend buys (newest of each strategy first)
@@ -48,15 +48,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-18 move_ai_clean: Will 18+ ships transit the Strait of Hormuz week of December 14? -> No at 0.164 ($5.00)
 - 2026-12-18 move_ai: Will 18+ ships transit the Strait of Hormuz week of December 14? -> No at 0.164 ($5.00)
 - 2026-12-17 nothing_happens_week: Will JD Vance say "Catholic" or "Catholicism" during his AmericaFest 2026 speech? -> No at 0.682 ($5.00)
-- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Munich be -2°C on December 19? -> Yes at 0.312 ($5.00)
+- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-18 coin_flip: XRP Up or Down - December 19, 4:50AM-4:55AM ET -> Up at 0.502 ($5.00)
+- 2026-12-18 coin_flip: SBV Excelsior leading at halftime? -> No at 0.808 ($5.00)
 - 2026-12-18 move_ai_clean: Will XRP dip to $0.70 December 14-20? -> Yes at 0.181 ($5.00)
 - 2026-12-18 move_ai: Will 1550+ ships transit the Malacca Strait week of December 14? -> Yes at 0.462 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
-- 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Wellington be 16°C on December 19? -> Yes at 0.722 ($5.00)
+- 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
