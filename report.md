@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-18 12:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-18 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -11,9 +11,9 @@ Updated 2026-12-18 12:47 UTC. Each pretend trade is $5, bought at the real askin
 | 3 | nothing_happens_week | 42 | 31/42 | -7.2% | -$15.18 | 10 | 16 | FAIL |
 | 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 6 | low_temp_favourite | 1 | 1/1 | +121.0% | +$6.05 | 1 | 22 | too early |
+| 6 | low_temp_favourite | 1 | 1/1 | +121.0% | +$6.05 | 1 | 23 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 10737 | 5362/10737 | -2.9% | -$1531.40 | 43 | 316 | yardstick |
+| 8 | coin_flip | 10739 | 5362/10739 | -2.9% | -$1541.40 | 43 | 322 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | low_temp_favourite | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18 |  |  | +$1.01 |  |  | +$6.05 | +$35.60 |
+| 2026-12-18 |  |  | +$1.01 |  |  | +$6.05 | +$25.60 |
 | 2026-12-17 | -$5.43 | -$10.43 | -$0.01 |  |  |  | +$127.31 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  |  | -$103.38 |
@@ -50,13 +50,13 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-17 nothing_happens_week: Will JD Vance say "Catholic" or "Catholicism" during his AmericaFest 2026 speech? -> No at 0.682 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-18 low_temp_favourite: Will the lowest temperature in Wellington be 16°C on December 19? -> Yes at 0.722 ($5.00)
-- 2026-12-18 coin_flip: XRP Up or Down - December 18, 3:15PM-3:30PM ET -> Up at 0.512 ($5.00)
+- 2026-12-18 low_temp_favourite: Will the lowest temperature in Munich be -2°C on December 19? -> Yes at 0.312 ($5.00)
+- 2026-12-18 coin_flip: Bitcoin Up or Down - December 19, 6:30AM-6:45AM ET -> Up at 0.522 ($5.00)
 - 2026-12-18 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 22? -> No at 0.602 ($5.00)
 - 2026-12-18 move_ai: Will XRP dip to $0.70 December 14-20? -> Yes at 0.181 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-18 low_temp_favourite: Will the lowest temperature in Miami be between 58°F and 59°F on December 19? -> Yes at 0.432 ($5.00)
+- 2026-12-18 low_temp_favourite: Will the lowest temperature in Wellington be 16°C on December 19? -> Yes at 0.722 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
