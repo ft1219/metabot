@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-18 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-18 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-18 00:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 19 | too early |
-| 8 | coin_flip | 10647 | 5313/10647 | -3.0% | -$1558.94 | 43 | 254 | yardstick |
+| 8 | coin_flip | 10650 | 5315/10650 | -3.0% | -$1557.56 | 43 | 259 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-18 |  |  |  |  |  | +$8.06 |
+| 2026-12-18 |  |  |  |  |  | +$9.44 |
 | 2026-12-17 | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-17 low_temp_favourite: Will the lowest temperature in Hong Kong be 12°C on December 19? -> Yes at 0.402 ($5.00)
-- 2026-12-18 coin_flip: Solana Up or Down - December 18, 5:05AM-5:10AM ET -> Up at 0.512 ($5.00)
+- 2026-12-18 coin_flip: Dogecoin Up or Down - December 18, 3:15AM-3:20AM ET -> Up at 0.512 ($5.00)
 - 2026-12-17 move_ai_clean: Will the price of Solana be above $55 on December 18? -> No at 0.161 ($5.00)
 - 2026-12-17 move_ai: Will Donald Trump post 60-79 Truth Social posts from December 15 to December 22, 2026? -> Yes at 0.392 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
