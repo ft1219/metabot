@@ -1,27 +1,27 @@
 {
  "ai_check": {
   "all": {
-   "ai_closer": 81,
-   "ai_error": 0.2354,
-   "market_error": 0.1937,
-   "n": 224
+   "ai_closer": 82,
+   "ai_error": 0.2351,
+   "market_error": 0.1939,
+   "n": 225
   },
-  "answered": 252,
-  "bought": 143,
-  "checks": 252,
-  "checks_today": 3,
+  "answered": 253,
+  "bought": 144,
+  "checks": 253,
+  "checks_today": 4,
   "clean": {
-   "ai_closer": 58,
-   "ai_error": 0.2248,
-   "market_error": 0.1903,
-   "n": 162
+   "ai_closer": 59,
+   "ai_error": 0.2245,
+   "market_error": 0.1907,
+   "n": 163
   },
   "failed": 0,
   "left_out": 3,
-  "rule_said_buy": 146,
+  "rule_said_buy": 147,
   "saw_odds": 67,
-  "spent": 24.6,
-  "spent_today": 0.22,
+  "spent": 24.68,
+  "spent_today": 0.31,
   "waiting": 28,
   "wrong_question": 0
  },
@@ -33,16 +33,16 @@
    "break_even_rate": 0.5117,
    "days": 43,
    "days_running": 43.2,
-   "open": 279,
-   "open_cost": 1376.22,
-   "p_luck": 0.9948787489855817,
-   "pnl": -1535.4,
-   "roi": -0.02903191330631847,
-   "settled": 10678,
-   "staked": 52886.74,
-   "trades": 10957,
+   "open": 285,
+   "open_cost": 1406.22,
+   "p_luck": 0.994814644233383,
+   "pnl": -1527.35,
+   "roi": -0.028874255642998323,
+   "settled": 10680,
+   "staked": 52896.74,
+   "trades": 10965,
    "verdict": "yardstick",
-   "wins": 5332
+   "wins": 5333
   },
   "crypto_model": {
    "active": false,
@@ -225,14 +225,14 @@
    "break_even_rate": 0.3634,
    "days": 28,
    "days_running": 29.2,
-   "open": 17,
-   "open_cost": 85.0,
+   "open": 18,
+   "open_cost": 90.0,
    "p_luck": 0.836534778548442,
    "pnl": 12.81,
    "roi": 0.020673628758657372,
    "settled": 126,
    "staked": 619.78,
-   "trades": 143,
+   "trades": 144,
    "verdict": "too early",
    "wins": 41
   },
@@ -241,14 +241,14 @@
    "break_even_rate": 0.3298,
    "days": 27,
    "days_running": 29.2,
-   "open": 13,
-   "open_cost": 65.0,
+   "open": 14,
+   "open_cost": 70.0,
    "p_luck": 0.73705069929826,
    "pnl": 17.66,
    "roi": 0.04047909178317947,
    "settled": 89,
    "staked": 436.25,
-   "trades": 102,
+   "trades": 103,
    "verdict": "too early",
    "wins": 27
   },
@@ -381,6 +381,6 @@
    "wins": 858
   }
  },
- "updated": 1797569243,
+ "updated": 1797571647,
  "waiting_on_polymarket": 37
 }
