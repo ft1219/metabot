@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-18 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-18 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 91 | 27/91 | +1.7% | +$7.66 | 28 | 13 | too early |
-| 2 | move_ai | 128 | 41/128 | +0.4% | +$2.81 | 29 | 18 | too early |
+| 1 | move_ai_clean | 91 | 27/91 | +1.7% | +$7.66 | 28 | 14 | too early |
+| 2 | move_ai | 128 | 41/128 | +0.4% | +$2.81 | 29 | 19 | too early |
 | 3 | nothing_happens_week | 42 | 31/42 | -7.2% | -$15.18 | 10 | 16 | FAIL |
 | 4 | low_temp_favourite | 4 | 2/4 | -1.8% | -$0.37 | 1 | 20 | too early |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 10766 | 5371/10766 | -3.0% | -$1588.67 | 43 | 341 | yardstick |
+| 8 | coin_flip | 10774 | 5375/10774 | -3.0% | -$1580.08 | 43 | 341 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | low_temp_favourite | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18 | -$10.00 | -$10.00 | +$1.01 | -$0.37 |  |  | -$21.67 |
+| 2026-12-18 | -$10.00 | -$10.00 | +$1.01 | -$0.37 |  |  | -$13.08 |
 | 2026-12-17 | -$5.43 | -$10.43 | -$0.01 |  |  |  | +$127.31 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  |  | -$103.38 |
@@ -45,25 +45,25 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-18 move_ai_clean: Will 18+ ships transit the Strait of Hormuz week of December 14? -> No at 0.164 ($5.00)
-- 2026-12-18 move_ai: Will 18+ ships transit the Strait of Hormuz week of December 14? -> No at 0.164 ($5.00)
+- 2026-12-18 move_ai_clean: Will the price of XRP be between $0.70 and $0.80 on December 20? -> No at 0.161 ($5.00)
+- 2026-12-18 move_ai: Will the price of XRP be between $0.70 and $0.80 on December 20? -> No at 0.161 ($5.00)
 - 2026-12-17 nothing_happens_week: Will JD Vance say "Catholic" or "Catholicism" during his AmericaFest 2026 speech? -> No at 0.682 ($5.00)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Munich be -2°C on December 19? -> Yes at 0.312 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-18 coin_flip: XRP Up or Down - December 18, 8:00PM-12:00AM ET -> Down at 0.512 ($5.00)
-- 2026-12-18 move_ai_clean: Will XRP dip to $0.70 December 14-20? -> Yes at 0.181 ($5.00)
-- 2026-12-18 move_ai: Will 1550+ ships transit the Malacca Strait week of December 14? -> Yes at 0.462 ($5.00)
+- 2026-12-18 coin_flip: Hyperliquid Up or Down - December 19, 9:30AM-9:45AM ET -> Up at 0.512 ($5.00)
+- 2026-12-18 move_ai_clean: Will 18+ ships transit the Strait of Hormuz week of December 14? -> No at 0.164 ($5.00)
+- 2026-12-18 move_ai: Will 18+ ships transit the Strait of Hormuz week of December 14? -> No at 0.164 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Wellington be 16°C on December 19? -> Yes at 0.722 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 7 checks, $0.61 of OpenAI credit (limit $1.00 a day). Since the start: 256 checks ($24.98 spent in all); on 149 the AI beat the price by 5c or more and 146 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 68 of the 256 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 8 checks, $0.69 of OpenAI credit (limit $1.00 a day). Since the start: 257 checks ($25.07 spent in all); on 150 the AI beat the price by 5c or more and 147 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 68 of the 257 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 229 with a result: AI error 0.234, market price 0.193 (lower is better; always saying 50% scores 0.250); the AI was closer on 82.
 - Checks where it saw no betting odds, 167 with a result: AI error 0.224, market price 0.190 (lower is better; always saying 50% scores 0.250); the AI was closer on 59.
-27 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 29 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
