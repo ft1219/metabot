@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-18 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-18 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | move_ai_clean | 89 | 27/89 | +4.0% | +$17.66 | 27 | 14 | too early |
-| 2 | move_ai | 126 | 41/126 | +2.1% | +$12.81 | 28 | 18 | too early |
+| 2 | move_ai | 126 | 41/126 | +2.1% | +$12.81 | 28 | 19 | too early |
 | 3 | nothing_happens_week | 42 | 31/42 | -7.2% | -$15.18 | 10 | 16 | FAIL |
 | 4 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 5 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 6 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 7 | low_temp_favourite | 0 | - | - | +$0.00 | 0 | 22 | too early |
-| 8 | coin_flip | 10707 | 5348/10707 | -2.9% | -$1518.42 | 43 | 314 | yardstick |
+| 8 | coin_flip | 10713 | 5351/10713 | -2.9% | -$1519.34 | 43 | 316 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|
-| 2026-12-18 |  |  | +$1.01 |  |  | +$48.58 |
+| 2026-12-18 |  |  | +$1.01 |  |  | +$47.66 |
 | 2026-12-17 | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
 | 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
 | 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
@@ -46,24 +46,24 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-18 move_ai_clean: Will XRP dip to $0.70 December 14-20? -> Yes at 0.181 ($5.00)
-- 2026-12-18 move_ai: Will XRP dip to $0.70 December 14-20? -> Yes at 0.181 ($5.00)
+- 2026-12-18 move_ai: Will 1550+ ships transit the Malacca Strait week of December 14? -> Yes at 0.462 ($5.00)
 - 2026-12-17 nothing_happens_week: Will JD Vance say "Catholic" or "Catholicism" during his AmericaFest 2026 speech? -> No at 0.682 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Miami be between 58°F and 59°F on December 19? -> Yes at 0.432 ($5.00)
-- 2026-12-18 coin_flip: Sevilla FC leading at halftime? -> No at 0.542 ($5.00)
+- 2026-12-18 coin_flip: Will OFI Crete win on 2026-12-20? -> No at 0.492 ($5.00)
 - 2026-12-18 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 22? -> No at 0.602 ($5.00)
-- 2026-12-18 move_ai: Will the price of Ethereum be between $1,400 and $1,500 on December 22? -> No at 0.602 ($5.00)
+- 2026-12-18 move_ai: Will XRP dip to $0.70 December 14-20? -> Yes at 0.181 ($5.00)
 - 2026-12-17 nothing_happens_week: Will "Avengers: Doomsday" score at least 90 on the Rotten Tomatoes Popcornmeter? -> No at 0.891 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Austin be between 32°F and 33°F on December 19? -> Yes at 0.416 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 5 checks, $0.39 of OpenAI credit (limit $1.00 a day). Since the start: 254 checks ($24.76 spent in all); on 147 the AI beat the price by 5c or more and 144 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 67 of the 254 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 6 checks, $0.49 of OpenAI credit (limit $1.00 a day). Since the start: 255 checks ($24.86 spent in all); on 148 the AI beat the price by 5c or more and 145 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 68 of the 255 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 225 with a result: AI error 0.235, market price 0.194 (lower is better; always saying 50% scores 0.250); the AI was closer on 82.
 - Checks where it saw no betting odds, 163 with a result: AI error 0.225, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 59.
-29 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+30 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 33 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
