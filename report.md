@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-19 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-19 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 11 | 6/11 | +14.7% | +$8.11 | 2 | 21 | too early |
+| 1 | low_temp_favourite | 12 | 6/12 | +5.2% | +$3.11 | 2 | 21 | too early |
 | 2 | move_ai_clean | 94 | 27/94 | -1.6% | -$7.34 | 29 | 17 | too early |
 | 3 | move_ai | 132 | 41/132 | -2.6% | -$17.19 | 30 | 21 | too early |
 | 4 | nothing_happens_week | 45 | 33/45 | -7.3% | -$16.46 | 11 | 14 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 10946 | 5463/10946 | -2.9% | -$1561.50 | 44 | 360 | yardstick |
+| 8 | coin_flip | 10951 | 5466/10951 | -2.9% | -$1546.92 | 44 | 363 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-19 | +$13.47 | -$10.00 | -$10.00 | -$1.28 |  |  | +$18.79 |
+| 2026-12-19 | +$8.47 | -$10.00 | -$10.00 | -$1.28 |  |  | +$33.37 |
 | 2026-12-18 | -$5.37 | -$15.00 | -$20.00 | +$1.01 |  |  | -$13.29 |
 | 2026-12-17 |  | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
 | 2026-12-16 |  | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
@@ -45,14 +45,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-18 low_temp_favourite: Will the lowest temperature in Tokyo be 2°C on December 20? -> Yes at 0.532 ($5.00)
+- 2026-12-19 low_temp_favourite: Will the lowest temperature in Wellington be 15°C on December 20? -> Yes at 0.708 ($5.00)
 - 2026-12-19 move_ai_clean: Will the price of Ethereum be above $1,500 on December 21? -> No at 0.181 ($5.00)
 - 2026-12-19 move_ai: Will the price of Ethereum be above $1,500 on December 21? -> No at 0.181 ($5.00)
 - 2026-12-19 nothing_happens_week: Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'? -> No at 0.692 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-19 coin_flip: XRP Up or Down - December 19, 3:45PM-3:50PM ET -> Up at 0.502 ($5.00)
-- 2026-12-18 low_temp_favourite: Will the lowest temperature in London be 7°C on December 20? -> Yes at 0.512 ($5.00)
+- 2026-12-19 coin_flip: Ethereum Up or Down - December 19, 11:45PM-12:00AM ET -> Down at 0.512 ($5.00)
+- 2026-12-18 low_temp_favourite: Will the lowest temperature in Tokyo be 2°C on December 20? -> Yes at 0.532 ($5.00)
 - 2026-12-19 move_ai_clean: Will the price of Ethereum be above $1,600 on December 20? -> Yes at 0.299 ($5.00)
 - 2026-12-19 move_ai: Will the price of Ethereum be above $1,600 on December 20? -> Yes at 0.299 ($5.00)
 - 2026-12-17 nothing_happens_week: Will JD Vance say "Catholic" or "Catholicism" during his AmericaFest 2026 speech? -> No at 0.682 ($5.00)
