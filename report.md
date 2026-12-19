@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-19 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-19 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-19 17:27 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11055 | 5511/11055 | -3.0% | -$1620.92 | 44 | 331 | yardstick |
+| 8 | coin_flip | 11095 | 5528/11095 | -3.0% | -$1657.94 | 44 | 299 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-19 | +$15.46 | -$15.00 | -$15.00 | -$1.28 |  |  | -$40.63 |
+| 2026-12-19 | +$15.46 | -$15.00 | -$15.00 | -$1.28 |  |  | -$77.65 |
 | 2026-12-18 | -$5.37 | -$15.00 | -$20.00 | +$1.01 |  |  | -$13.29 |
 | 2026-12-17 |  | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
 | 2026-12-16 |  | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-19 nothing_happens_week: Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'? -> No at 0.692 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-19 coin_flip: Spread: Wyoming Cowboys (-10.5) -> Portland Pilots at 0.542 ($5.00)
+- 2026-12-19 coin_flip: BNB Up or Down - December 20, 2:40AM-2:45AM ET -> Up at 0.512 ($5.00)
 - 2026-12-18 low_temp_favourite: Will the lowest temperature in Tokyo be 2°C on December 20? -> Yes at 0.532 ($5.00)
 - 2026-12-19 move_ai_clean: Will "Dr. Seuss' The Grinch" be the top US Netflix movie this week? -> Yes at 0.306 ($5.00)
 - 2026-12-19 move_ai: Will "Dr. Seuss' The Grinch" be the top US Netflix movie this week? -> Yes at 0.306 ($5.00)
