@@ -1,26 +1,26 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-19 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-19 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | move_ai_clean | 94 | 27/94 | -1.6% | -$7.34 | 29 | 15 | too early |
-| 2 | move_ai | 132 | 41/132 | -2.6% | -$17.19 | 30 | 19 | too early |
-| 3 | nothing_happens_week | 44 | 32/44 | -7.7% | -$17.01 | 11 | 15 | FAIL |
-| 4 | low_temp_favourite | 9 | 5/9 | +13.3% | +$5.98 | 2 | 23 | too early |
+| 1 | low_temp_favourite | 10 | 5/10 | +2.0% | +$0.98 | 2 | 22 | too early |
+| 2 | move_ai_clean | 94 | 27/94 | -1.6% | -$7.34 | 29 | 15 | too early |
+| 3 | move_ai | 132 | 41/132 | -2.6% | -$17.19 | 30 | 19 | too early |
+| 4 | nothing_happens_week | 45 | 33/45 | -7.3% | -$16.46 | 11 | 14 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 10912 | 5448/10912 | -2.8% | -$1534.20 | 44 | 347 | yardstick |
+| 8 | coin_flip | 10918 | 5450/10918 | -2.8% | -$1540.98 | 44 | 349 | yardstick |
 
 What each one does:
 
+- **low_temp_favourite**: Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
-- **low_temp_favourite**: Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
 - **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **kalshi_check**: NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a bigger US prediction market) and buy a team on Polymarket when it costs at least 3c less than Kalshi's price for the same team.
@@ -30,32 +30,32 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | move_ai_clean | move_ai | nothing_happens_week | low_temp_favourite | ladder_gap | price_gap | coin_flip |
+| Day | low_temp_favourite | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-19 | -$10.00 | -$10.00 | -$1.84 | +$11.35 |  |  | +$46.09 |
-| 2026-12-18 | -$15.00 | -$20.00 | +$1.01 | -$5.37 |  |  | -$13.29 |
-| 2026-12-17 | -$5.43 | -$10.43 | -$0.01 |  |  |  | +$127.31 |
-| 2026-12-16 | -$10.00 | -$9.85 | +$4.57 |  |  |  | -$153.82 |
-| 2026-12-15 | +$4.61 | +$19.54 | -$17.78 |  |  |  | -$103.38 |
-| 2026-12-14 | -$5.01 | -$5.01 | -$3.76 |  | +$0.05 |  | +$147.28 |
-| 2026-12-13 | +$17.54 | +$17.54 | +$0.68 |  |  |  | -$107.35 |
-| 2026-12-12 | -$14.61 | -$19.61 | -$3.45 |  |  |  | -$42.75 |
-| 2026-12-11 | -$25.00 | -$30.00 | +$1.40 |  |  |  | -$21.60 |
-| 2026-12-10 | -$5.00 | -$8.52 |  |  | +$0.03 |  | -$81.31 |
+| 2026-12-19 | +$6.35 | -$10.00 | -$10.00 | -$1.28 |  |  | +$39.31 |
+| 2026-12-18 | -$5.37 | -$15.00 | -$20.00 | +$1.01 |  |  | -$13.29 |
+| 2026-12-17 |  | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
+| 2026-12-16 |  | -$10.00 | -$9.85 | +$4.57 |  |  | -$153.82 |
+| 2026-12-15 |  | +$4.61 | +$19.54 | -$17.78 |  |  | -$103.38 |
+| 2026-12-14 |  | -$5.01 | -$5.01 | -$3.76 | +$0.05 |  | +$147.28 |
+| 2026-12-13 |  | +$17.54 | +$17.54 | +$0.68 |  |  | -$107.35 |
+| 2026-12-12 |  | -$14.61 | -$19.61 | -$3.45 |  |  | -$42.75 |
+| 2026-12-11 |  | -$25.00 | -$30.00 | +$1.40 |  |  | -$21.60 |
+| 2026-12-10 |  | -$5.00 | -$8.52 |  | +$0.03 |  | -$81.31 |
 
 ## Latest pretend buys (newest of each strategy first)
 
+- 2026-12-18 low_temp_favourite: Will the lowest temperature in Tokyo be 2°C on December 20? -> Yes at 0.532 ($5.00)
 - 2026-12-19 move_ai_clean: Will the price of Ethereum be between $1,500 and $1,600 on December 24? -> No at 0.692 ($5.00)
 - 2026-12-19 move_ai: Will the price of Ethereum be between $1,500 and $1,600 on December 24? -> No at 0.692 ($5.00)
 - 2026-12-19 nothing_happens_week: Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'? -> No at 0.692 ($5.00)
-- 2026-12-18 low_temp_favourite: Will the lowest temperature in Tokyo be 2°C on December 20? -> Yes at 0.532 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-19 coin_flip: Missouri State Bears vs. Arkansas Razorbacks (W) -> Arkansas Razorbacks at 0.642 ($5.00)
+- 2026-12-19 coin_flip: BNB Up or Down - December 20, 1:45AM-1:50AM ET -> Up at 0.512 ($5.00)
+- 2026-12-18 low_temp_favourite: Will the lowest temperature in London be 7°C on December 20? -> Yes at 0.512 ($5.00)
 - 2026-12-19 move_ai_clean: Will the price of Solana be above $55 on December 22? -> No at 0.131 ($5.00)
 - 2026-12-19 move_ai: Will the price of Solana be above $55 on December 22? -> No at 0.131 ($5.00)
 - 2026-12-17 nothing_happens_week: Will JD Vance say "Catholic" or "Catholicism" during his AmericaFest 2026 speech? -> No at 0.682 ($5.00)
-- 2026-12-18 low_temp_favourite: Will the lowest temperature in London be 7°C on December 20? -> Yes at 0.512 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
