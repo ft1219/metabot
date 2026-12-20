@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-20 08:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-20 08:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 22 | 12/22 | +11.9% | +$13.06 | 3 | 19 | too early |
+| 1 | low_temp_favourite | 22 | 12/22 | +11.9% | +$13.06 | 3 | 20 | too early |
 | 2 | move_ai_clean | 95 | 27/95 | -2.6% | -$12.34 | 29 | 19 | too early |
 | 3 | move_ai | 133 | 41/133 | -3.4% | -$22.19 | 30 | 23 | too early |
 | 4 | nothing_happens_week | 46 | 34/46 | -6.1% | -$14.13 | 11 | 14 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11272 | 5611/11272 | -3.1% | -$1735.45 | 45 | 290 | yardstick |
+| 8 | coin_flip | 11276 | 5614/11276 | -3.1% | -$1726.18 | 45 | 294 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-20 | -$0.07 |  |  |  |  |  | +$22.61 |
+| 2026-12-20 | -$0.07 |  |  |  |  |  | +$31.88 |
 | 2026-12-19 | +$18.49 | -$15.00 | -$15.00 | +$1.05 |  |  | -$177.77 |
 | 2026-12-18 | -$5.37 | -$15.00 | -$20.00 | +$1.01 |  |  | -$13.29 |
 | 2026-12-17 |  | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
@@ -45,14 +45,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-20 low_temp_favourite: Will the lowest temperature in New York City be between 42°F and 43°F on December 21? -> Yes at 0.402 ($5.00)
+- 2026-12-20 low_temp_favourite: Will the lowest temperature in Los Angeles be between 52°F and 53°F on December 21? -> Yes at 0.567 ($5.00)
 - 2026-12-20 move_ai_clean: Will Bitcoin reach $48,000 December 14-20? -> Yes at 0.332 ($5.00)
 - 2026-12-20 move_ai: Will Bitcoin reach $48,000 December 14-20? -> Yes at 0.332 ($5.00)
 - 2026-12-19 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 25, 2026? -> No at 0.831 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-20 coin_flip: Portland Pilots vs. New Mexico Lobos (W) -> Portland Pilots at 0.723 ($5.00)
-- 2026-12-19 low_temp_favourite: Will the lowest temperature in London be 5°C on December 21? -> Yes at 0.462 ($5.00)
+- 2026-12-20 coin_flip: ACF Fiorentina vs. Bologna FC 1909: 1st Half O/U 4.5 Total Corners -> Over at 0.502 ($5.00)
+- 2026-12-20 low_temp_favourite: Will the lowest temperature in New York City be between 42°F and 43°F on December 21? -> Yes at 0.402 ($5.00)
 - 2026-12-19 move_ai_clean: XRP Up or Down on December 20? -> Up at 0.312 ($5.00)
 - 2026-12-19 move_ai: XRP Up or Down on December 20? -> Up at 0.312 ($5.00)
 - 2026-12-19 nothing_happens_week: Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'? -> No at 0.692 ($5.00)
