@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-20 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-20 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 22 | 12/22 | +11.9% | +$13.06 | 3 | 20 | too early |
-| 2 | move_ai_clean | 95 | 27/95 | -2.6% | -$12.34 | 29 | 19 | too early |
-| 3 | move_ai | 133 | 41/133 | -3.4% | -$22.19 | 30 | 23 | too early |
+| 1 | low_temp_favourite | 23 | 13/23 | +13.1% | +$15.12 | 3 | 20 | too early |
+| 2 | move_ai_clean | 95 | 27/95 | -2.6% | -$12.34 | 29 | 20 | too early |
+| 3 | move_ai | 133 | 41/133 | -3.4% | -$22.19 | 30 | 24 | too early |
 | 4 | nothing_happens_week | 46 | 34/46 | -6.1% | -$14.13 | 11 | 14 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11296 | 5621/11296 | -3.1% | -$1757.28 | 45 | 298 | yardstick |
+| 8 | coin_flip | 11301 | 5623/11301 | -3.1% | -$1756.07 | 45 | 301 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-20 | -$0.07 |  |  |  |  |  | +$0.78 |
+| 2026-12-20 | +$1.99 |  |  |  |  |  | +$2.00 |
 | 2026-12-19 | +$18.49 | -$15.00 | -$15.00 | +$1.05 |  |  | -$177.77 |
 | 2026-12-18 | -$5.37 | -$15.00 | -$20.00 | +$1.01 |  |  | -$13.29 |
 | 2026-12-17 |  | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
@@ -45,25 +45,25 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-20 low_temp_favourite: Will the lowest temperature in Los Angeles be between 52°F and 53°F on December 21? -> Yes at 0.567 ($5.00)
-- 2026-12-20 move_ai_clean: Will Bitcoin reach $48,000 December 14-20? -> Yes at 0.332 ($5.00)
-- 2026-12-20 move_ai: Will Bitcoin reach $48,000 December 14-20? -> Yes at 0.332 ($5.00)
+- 2026-12-20 low_temp_favourite: Will the lowest temperature in Wellington be 15°C on December 21? -> Yes at 0.752 ($5.00)
+- 2026-12-20 move_ai_clean: Will there be 11 earthquakes of 5.5 or above magnitude worldwide? -> No at 0.482 ($5.00)
+- 2026-12-20 move_ai: Will there be 11 earthquakes of 5.5 or above magnitude worldwide? -> No at 0.482 ($5.00)
 - 2026-12-19 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 25, 2026? -> No at 0.831 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-20 coin_flip: Colchester United FC vs. Fleetwood Town FC: O/U 2.5 -> Over at 0.512 ($5.00)
-- 2026-12-20 low_temp_favourite: Will the lowest temperature in New York City be between 42°F and 43°F on December 21? -> Yes at 0.402 ($5.00)
-- 2026-12-19 move_ai_clean: XRP Up or Down on December 20? -> Up at 0.312 ($5.00)
-- 2026-12-19 move_ai: XRP Up or Down on December 20? -> Up at 0.312 ($5.00)
+- 2026-12-20 coin_flip: Will Colchester United FC vs. Fleetwood Town FC end in a draw? -> No at 0.730 ($5.00)
+- 2026-12-20 low_temp_favourite: Will the lowest temperature in Los Angeles be between 52°F and 53°F on December 21? -> Yes at 0.567 ($5.00)
+- 2026-12-20 move_ai_clean: Will Bitcoin reach $48,000 December 14-20? -> Yes at 0.332 ($5.00)
+- 2026-12-20 move_ai: Will Bitcoin reach $48,000 December 14-20? -> Yes at 0.332 ($5.00)
 - 2026-12-19 nothing_happens_week: Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'? -> No at 0.692 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 4 checks, $0.39 of OpenAI credit (limit $1.00 a day). Since the start: 273 checks ($26.49 spent in all); on 160 the AI beat the price by 5c or more and 156 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 70 of the 273 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 5 checks, $0.51 of OpenAI credit (limit $1.00 a day). Since the start: 274 checks ($26.61 spent in all); on 161 the AI beat the price by 5c or more and 157 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 70 of the 274 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 240 with a result: AI error 0.234, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 83.
 - Checks where it saw no betting odds, 176 with a result: AI error 0.223, market price 0.188 (lower is better; always saying 50% scores 0.250); the AI was closer on 60.
-33 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+34 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 31 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
