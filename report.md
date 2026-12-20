@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-20 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-20 08:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-20 07:27 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11266 | 5609/11266 | -3.1% | -$1724.96 | 45 | 288 | yardstick |
+| 8 | coin_flip | 11272 | 5611/11272 | -3.1% | -$1735.45 | 45 | 290 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | move_ai_clean | move_ai | nothing_happens_week | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-20 | -$0.07 |  |  |  |  |  | +$33.10 |
+| 2026-12-20 | -$0.07 |  |  |  |  |  | +$22.61 |
 | 2026-12-19 | +$18.49 | -$15.00 | -$15.00 | +$1.05 |  |  | -$177.77 |
 | 2026-12-18 | -$5.37 | -$15.00 | -$20.00 | +$1.01 |  |  | -$13.29 |
 | 2026-12-17 |  | -$5.43 | -$10.43 | -$0.01 |  |  | +$127.31 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-19 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 25, 2026? -> No at 0.831 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-20 coin_flip: Suns vs. Grizzlies: O/U 226.5 -> Under at 0.632 ($5.00)
+- 2026-12-20 coin_flip: Portland Pilots vs. New Mexico Lobos (W) -> Portland Pilots at 0.723 ($5.00)
 - 2026-12-19 low_temp_favourite: Will the lowest temperature in London be 5°C on December 21? -> Yes at 0.462 ($5.00)
 - 2026-12-19 move_ai_clean: XRP Up or Down on December 20? -> Up at 0.312 ($5.00)
 - 2026-12-19 move_ai: XRP Up or Down on December 20? -> Up at 0.312 ($5.00)
@@ -80,7 +80,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | 7 | follow_move_big | 596 | 380/596 | -8.7% | -$258.58 | 26 | 1 | FAIL |
 | 8 | follow_move_2 | 762 | 439/762 | -10.3% | -$393.77 | 28 | 5 | FAIL |
 | 9 | sports_underdog | 4488 | 1083/4488 | -11.0% | -$2455.90 | 31 | 0 | FAIL |
-| 10 | nothing_happens | 51 | 34/51 | -13.1% | -$33.46 | 14 | 2 | FAIL |
+| 10 | nothing_happens | 52 | 35/52 | -12.5% | -$32.40 | 15 | 1 | FAIL |
 | 11 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 12 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
 | 13 | follow_move_cheap | 464 | 130/464 | -23.5% | -$545.54 | 26 | 3 | FAIL |
