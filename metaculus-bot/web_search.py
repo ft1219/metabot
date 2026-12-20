@@ -1,13 +1,14 @@
 """
-ChatGPT web search: a second news source next to AskNews, paid from the
-owner's free OpenAI credit (OPENAI_API_KEY) instead of the paid AskNews
-wallet. The WEB_SEARCH_MODEL variable picks the model (GPT-6 Sol by
-default), or switches it off with "none".
+ChatGPT web search: the bot's news source, paid from the owner's free OpenAI
+credit (OPENAI_API_KEY) instead of the paid AskNews wallet. The
+WEB_SEARCH_MODEL variable picks the model (GPT-6 Sol by default), or
+switches it off with "none".
 
 For each question the model searches the web and writes a short rundown of
 the latest news with dates and sources, and where things stand against the
-resolution criteria, without a forecast. It runs at the same time as the
-AskNews search (main.FallTemplateBot2026.run_research), and the two are put
+resolution criteria, without a forecast. AskNews runs only as its backup,
+for a question it brought no news for; with ASKNEWS_BACKUP_ONLY=false both
+run at the same time (main.FallTemplateBot2026.run_research) and are put
 together under their own headings. It is short on purpose: the research goes
 into each of a question's five forecast prompts, and on Claude Fable 5.2
 every thousand words there cost about 4 cents a question.
@@ -62,7 +63,9 @@ logger = logging.getLogger(__name__)
 
 # The whole call, searches included. A rundown usually takes well under a
 # minute; this caps a slow one so a question's research is never held up for
-# long, since the AskNews search alongside it takes about 15-30 s.
+# long. AskNews, the backup, starts only after a search gives up, so a
+# question whose search times out takes this plus its AskNews search (about
+# 15-30 s, one question at a time).
 WEB_SEARCH_TIMEOUT_SECONDS = 150
 # "low" keeps the thinking (paid as output tokens) short; the searching
 # itself is what finds the news. Not "minimal", which OpenAI's models do not
@@ -105,6 +108,12 @@ _FOOTNOTE = re.compile(r"^\s*\[\^?([^\]\s]{1,20})\]:?\s")
 # Footnote markers in the text, "[2]", "[^2]", "[1, 2]" or "[1][2]", but not
 # the text of a link, "[reuters.com](https://...)".
 _MARKER = re.compile(r"\[\^?([^\[\]\n]{1,30})\](?!\()")
+
+
+# WebSearchResult.skipped when the run's spending or call limit was reached.
+# The forecasts stop at the same limit, so the question waits for the next
+# run and no backup is asked.
+RUN_BUDGET_USED_UP = "run budget used up"
 
 
 @dataclass
@@ -373,9 +382,11 @@ class ChatGptWebSearch:
         # Questions it carried alone because the researcher (AskNews)
         # failed, by the researcher's error.
         self.covered_for: Counter = Counter()
-        # Questions the researcher (AskNews) was asked about as the backup,
-        # because this search brought no news (asknews_backup_only).
+        # Questions AskNews was asked about as the backup because this search
+        # brought no news (asknews_backup_only), and its failures there, by
+        # error.
         self.backup_runs = 0
+        self.backup_failed: Counter = Counter()
 
     def _openai(self):
         if self._client is None:
@@ -437,7 +448,7 @@ class ChatGptWebSearch:
             self.budget.check()
         except RunBudgetExceeded as e:
             logger.info(f"No ChatGPT web search for {question.page_url}: {e}")
-            return WebSearchResult(skipped="run budget used up", searched_on=today)
+            return WebSearchResult(skipped=RUN_BUDGET_USED_UP, searched_on=today)
         provider = provider_of(self.model)
         try:
             client = self._openai()
@@ -488,8 +499,24 @@ class ChatGptWebSearch:
             f"{tried} question(s), with {self.searches} search(es)."
         )
         if self.backup_runs:
-            line += f" AskNews, the backup, was asked for news on {self.backup_runs} question(s) it brought none for."
+            line += f" It brought none for {self.backup_runs} question(s), so AskNews was asked as the backup."
         return line
+
+    def backup_annotation(self) -> str | None:
+        """
+        One GitHub warning when AskNews failed as the backup. With AskNews
+        only a backup this is the one sign that its keys or wallet stopped
+        working: it is not asked while the web search brings news.
+        """
+        failed = sum(self.backup_failed.values())
+        if not failed:
+            return None
+        causes = ", ".join(f"{why} x{n}" for why, n in self.backup_failed.most_common())
+        return (
+            f"::warning title=AskNews backup failed::AskNews failed on {failed} of the {self.backup_runs} question(s) "
+            f"ChatGPT web search brought no news for ({causes}). Check the AskNews keys and balance (Actions > "
+            "Check my keys)."
+        )
 
     def covered_annotation(self) -> str | None:
         """One GitHub warning when AskNews failed and this search carried questions alone."""

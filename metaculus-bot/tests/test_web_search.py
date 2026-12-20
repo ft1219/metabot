@@ -22,7 +22,7 @@ import main
 import openai_credit
 import web_search
 from bot_config import load_settings
-from budget import RunBudget
+from budget import RunBudget, RunBudgetExceeded
 from web_search import ChatGptWebSearch
 
 TODAY = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -893,10 +893,11 @@ def test_backup_only_asks_asknews_when_the_search_fails(asknews, capsys):
     (line,) = [line for line in capsys.readouterr().out.splitlines() if line.startswith("::")]
     assert line.endswith(": timed out. Forecast with AskNews news only.")
     assert search.backup_runs == 1
-    assert search.summary().endswith("AskNews, the backup, was asked for news on 1 question(s) it brought none for.")
+    assert search.summary().endswith("It brought none for 1 question(s), so AskNews was asked as the backup.")
+    assert search.backup_annotation() is None
 
 
-def test_backup_only_asks_asknews_when_the_search_found_only_metaculus(asknews, capsys):
+def test_backup_only_asks_asknews_when_the_answer_drew_on_metaculus(asknews, capsys):
     search, _, _ = _search(answer(actions=[_action("open_page", url="https://www.metaculus.com/questions/2000/")]))
     assert _research(_bot(search, backup_only=True)) == ASKNEWS
     assert len(asknews.queries) == 1 and search.backup_runs == 1
@@ -917,6 +918,39 @@ def test_backup_only_fails_the_question_when_both_sources_fail(asknews, capsys):
     with pytest.raises(RuntimeError, match="AskNews failed .*and ChatGPT web search failed"):
         _research(_bot(search, backup_only=True))
     assert "this question is not forecast this run" in capsys.readouterr().out
+    # AskNews is asked only as the backup, so its failing there is the one
+    # warning that its keys or wallet stopped working.
+    note = search.backup_annotation()
+    assert note.startswith("::warning title=AskNews backup failed::AskNews failed on 1 of the 1 question(s)")
+    assert "ValueError x1" in note and "Check the AskNews keys and balance" in note
+
+
+def test_backup_only_asks_no_backup_when_the_run_budget_is_used_up(asknews, capsys):
+    run_budget = RunBudget(1.0, 100)
+    run_budget.spent_usd = 1.0
+    search, client, _ = _search(run_budget=run_budget)
+    # The forecasts stop at the same limit, so the question waits for the
+    # next run; paying AskNews for it now would be wasted.
+    assert _research(_bot(search, backup_only=True)) == ""
+    assert asknews.queries == [] and client.calls == [] and search.backup_runs == 0
+    assert "::" not in capsys.readouterr().out
+    with pytest.raises(RunBudgetExceeded):
+        run_budget.check()
+
+
+def test_backup_only_leaves_another_researcher_beside_the_web_search(asknews, monkeypatch):
+    asked = []
+
+    async def other_researcher(self, question, researcher):
+        asked.append(researcher)
+        return "Other news."
+
+    monkeypatch.setattr(main.FallTemplateBot2026, "_run_researcher", other_researcher)
+    search, _, _ = _search()
+    research = _research(_bot(search, researcher="openrouter/perplexity/sonar", backup_only=True))
+    assert asked == ["openrouter/perplexity/sonar"]
+    assert research.startswith("## News from openrouter/perplexity/sonar\nOther news.\n\n## News from ChatGPT web search")
+    assert search.backup_runs == 0
 
 
 def test_backup_only_without_web_search_is_asknews_as_before(asknews):
@@ -928,6 +962,11 @@ def test_backup_only_with_no_researcher_is_chatgpt_alone_as_before(asknews):
     search, _, _ = _search()
     assert _research(_bot(search, researcher="no_research", backup_only=True)) == WEB_PART
     assert asknews.queries == [] and search.backup_runs == 0
+    # With no researcher there is no backup: a failed search fails the question.
+    failing, _, _ = _search(timed_out())
+    with pytest.raises(RuntimeError, match="ChatGPT web search failed \\(timed out\\) and no other researcher"):
+        _research(_bot(failing, researcher="no_research", backup_only=True))
+    assert asknews.queries == [] and failing.backup_runs == 0 and "AskNews" not in failing.summary()
 
 
 def test_backup_only_searches_still_run_alongside_each_other(asknews):
@@ -963,6 +1002,7 @@ def test_annotation_titles_have_no_comma_or_colon():
     failed = _run(search)
     covered, _, _ = _search()
     covered.covered_for["ValueError"] += 2
+    covered.backup_runs, covered.backup_failed["ValueError"] = 2, 1
     stopped_search, _, _ = _search(quota_used_up())
     stopped = _run(stopped_search)
     status = openai_credit.parser_status()
@@ -973,6 +1013,7 @@ def test_annotation_titles_have_no_comma_or_colon():
     down.done_instead += 1
     notes = [
         covered.covered_annotation(),
+        covered.backup_annotation(),
         web_search.failure_annotation("u", failed, search.status, "x"),
         web_search.failure_annotation("u", stopped, stopped_search.status, "x"),
         status.annotation(),

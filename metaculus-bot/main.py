@@ -14,7 +14,7 @@ import claude_month
 from budget import BudgetedLlm, RunBudget
 from claude_api import ClaudeApiLlm, ClaudeApiStatus
 from openai_credit import OpenAiParserLlm, OpenAiStatus, parser_status
-from web_search import ChatGptWebSearch, WebSearchResult, failure_annotation
+from web_search import RUN_BUDGET_USED_UP, ChatGptWebSearch, WebSearchResult, failure_annotation
 from bot_config import (
     BotSettings,
     apply_monthly_claude_limit,
@@ -152,11 +152,12 @@ class FallTemplateBot2026(ForecastBot):
     )
     _concurrency_limiter = asyncio.Semaphore(_max_concurrent_questions)
     _structure_output_validation_samples = 2
-    # ChatGPT web search, the second news source (make_bot sets it when
+    # ChatGPT web search, the main news source (make_bot sets it when
     # OPENAI_API_KEY is saved); None leaves the researcher alone.
     web_search: ChatGptWebSearch | None = None
-    # With web search on: the researcher runs only for a question the web
-    # search brought no news for (make_bot sets it from the settings).
+    # With web search on and AskNews the researcher: AskNews runs only for a
+    # question the web search brought no news for (make_bot sets it from the
+    # settings).
     asknews_backup_only: bool = False
 
     ##################################### RESEARCH #####################################
@@ -164,9 +165,12 @@ class FallTemplateBot2026(ForecastBot):
     async def run_research(self, question: MetaculusQuestion) -> str:
         """
         The researcher's news (AskNews) and ChatGPT web search's, put
-        together. With asknews_backup_only, the web search goes first and the
-        researcher runs only when it brought no news (it failed, was stopped
-        for the run, or found only Metaculus pages); otherwise both are
+        together. With asknews_backup_only and AskNews the researcher, the
+        web search goes first and AskNews runs only when it brought no news:
+        it failed, was stopped for the run, or its answer was set aside for
+        drawing on Metaculus. A search skipped because the run's spending or
+        call limit was reached gets no backup: the forecasts stop at the same
+        limit and the question waits for the next run. Otherwise both are
         fetched at the same time. The web search runs outside the limiter
         that makes AskNews searches wait their turn, so web searches never
         queue behind each other or behind AskNews; the web search's timeout
@@ -176,12 +180,14 @@ class FallTemplateBot2026(ForecastBot):
         """
         researcher = self.get_llm("researcher")
         web_search = self.web_search
-        if web_search and self.asknews_backup_only and not _no_researcher(researcher):
+        if web_search and self.asknews_backup_only and self._researcher_name(researcher) == "AskNews":
             searched = await web_search.search(question)
             found, failure = None, None
-            if not searched.text:
+            if not searched.text and searched.skipped != RUN_BUDGET_USED_UP:
                 found, failure = await self._research_with_researcher(question, researcher)
                 web_search.backup_runs += 1
+                if failure is not None:
+                    web_search.backup_failed[type(failure).__name__] += 1
         else:
             (found, failure), searched = await asyncio.gather(
                 self._research_with_researcher(question, researcher),
@@ -1320,9 +1326,14 @@ if __name__ == "__main__":
         print(claude_api_note)
     if web_search:
         print(f"🔎  {web_search.summary()}")
-    # Parses redone on OpenRouter, and questions ChatGPT web search carried
-    # alone because AskNews failed, show as warnings on the run's page.
-    for note in (parser_on_openai.annotation(), web_search.covered_annotation() if web_search else None):
+    # Parses redone on OpenRouter, questions ChatGPT web search carried alone
+    # because AskNews failed, and AskNews failing as the backup show as
+    # warnings on the run's page.
+    for note in (
+        parser_on_openai.annotation(),
+        web_search.covered_annotation() if web_search else None,
+        web_search.backup_annotation() if web_search else None,
+    ):
         if note:
             print(note)
     if budget.calls_without_cost:

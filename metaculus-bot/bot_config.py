@@ -111,13 +111,14 @@ DEFAULT_RESEARCHER = "asknews/news-summaries"
 # variable picks another OpenAI model, or "none" to switch it off.
 OPENAI_WEB_SEARCH_MODEL = "openai/gpt-6-sol"
 WEB_SEARCH_OFF_VALUES = {"none", "off", "no", "false", "0"}
-# With ChatGPT web search on, the researcher (AskNews, paid from its wallet)
-# runs only for a question the web search brought no news for. The news test
-# (branch news-test) re-forecast 93 resolved questions in December 2026 with
-# both sources, AskNews only and ChatGPT only: neither single source scored
-# clearly worse than both together, and by the rule set before the results
-# the free one is used. The ASKNEWS_BACKUP_ONLY variable set to false puts
-# AskNews back on every question.
+# With ChatGPT web search on, AskNews (paid from its wallet) runs only for a
+# question the web search brought no news for. The news test (branch
+# news-test, verdict on 20 Dec 2026 over 93 resolved questions) re-forecast
+# each question with both sources, AskNews only and ChatGPT only: neither
+# single source scored clearly worse than both together, and by the rule set
+# before the results the free one is used. The ASKNEWS_BACKUP_ONLY variable
+# set to false puts AskNews back on every question. Another RESEARCHER is
+# not affected: it runs next to the web search as before.
 DEFAULT_ASKNEWS_BACKUP_ONLY = True
 
 # Template default is 5 forecasts per question, averaged. Kept as-is.
@@ -169,7 +170,7 @@ class BotSettings:
     parser_fallback_model: str | None = None
     # The OpenAI model that runs ChatGPT web search; None when it is off.
     web_search_model: str | None = None
-    # The researcher runs only when ChatGPT web search brings no news.
+    # AskNews runs only when ChatGPT web search brings no news.
     asknews_backup_only: bool = DEFAULT_ASKNEWS_BACKUP_ONLY
 
 
