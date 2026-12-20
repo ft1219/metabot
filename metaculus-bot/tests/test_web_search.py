@@ -703,8 +703,9 @@ def asknews(monkeypatch):
     return FakeAskNews
 
 
-def _bot(search, researcher=None):
-    settings = load_settings({"OPENAI_API_KEY": "sk-test"})
+def _bot(search, researcher=None, backup_only=False):
+    # backup_only=False: AskNews on every question, next to the web search.
+    settings = load_settings({"OPENAI_API_KEY": "sk-test", "ASKNEWS_BACKUP_ONLY": str(backup_only)})
     bot = main.make_bot(settings, search.budget if search else RunBudget(10.0, 100), publish=False, web_search=search)
     if researcher:
         bot._llms["researcher"] = researcher
@@ -858,6 +859,97 @@ def test_metaculus_answer_leaves_asknews_alone(asknews, capsys):
     assert _research(_bot(search)) == ASKNEWS
     (line,) = [line for line in capsys.readouterr().out.splitlines() if line.startswith("::")]
     assert "opened a Metaculus page, so its answer was not used. Forecast with AskNews news only." in line
+
+
+# ---- AskNews only as the backup (the default since the news test) ----
+
+
+WEB_PART = f"## News from ChatGPT web search (searched {TODAY} UTC)\n{NEWS.replace('?utm_source=openai', '')}"
+
+
+def test_backup_only_is_the_default_and_the_bot_takes_it():
+    assert load_settings({}).asknews_backup_only is True
+    assert load_settings({"ASKNEWS_BACKUP_ONLY": "false"}).asknews_backup_only is False
+    search, _, _ = _search()
+    settings = load_settings({"OPENAI_API_KEY": "sk-test"})
+    assert main.make_bot(settings, search.budget, publish=False, web_search=search).asknews_backup_only is True
+
+
+def test_backup_only_leaves_asknews_out_when_chatgpt_finds_news(asknews, capsys):
+    search, client, _ = _search()
+    research = _research(_bot(search, backup_only=True))
+    assert research == WEB_PART
+    assert asknews.queries == [] and len(client.calls) == 1
+    assert "::" not in capsys.readouterr().out
+    assert search.backup_runs == 0 and "AskNews" not in search.summary()
+    assert search.covered_annotation() is None
+
+
+def test_backup_only_asks_asknews_when_the_search_fails(asknews, capsys):
+    search, _, _ = _search(timed_out())
+    research = _research(_bot(search, backup_only=True))
+    assert research == ASKNEWS
+    assert asknews.queries == [("asknews/news-summaries", _question().question_text)]
+    (line,) = [line for line in capsys.readouterr().out.splitlines() if line.startswith("::")]
+    assert line.endswith(": timed out. Forecast with AskNews news only.")
+    assert search.backup_runs == 1
+    assert search.summary().endswith("AskNews, the backup, was asked for news on 1 question(s) it brought none for.")
+
+
+def test_backup_only_asks_asknews_when_the_search_found_only_metaculus(asknews, capsys):
+    search, _, _ = _search(answer(actions=[_action("open_page", url="https://www.metaculus.com/questions/2000/")]))
+    assert _research(_bot(search, backup_only=True)) == ASKNEWS
+    assert len(asknews.queries) == 1 and search.backup_runs == 1
+
+
+def test_backup_only_asks_asknews_after_web_search_stopped_for_the_run(asknews):
+    search, _, _ = _search(quota_used_up())
+    _run(search)
+    bot = _bot(search, backup_only=True)
+    assert _research(bot, _question(0)) == ASKNEWS
+    assert _research(bot, _question(1)) == ASKNEWS
+    assert len(asknews.queries) == 2 and search.backup_runs == 2
+
+
+def test_backup_only_fails_the_question_when_both_sources_fail(asknews, capsys):
+    asknews.reply = ValueError("AskNews down")
+    search, _, _ = _search(timed_out())
+    with pytest.raises(RuntimeError, match="AskNews failed .*and ChatGPT web search failed"):
+        _research(_bot(search, backup_only=True))
+    assert "this question is not forecast this run" in capsys.readouterr().out
+
+
+def test_backup_only_without_web_search_is_asknews_as_before(asknews):
+    assert _research(_bot(None, backup_only=True)) == ASKNEWS
+    assert len(asknews.queries) == 1
+
+
+def test_backup_only_with_no_researcher_is_chatgpt_alone_as_before(asknews):
+    search, _, _ = _search()
+    assert _research(_bot(search, researcher="no_research", backup_only=True)) == WEB_PART
+    assert asknews.queries == [] and search.backup_runs == 0
+
+
+def test_backup_only_searches_still_run_alongside_each_other(asknews):
+    started = []
+    both_started = asyncio.Event()
+
+    async def web(**kwargs):
+        started.append(kwargs["input"])
+        if len(started) == 2:
+            both_started.set()
+        await asyncio.wait_for(both_started.wait(), 2)
+        return answer()
+
+    search, _, _ = _search(web)
+    bot = _bot(search, backup_only=True)
+
+    async def two_questions():
+        return await asyncio.gather(bot.run_research(_question(0)), bot.run_research(_question(1)))
+
+    results = asyncio.run(two_questions())
+    assert all(r.startswith("## News from ChatGPT web search") for r in results)
+    assert asknews.queries == []
 
 
 def _title(note):

@@ -155,26 +155,38 @@ class FallTemplateBot2026(ForecastBot):
     # ChatGPT web search, the second news source (make_bot sets it when
     # OPENAI_API_KEY is saved); None leaves the researcher alone.
     web_search: ChatGptWebSearch | None = None
+    # With web search on: the researcher runs only for a question the web
+    # search brought no news for (make_bot sets it from the settings).
+    asknews_backup_only: bool = False
 
     ##################################### RESEARCH #####################################
 
     async def run_research(self, question: MetaculusQuestion) -> str:
         """
-        The researcher's news (AskNews) and ChatGPT web search's, fetched at
-        the same time and put together. The web search runs outside the
-        limiter that makes AskNews searches wait their turn, so web searches
-        never queue behind each other or behind AskNews; a question's research
-        takes as long as the slower of the two (the web search's timeout caps
-        it). A question goes ahead with whichever source
+        The researcher's news (AskNews) and ChatGPT web search's, put
+        together. With asknews_backup_only, the web search goes first and the
+        researcher runs only when it brought no news (it failed, was stopped
+        for the run, or found only Metaculus pages); otherwise both are
+        fetched at the same time. The web search runs outside the limiter
+        that makes AskNews searches wait their turn, so web searches never
+        queue behind each other or behind AskNews; the web search's timeout
+        caps how long it takes. A question goes ahead with whichever source
         answered, and fails only when no source did: a forecast made without
         any news scores badly, and the next run tries it again.
         """
         researcher = self.get_llm("researcher")
         web_search = self.web_search
-        (found, failure), searched = await asyncio.gather(
-            self._research_with_researcher(question, researcher),
-            web_search.search(question) if web_search else _no_web_search(),
-        )
+        if web_search and self.asknews_backup_only and not _no_researcher(researcher):
+            searched = await web_search.search(question)
+            found, failure = None, None
+            if not searched.text:
+                found, failure = await self._research_with_researcher(question, researcher)
+                web_search.backup_runs += 1
+        else:
+            (found, failure), searched = await asyncio.gather(
+                self._research_with_researcher(question, researcher),
+                web_search.search(question) if web_search else _no_web_search(),
+            )
         research = self._put_research_together(question, researcher, found, failure, searched)
         logger.info(f"Found Research for URL {question.page_url}:\n{research}")
         return research
@@ -920,6 +932,7 @@ def make_bot(
         llms=build_llms(settings, budget, forecast_model, claude_api, parser),
     )
     bot.web_search = web_search
+    bot.asknews_backup_only = settings.asknews_backup_only
     return bot
 
 

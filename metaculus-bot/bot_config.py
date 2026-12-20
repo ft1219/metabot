@@ -14,11 +14,11 @@ Cup use a cheaper one: GPT-6 Sol when an OPENAI_API_KEY is saved (the owner
 has free OpenAI credit), otherwise DeepSeek V3.2.
 
 The OpenAI key also moves two smaller jobs off paid services onto that free
-credit: a second news source next to AskNews (ChatGPT web search on GPT-6
-Sol, web_search.py) and the parser that turns each forecast's text into a
-number (GPT-6 Luna, with Gemini 3.8 Flash on OpenRouter redoing any parse
-OpenAI cannot make, openai_credit.py). Without the key: AskNews alone, and the
-parser on OpenRouter (Gemini 3.8 Flash).
+credit: the news (ChatGPT web search on GPT-6 Sol, web_search.py, with the
+paid AskNews only as its backup) and the parser that turns each forecast's
+text into a number (GPT-6 Luna, with Gemini 3.8 Flash on OpenRouter redoing
+any parse OpenAI cannot make, openai_credit.py). Without the key: AskNews
+alone, and the parser on OpenRouter (Gemini 3.8 Flash).
 """
 from __future__ import annotations
 
@@ -111,6 +111,14 @@ DEFAULT_RESEARCHER = "asknews/news-summaries"
 # variable picks another OpenAI model, or "none" to switch it off.
 OPENAI_WEB_SEARCH_MODEL = "openai/gpt-6-sol"
 WEB_SEARCH_OFF_VALUES = {"none", "off", "no", "false", "0"}
+# With ChatGPT web search on, the researcher (AskNews, paid from its wallet)
+# runs only for a question the web search brought no news for. The news test
+# (branch news-test) re-forecast 93 resolved questions in December 2026 with
+# both sources, AskNews only and ChatGPT only: neither single source scored
+# clearly worse than both together, and by the rule set before the results
+# the free one is used. The ASKNEWS_BACKUP_ONLY variable set to false puts
+# AskNews back on every question.
+DEFAULT_ASKNEWS_BACKUP_ONLY = True
 
 # Template default is 5 forecasts per question, averaged. Kept as-is.
 DEFAULT_PREDICTIONS_PER_QUESTION = 5
@@ -161,6 +169,8 @@ class BotSettings:
     parser_fallback_model: str | None = None
     # The OpenAI model that runs ChatGPT web search; None when it is off.
     web_search_model: str | None = None
+    # The researcher runs only when ChatGPT web search brings no news.
+    asknews_backup_only: bool = DEFAULT_ASKNEWS_BACKUP_ONLY
 
 
 def _text(env: Mapping[str, str], name: str, default: str) -> str:
@@ -302,6 +312,7 @@ def load_settings(env: Mapping[str, str] | None = None) -> BotSettings:
         claude_credit_reset_day=_reset_day(env),
         parser_fallback_model=parser_fallback(parser_model),
         web_search_model=_web_search_model(env, has_openai_key),
+        asknews_backup_only=_bool(env, "ASKNEWS_BACKUP_ONLY", DEFAULT_ASKNEWS_BACKUP_ONLY),
     )
 
 

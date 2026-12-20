@@ -373,6 +373,9 @@ class ChatGptWebSearch:
         # Questions it carried alone because the researcher (AskNews)
         # failed, by the researcher's error.
         self.covered_for: Counter = Counter()
+        # Questions the researcher (AskNews) was asked about as the backup,
+        # because this search brought no news (asknews_backup_only).
+        self.backup_runs = 0
 
     def _openai(self):
         if self._client is None:
@@ -480,10 +483,13 @@ class ChatGptWebSearch:
     def summary(self) -> str:
         """A plain line for the end of the run."""
         tried = self.status.answered + self.status.done_instead
-        return (
+        line = (
             f"ChatGPT web search ({self.model.split('/', 1)[-1]}) added news to {self.status.answered} of "
             f"{tried} question(s), with {self.searches} search(es)."
         )
+        if self.backup_runs:
+            line += f" AskNews, the backup, was asked for news on {self.backup_runs} question(s) it brought none for."
+        return line
 
     def covered_annotation(self) -> str | None:
         """One GitHub warning when AskNews failed and this search carried questions alone."""
