@@ -6,10 +6,10 @@
    "market_error": 0.1887,
    "n": 246
   },
-  "answered": 281,
-  "bought": 160,
-  "checks": 281,
-  "checks_today": 4,
+  "answered": 282,
+  "bought": 161,
+  "checks": 282,
+  "checks_today": 5,
   "clean": {
    "ai_closer": 60,
    "ai_error": 0.2222,
@@ -18,11 +18,11 @@
   },
   "failed": 0,
   "left_out": 3,
-  "rule_said_buy": 164,
-  "saw_odds": 71,
-  "spent": 27.2,
-  "spent_today": 0.3,
-  "waiting": 35,
+  "rule_said_buy": 165,
+  "saw_odds": 72,
+  "spent": 27.32,
+  "spent_today": 0.42,
+  "waiting": 36,
   "wrong_question": 0
  },
  "runs_24h": 36,
@@ -35,14 +35,14 @@
    "days_running": 46.3,
    "open": 209,
    "open_cost": 1040.17,
-   "p_luck": 0.9988089363715822,
-   "pnl": -1877.41,
-   "roi": -0.03257452680483131,
-   "settled": 11633,
-   "staked": 57634.36,
-   "trades": 11842,
+   "p_luck": 0.9986426235384055,
+   "pnl": -1853.11,
+   "roi": -0.03213060276523825,
+   "settled": 11641,
+   "staked": 57674.36,
+   "trades": 11850,
    "verdict": "yardstick",
-   "wins": 5786
+   "wins": 5792
   },
   "crypto_model": {
    "active": false,
@@ -225,14 +225,14 @@
    "break_even_rate": 0.3641,
    "days": 31,
    "days_running": 32.3,
-   "open": 22,
-   "open_cost": 110.0,
+   "open": 23,
+   "open_cost": 115.0,
    "p_luck": 0.9593159511346908,
    "pnl": -47.19,
    "roi": -0.06941526072076362,
    "settled": 138,
    "staked": 679.78,
-   "trades": 160,
+   "trades": 161,
    "verdict": "too early",
    "wins": 41
   },
@@ -381,6 +381,6 @@
    "wins": 858
   }
  },
- "updated": 1797838046,
+ "updated": 1797840449,
  "waiting_on_polymarket": 30
 }
