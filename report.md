@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-21 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-21 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 36 | 20/36 | +9.4% | +$16.98 | 4 | 18 | too early |
-| 2 | nothing_happens_week | 46 | 34/46 | -6.1% | -$14.13 | 11 | 24 | FAIL |
-| 3 | move_ai | 141 | 41/141 | -9.0% | -$62.19 | 32 | 20 | too early |
-| 4 | move_ai_clean | 103 | 27/103 | -10.3% | -$52.34 | 31 | 14 | too early |
+| 1 | low_temp_favourite | 37 | 21/37 | +12.4% | +$23.03 | 4 | 17 | too early |
+| 2 | nothing_happens_week | 46 | 34/46 | -6.1% | -$14.13 | 11 | 25 | FAIL |
+| 3 | move_ai | 141 | 41/141 | -9.0% | -$62.19 | 32 | 21 | too early |
+| 4 | move_ai_clean | 103 | 27/103 | -10.3% | -$52.34 | 31 | 15 | too early |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11726 | 5836/11726 | -3.2% | -$1849.47 | 46 | 219 | yardstick |
+| 8 | coin_flip | 11740 | 5841/11740 | -3.2% | -$1873.01 | 46 | 213 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai | move_ai_clean | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-21 | +$3.56 |  | -$15.00 | -$15.00 |  |  | +$42.26 |
+| 2026-12-21 | +$9.61 |  | -$15.00 | -$15.00 |  |  | +$18.73 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
 | 2026-12-18 | -$5.37 | +$1.01 | -$20.00 | -$15.00 |  |  | -$13.29 |
@@ -46,24 +46,24 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-21 low_temp_favourite: Will the lowest temperature in Warsaw be 5°C on December 22? -> Yes at 0.532 ($5.00)
+- 2026-12-21 nothing_happens_week: Will "Mr. Irrelevant" score at least 85 on the Rotten Tomatoes Tomatometer? -> No at 0.891 ($5.00)
+- 2026-12-21 move_ai: Will Mexico’s November unemployment rate be less than or equal to 2.8%? -> No at 0.452 ($5.00)
+- 2026-12-21 move_ai_clean: Will Mexico’s November unemployment rate be less than or equal to 2.8%? -> No at 0.452 ($5.00)
+- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
+- 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
+- 2026-12-21 coin_flip: BNB Up or Down - December 22, 8:55AM-9:00AM ET -> Up at 0.512 ($5.00)
+- 2026-12-21 low_temp_favourite: Will the lowest temperature in Los Angeles be between 50°F and 51°F on December 22? -> Yes at 0.557 ($5.00)
 - 2026-12-21 nothing_happens_week: Will "The Angry Birds Movie 3" score at least 55 on the Rotten Tomatoes Tomatometer? -> No at 0.861 ($5.00)
 - 2026-12-21 move_ai: Will 1550+ ships transit the Malacca Strait week of December 21? -> Yes at 0.522 ($5.00)
 - 2026-12-21 move_ai_clean: Meta (META) Up or Down on December 21? -> Down at 0.146 ($5.00)
-- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
-- 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-21 coin_flip: Bitcoin Up or Down - December 21, 8:00PM-12:00AM ET -> Up at 0.512 ($5.00)
-- 2026-12-21 low_temp_favourite: Will the lowest temperature in Los Angeles be between 50°F and 51°F on December 22? -> Yes at 0.557 ($5.00)
-- 2026-12-21 nothing_happens_week: Will "Jumanji: Open World" score at least 65 on the Rotten Tomatoes Tomatometer? -> No at 0.881 ($5.00)
-- 2026-12-21 move_ai: Meta (META) Up or Down on December 21? -> Down at 0.146 ($5.00)
-- 2026-12-20 move_ai_clean: Will the price of Ethereum be between $1,500 and $1,600 on December 26? -> No at 0.692 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 7 checks, $0.57 of OpenAI credit (limit $1.00 a day). Since the start: 284 checks ($27.47 spent in all); on 165 the AI beat the price by 5c or more and 161 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 72 of the 284 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 8 checks, $0.69 of OpenAI credit (limit $1.00 a day). Since the start: 285 checks ($27.58 spent in all); on 166 the AI beat the price by 5c or more and 162 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 72 of the 285 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 249 with a result: AI error 0.235, market price 0.188 (lower is better; always saying 50% scores 0.250); the AI was closer on 83.
 - Checks where it saw no betting odds, 185 with a result: AI error 0.226, market price 0.183 (lower is better; always saying 50% scores 0.250); the AI was closer on 60.
-35 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+36 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
