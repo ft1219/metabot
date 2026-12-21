@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-21 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-21 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | low_temp_favourite | 31 | 17/31 | +10.1% | +$15.61 | 4 | 18 | too early |
-| 2 | nothing_happens_week | 46 | 34/46 | -6.1% | -$14.13 | 11 | 14 | FAIL |
+| 2 | nothing_happens_week | 46 | 34/46 | -6.1% | -$14.13 | 11 | 19 | FAIL |
 | 3 | move_ai | 138 | 41/138 | -6.9% | -$47.19 | 31 | 22 | too early |
 | 4 | move_ai_clean | 100 | 27/100 | -7.6% | -$37.34 | 30 | 17 | too early |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11606 | 5772/11606 | -3.3% | -$1877.68 | 46 | 204 | yardstick |
+| 8 | coin_flip | 11611 | 5773/11611 | -3.3% | -$1892.93 | 46 | 207 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai | move_ai_clean | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-21 | +$2.18 |  |  |  |  |  | +$14.05 |
+| 2026-12-21 | +$2.18 |  |  |  |  |  | -$1.19 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
 | 2026-12-18 | -$5.37 | +$1.01 | -$20.00 | -$15.00 |  |  | -$13.29 |
@@ -46,14 +46,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-21 low_temp_favourite: Will the lowest temperature in Paris be 5°C on December 22? -> Yes at 0.402 ($5.00)
-- 2026-12-19 nothing_happens_week: Will Trump's approval rating be at least 38.0 on December 25, 2026? -> No at 0.831 ($5.00)
+- 2026-12-21 nothing_happens_week: Will 205+ ships transit the Panama Canal week of December 21? -> No at 0.901 ($5.00)
 - 2026-12-21 move_ai: Meta (META) Up or Down on December 21? -> Down at 0.146 ($5.00)
 - 2026-12-21 move_ai_clean: Meta (META) Up or Down on December 21? -> Down at 0.146 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-21 coin_flip: Solana Up or Down - December 21, 3:10AM-3:15AM ET -> Up at 0.512 ($5.00)
+- 2026-12-21 coin_flip: Grizzlies vs. Pelicans: O/U 224.5 -> Over at 0.602 ($5.00)
 - 2026-12-20 low_temp_favourite: Will the lowest temperature in Miami be between 70°F and 71°F on December 22? -> Yes at 0.472 ($5.00)
-- 2026-12-19 nothing_happens_week: Will Spotify's top song on Christmas 2026 be 'All I Want For Christmas Is You'? -> No at 0.692 ($5.00)
+- 2026-12-21 nothing_happens_week: Will 8+ ships transit the Strait of Hormuz on any day week of December 21? -> No at 0.642 ($5.00)
 - 2026-12-20 move_ai: Will Elon Musk post 65-89 tweets from December 19 to December 21, 2026? -> No at 0.352 ($5.00)
 - 2026-12-20 move_ai_clean: Will the price of Ethereum be between $1,500 and $1,600 on December 26? -> No at 0.692 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 30 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
