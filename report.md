@@ -1,26 +1,26 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-21 18:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-21 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | low_temp_favourite | 37 | 21/37 | +12.4% | +$23.03 | 4 | 17 | too early |
-| 2 | nothing_happens_week | 49 | 37/49 | -3.3% | -$8.18 | 12 | 23 | FAIL |
-| 3 | move_ai | 143 | 42/143 | -6.3% | -$44.64 | 32 | 19 | too early |
-| 4 | move_ai_clean | 105 | 28/105 | -6.7% | -$34.79 | 31 | 13 | too early |
+| 2 | nothing_happens_week | 49 | 37/49 | -3.3% | -$8.18 | 12 | 26 | FAIL |
+| 3 | move_ai_clean | 105 | 28/105 | -6.7% | -$34.79 | 31 | 13 | too early |
+| 4 | move_ai | 144 | 42/144 | -7.0% | -$49.64 | 32 | 18 | too early |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11762 | 5855/11762 | -3.2% | -$1846.43 | 46 | 215 | yardstick |
+| 8 | coin_flip | 11768 | 5858/11768 | -3.2% | -$1847.34 | 46 | 217 | yardstick |
 
 What each one does:
 
 - **low_temp_favourite**: Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
 - **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
-- **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
+- **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **kalshi_check**: NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a bigger US prediction market) and buy a team on Polymarket when it costs at least 3c less than Kalshi's price for the same team.
@@ -30,40 +30,40 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | low_temp_favourite | nothing_happens_week | move_ai | move_ai_clean | ladder_gap | price_gap | coin_flip |
+| Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-21 | +$9.61 | +$5.95 | +$2.55 | +$2.55 |  |  | +$45.31 |
+| 2026-12-21 | +$9.61 | +$5.95 | +$2.55 | -$2.45 |  |  | +$44.39 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
-| 2026-12-18 | -$5.37 | +$1.01 | -$20.00 | -$15.00 |  |  | -$13.29 |
-| 2026-12-17 |  | -$0.01 | -$10.43 | -$5.43 |  |  | +$127.31 |
-| 2026-12-16 |  | +$4.57 | -$9.85 | -$10.00 |  |  | -$153.82 |
-| 2026-12-15 |  | -$17.78 | +$19.54 | +$4.61 |  |  | -$103.38 |
+| 2026-12-18 | -$5.37 | +$1.01 | -$15.00 | -$20.00 |  |  | -$13.29 |
+| 2026-12-17 |  | -$0.01 | -$5.43 | -$10.43 |  |  | +$127.31 |
+| 2026-12-16 |  | +$4.57 | -$10.00 | -$9.85 |  |  | -$153.82 |
+| 2026-12-15 |  | -$17.78 | +$4.61 | +$19.54 |  |  | -$103.38 |
 | 2026-12-14 |  | -$3.76 | -$5.01 | -$5.01 | +$0.05 |  | +$147.28 |
 | 2026-12-13 |  | +$0.68 | +$17.54 | +$17.54 |  |  | -$107.35 |
-| 2026-12-12 |  | -$3.45 | -$19.61 | -$14.61 |  |  | -$42.75 |
+| 2026-12-12 |  | -$3.45 | -$14.61 | -$19.61 |  |  | -$42.75 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-21 low_temp_favourite: Will the lowest temperature in Warsaw be 5°C on December 22? -> Yes at 0.532 ($5.00)
-- 2026-12-21 nothing_happens_week: Will "Avengers: Doomsday" gross at least $150M on its 2nd weekend? -> No at 0.632 ($5.00)
-- 2026-12-21 move_ai: Will Mexico’s November unemployment rate be less than or equal to 2.8%? -> No at 0.452 ($5.00)
+- 2026-12-21 nothing_happens_week: Will "Werwulf" score at least 80 on the Rotten Tomatoes Tomatometer? -> No at 0.742 ($5.00)
 - 2026-12-21 move_ai_clean: Will Mexico’s November unemployment rate be less than or equal to 2.8%? -> No at 0.452 ($5.00)
+- 2026-12-21 move_ai: Will Mexico’s November unemployment rate be less than or equal to 2.8%? -> No at 0.452 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-21 coin_flip: XRP Up or Down - December 22, 4:30AM-4:45AM ET -> Down at 0.512 ($5.00)
+- 2026-12-21 coin_flip: Bitcoin Up or Down - December 22, 12:05AM-12:10AM ET -> Up at 0.522 ($5.00)
 - 2026-12-21 low_temp_favourite: Will the lowest temperature in Los Angeles be between 50°F and 51°F on December 22? -> Yes at 0.557 ($5.00)
-- 2026-12-21 nothing_happens_week: Will "Mr. Irrelevant" score at least 85 on the Rotten Tomatoes Tomatometer? -> No at 0.891 ($5.00)
-- 2026-12-21 move_ai: Will 1550+ ships transit the Malacca Strait week of December 21? -> Yes at 0.522 ($5.00)
+- 2026-12-21 nothing_happens_week: Will "Dune: Part Three" gross at least $55M on its 2nd weekend? -> No at 0.841 ($5.00)
 - 2026-12-21 move_ai_clean: Meta (META) Up or Down on December 21? -> Down at 0.146 ($5.00)
+- 2026-12-21 move_ai: Will 1550+ ships transit the Malacca Strait week of December 21? -> Yes at 0.522 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 8 checks, $0.69 of OpenAI credit (limit $1.00 a day). Since the start: 285 checks ($27.58 spent in all); on 166 the AI beat the price by 5c or more and 162 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 72 of the 285 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 254 with a result: AI error 0.237, market price 0.190 (lower is better; always saying 50% scores 0.250); the AI was closer on 86.
+- All checked markets, 255 with a result: AI error 0.237, market price 0.190 (lower is better; always saying 50% scores 0.250); the AI was closer on 86.
 - Checks where it saw no betting odds, 190 with a result: AI error 0.228, market price 0.187 (lower is better; always saying 50% scores 0.250); the AI was closer on 63.
-31 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+30 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
