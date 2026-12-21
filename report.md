@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-21 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-21 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 33 | 18/33 | +9.2% | +$15.18 | 4 | 18 | too early |
+| 1 | low_temp_favourite | 34 | 19/34 | +9.9% | +$16.83 | 4 | 18 | too early |
 | 2 | nothing_happens_week | 46 | 34/46 | -6.1% | -$14.13 | 11 | 21 | FAIL |
 | 3 | move_ai | 140 | 41/140 | -8.3% | -$57.19 | 32 | 21 | too early |
 | 4 | move_ai_clean | 102 | 27/102 | -9.4% | -$47.34 | 31 | 15 | too early |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11676 | 5811/11676 | -3.2% | -$1842.93 | 46 | 205 | yardstick |
+| 8 | coin_flip | 11683 | 5815/11683 | -3.2% | -$1836.83 | 46 | 206 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai | move_ai_clean | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-21 | +$1.75 |  | -$10.00 | -$10.00 |  |  | +$48.81 |
+| 2026-12-21 | +$3.40 |  | -$10.00 | -$10.00 |  |  | +$54.91 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
 | 2026-12-18 | -$5.37 | +$1.01 | -$20.00 | -$15.00 |  |  | -$13.29 |
@@ -45,14 +45,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-21 low_temp_favourite: Will the lowest temperature in Shanghai be 0°C on December 22? -> Yes at 0.432 ($5.00)
+- 2026-12-21 low_temp_favourite: Will the lowest temperature in Wellington be 13°C on December 22? -> Yes at 0.502 ($5.00)
 - 2026-12-21 nothing_happens_week: Will 195+ ships transit the Bab el-Mandeb Strait week of December 21? -> No at 0.692 ($5.00)
 - 2026-12-21 move_ai: Will 1550+ ships transit the Malacca Strait week of December 21? -> Yes at 0.522 ($5.00)
 - 2026-12-21 move_ai_clean: Meta (META) Up or Down on December 21? -> Down at 0.146 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-21 coin_flip: Spread: Miami Hurricanes (-45.5) -> USC Upstate Spartans at 0.661 ($5.00)
-- 2026-12-21 low_temp_favourite: Will the lowest temperature in Seoul (Incheon) be 0°C on December 22? -> Yes at 0.402 ($5.00)
+- 2026-12-21 coin_flip: Ethereum Up or Down - December 21, 7:35PM-7:40PM ET -> Down at 0.512 ($5.00)
+- 2026-12-21 low_temp_favourite: Will the lowest temperature in Shanghai be 0°C on December 22? -> Yes at 0.432 ($5.00)
 - 2026-12-21 nothing_happens_week: Will 1600+ ships transit the Malacca Strait week of December 21? -> No at 0.742 ($5.00)
 - 2026-12-21 move_ai: Meta (META) Up or Down on December 21? -> Down at 0.146 ($5.00)
 - 2026-12-20 move_ai_clean: Will the price of Ethereum be between $1,500 and $1,600 on December 26? -> No at 0.692 ($5.00)
