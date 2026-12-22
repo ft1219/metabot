@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-22 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-22 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 47 | 26/47 | +12.4% | +$29.20 | 5 | 17 | too early |
+| 1 | low_temp_favourite | 47 | 26/47 | +12.4% | +$29.20 | 5 | 24 | too early |
 | 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 18 | FAIL |
 | 3 | move_ai_clean | 113 | 29/113 | -9.9% | -$54.82 | 32 | 7 | too early |
-| 4 | move_ai | 156 | 44/156 | -10.1% | -$77.54 | 33 | 11 | FAIL |
+| 4 | move_ai | 156 | 44/156 | -10.1% | -$77.54 | 33 | 12 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12047 | 6001/12047 | -3.1% | -$1866.44 | 47 | 225 | yardstick |
+| 8 | coin_flip | 12053 | 6004/12053 | -3.1% | -$1867.18 | 47 | 227 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 | +$1.78 | -$4.98 | -$10.03 | -$17.91 |  |  | +$30.26 |
+| 2026-12-22 | +$1.78 | -$4.98 | -$10.03 | -$17.91 |  |  | +$29.53 |
 | 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
@@ -45,25 +45,25 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-22 low_temp_favourite: Will the lowest temperature in Wellington be 11°C on December 23? -> Yes at 0.851 ($5.00)
+- 2026-12-22 low_temp_favourite: Will the lowest temperature in Paris be 6°C on December 24? -> Yes at 0.512 ($5.00)
 - 2026-12-22 nothing_happens_week: Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'? -> No at 0.792 ($5.00)
 - 2026-12-22 move_ai_clean: Will Silver (XAGUSD) hit (LOW) $39 Week of December 21 2026? -> Yes at 0.300 ($5.00)
-- 2026-12-22 move_ai: Will Silver (XAGUSD) hit (LOW) $39 Week of December 21 2026? -> Yes at 0.300 ($5.00)
+- 2026-12-22 move_ai: Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026? -> No at 0.812 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-22 coin_flip: Indiana State Sycamores vs. Kansas Jayhawks: O/U 162.5 -> Over at 0.338 ($5.00)
-- 2026-12-22 low_temp_favourite: Will the lowest temperature in Austin be between 38°F and 39°F on December 23? -> Yes at 0.517 ($5.00)
+- 2026-12-22 coin_flip: Ethereum Up or Down - December 23, 9:30AM-9:35AM ET -> Up at 0.512 ($5.00)
+- 2026-12-22 low_temp_favourite: Will the lowest temperature in Seoul (Incheon) be 0°C on December 24? -> Yes at 0.462 ($5.00)
 - 2026-12-21 nothing_happens_week: Will "Werwulf" score at least 80 on the Rotten Tomatoes Tomatometer? -> No at 0.742 ($5.00)
 - 2026-12-21 move_ai_clean: Will Robinhood Markets, Inc. (HOOD) hit (LOW) $70 Week of December 21 2026? -> Yes at 0.198 ($5.00)
-- 2026-12-22 move_ai: Will 300+ ships transit the Suez Canal week of December 21? -> No at 0.192 ($5.00)
+- 2026-12-22 move_ai: Will Silver (XAGUSD) hit (LOW) $39 Week of December 21 2026? -> Yes at 0.300 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 7 checks, $0.66 of OpenAI credit (limit $1.00 a day). Since the start: 294 checks ($28.41 spent in all); on 171 the AI beat the price by 5c or more and 167 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 76 of the 294 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 8 checks, $0.75 of OpenAI credit (limit $1.00 a day). Since the start: 295 checks ($28.50 spent in all); on 172 the AI beat the price by 5c or more and 168 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 77 of the 295 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 270 with a result: AI error 0.240, market price 0.190 (lower is better; always saying 50% scores 0.250); the AI was closer on 90.
 - Checks where it saw no betting odds, 200 with a result: AI error 0.233, market price 0.187 (lower is better; always saying 50% scores 0.250); the AI was closer on 65.
-24 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+25 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
