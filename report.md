@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-22 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-22 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-22 05:27 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 11906 | 5933/11906 | -3.1% | -$1835.49 | 47 | 199 | yardstick |
+| 8 | coin_flip | 11916 | 5941/11916 | -3.0% | -$1791.22 | 47 | 197 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 | +$0.36 |  | +$9.97 | -$0.03 |  |  | +$61.22 |
+| 2026-12-22 | +$0.36 |  | +$9.97 | -$0.03 |  |  | +$105.49 |
 | 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-22 move_ai: Will Elon Musk post 65-89 tweets from December 21 to December 23, 2026? -> Yes at 0.212 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-22 coin_flip: Ethereum Up or Down - December 22, 8:20PM-8:25PM ET -> Up at 0.512 ($5.00)
+- 2026-12-22 coin_flip: El Ahly SC leading at halftime? -> No at 0.622 ($5.00)
 - 2026-12-22 low_temp_favourite: Will the lowest temperature in Tokyo be 5°C on December 23? -> Yes at 0.427 ($5.00)
 - 2026-12-21 nothing_happens_week: Will "Werwulf" score at least 80 on the Rotten Tomatoes Tomatometer? -> No at 0.742 ($5.00)
 - 2026-12-21 move_ai_clean: Will Mexico’s November unemployment rate be less than or equal to 2.8%? -> No at 0.452 ($5.00)
@@ -60,10 +60,10 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 3 checks, $0.23 of OpenAI credit (limit $1.00 a day). Since the start: 290 checks ($27.98 spent in all); on 169 the AI beat the price by 5c or more and 165 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 74 of the 290 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 4 checks, $0.29 of OpenAI credit (limit $1.00 a day). Since the start: 291 checks ($28.05 spent in all); on 169 the AI beat the price by 5c or more and 165 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 74 of the 291 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 260 with a result: AI error 0.240, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 87.
 - Checks where it saw no betting odds, 194 with a result: AI error 0.232, market price 0.188 (lower is better; always saying 50% scores 0.250); the AI was closer on 64.
-30 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+31 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 30 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
