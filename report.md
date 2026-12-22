@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-22 17:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-22 18:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-22 17:27 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12021 | 5990/12021 | -3.1% | -$1839.15 | 47 | 227 | yardstick |
+| 8 | coin_flip | 12034 | 5996/12034 | -3.1% | -$1850.04 | 47 | 222 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 | +$1.78 | -$4.98 | -$10.03 | -$17.91 |  |  | +$57.56 |
+| 2026-12-22 | +$1.78 | -$4.98 | -$10.03 | -$17.91 |  |  | +$46.67 |
 | 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-22 move_ai: Will Silver (XAGUSD) hit (LOW) $39 Week of December 21 2026? -> Yes at 0.300 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-22 coin_flip: Zcash Up or Down - December 23, 12:20AM-12:25AM ET -> Up at 0.512 ($5.00)
+- 2026-12-22 coin_flip: Canisius Golden Griffins vs. DePaul Blue Demons: O/U 150.5 -> Under at 0.742 ($5.00)
 - 2026-12-22 low_temp_favourite: Will the lowest temperature in Austin be between 38°F and 39°F on December 23? -> Yes at 0.517 ($5.00)
 - 2026-12-21 nothing_happens_week: Will "Werwulf" score at least 80 on the Rotten Tomatoes Tomatometer? -> No at 0.742 ($5.00)
 - 2026-12-21 move_ai_clean: Will Robinhood Markets, Inc. (HOOD) hit (LOW) $70 Week of December 21 2026? -> Yes at 0.198 ($5.00)
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 30 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
