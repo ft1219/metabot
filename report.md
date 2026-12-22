@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-22 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-22 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 47 | 26/47 | +12.4% | +$29.20 | 5 | 24 | too early |
-| 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 18 | FAIL |
-| 3 | move_ai_clean | 113 | 29/113 | -9.9% | -$54.82 | 32 | 7 | too early |
-| 4 | move_ai | 157 | 44/157 | -10.7% | -$82.54 | 33 | 11 | FAIL |
+| 1 | low_temp_favourite | 47 | 26/47 | +12.4% | +$29.20 | 5 | 25 | too early |
+| 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 19 | FAIL |
+| 3 | move_ai_clean | 114 | 30/114 | -7.7% | -$43.48 | 32 | 6 | too early |
+| 4 | move_ai | 158 | 45/158 | -9.1% | -$71.20 | 33 | 10 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12074 | 6015/12074 | -3.1% | -$1852.63 | 47 | 222 | yardstick |
+| 8 | coin_flip | 12083 | 6019/12083 | -3.1% | -$1861.97 | 47 | 221 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-22 | +$1.78 | -$4.98 | -$10.03 | -$22.91 |  |  | +$44.08 |
+| 2026-12-22 | +$1.78 | -$4.98 | +$1.31 | -$11.57 |  |  | +$34.74 |
 | 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
@@ -45,15 +45,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-22 low_temp_favourite: Will the lowest temperature in Paris be 6°C on December 24? -> Yes at 0.512 ($5.00)
-- 2026-12-22 nothing_happens_week: Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'? -> No at 0.792 ($5.00)
+- 2026-12-22 low_temp_favourite: Will the lowest temperature in Warsaw be 3°C on December 24? -> Yes at 0.557 ($5.00)
+- 2026-12-22 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $5.5M on its 6th weekend? -> No at 0.732 ($5.00)
 - 2026-12-22 move_ai_clean: Will Silver (XAGUSD) hit (LOW) $39 Week of December 21 2026? -> Yes at 0.300 ($5.00)
 - 2026-12-22 move_ai: Will Elon Musk post 360-379 tweets from December 18 to December 25, 2026? -> No at 0.812 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-22 coin_flip: Hatta SC leading at halftime? -> No at 0.769 ($5.00)
-- 2026-12-22 low_temp_favourite: Will the lowest temperature in Seoul (Incheon) be 0°C on December 24? -> Yes at 0.462 ($5.00)
-- 2026-12-21 nothing_happens_week: Will "Werwulf" score at least 80 on the Rotten Tomatoes Tomatometer? -> No at 0.742 ($5.00)
+- 2026-12-22 coin_flip: Fairleigh Dickinson Knights vs. Indiana Hoosiers: O/U 135.5 -> Under at 0.239 ($5.00)
+- 2026-12-22 low_temp_favourite: Will the lowest temperature in Paris be 6°C on December 24? -> Yes at 0.512 ($5.00)
+- 2026-12-22 nothing_happens_week: Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'? -> No at 0.792 ($5.00)
 - 2026-12-21 move_ai_clean: Will Robinhood Markets, Inc. (HOOD) hit (LOW) $70 Week of December 21 2026? -> Yes at 0.198 ($5.00)
 - 2026-12-22 move_ai: Will Silver (XAGUSD) hit (LOW) $39 Week of December 21 2026? -> Yes at 0.300 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 30 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
