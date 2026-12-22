@@ -25,24 +25,24 @@
   "waiting": 30,
   "wrong_question": 0
  },
- "runs_24h": 36,
- "runs_with_problems_24h": 36,
+ "runs_24h": 37,
+ "runs_with_problems_24h": 37,
  "strategies": {
   "coin_flip": {
    "active": true,
    "break_even_rate": 0.5114,
    "days": 47,
    "days_running": 47.2,
-   "open": 203,
-   "open_cost": 1010.27,
-   "p_luck": 0.9983578513335354,
-   "pnl": -1868.45,
-   "roi": -0.03172396758188274,
-   "settled": 11886,
-   "staked": 58897.12,
-   "trades": 12089,
+   "open": 200,
+   "open_cost": 995.27,
+   "p_luck": 0.9982249621943592,
+   "pnl": -1858.41,
+   "roi": -0.031524049391367666,
+   "settled": 11897,
+   "staked": 58952.12,
+   "trades": 12097,
    "verdict": "yardstick",
-   "wins": 5919
+   "wins": 5926
   },
   "crypto_model": {
    "active": false,
@@ -273,14 +273,14 @@
    "break_even_rate": 0.7687,
    "days": 12,
    "days_running": 20.2,
-   "open": 25,
-   "open_cost": 125.0,
+   "open": 26,
+   "open_cost": 130.0,
    "p_luck": 0.6330355692891955,
    "pnl": -5.44,
    "roi": -0.021758700000000002,
    "settled": 50,
    "staked": 250.0,
-   "trades": 75,
+   "trades": 76,
    "verdict": "FAIL",
    "wins": 38
   },
@@ -381,6 +381,6 @@
    "wins": 858
   }
  },
- "updated": 1797912448,
+ "updated": 1797914848,
  "waiting_on_polymarket": 30
 }
