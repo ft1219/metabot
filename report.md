@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-23 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-23 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 58 | 32/58 | +11.5% | +$33.25 | 6 | 17 | too early |
+| 1 | low_temp_favourite | 58 | 32/58 | +11.5% | +$33.25 | 6 | 25 | too early |
 | 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 19 | FAIL |
 | 3 | move_ai_clean | 116 | 30/116 | -9.4% | -$53.48 | 33 | 9 | too early |
 | 4 | move_ai | 160 | 45/160 | -10.3% | -$81.20 | 34 | 14 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12354 | 6150/12354 | -3.2% | -$1944.74 | 48 | 203 | yardstick |
+| 8 | coin_flip | 12358 | 6152/12358 | -3.2% | -$1948.80 | 48 | 207 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-23 | +$1.63 |  | -$10.00 | -$10.00 |  |  | -$77.19 |
+| 2026-12-23 | +$1.63 |  | -$10.00 | -$10.00 |  |  | -$81.24 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
 | 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
@@ -45,14 +45,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-23 low_temp_favourite: Will the lowest temperature in Helsinki be 1°C on December 24? -> Yes at 0.448 ($5.00)
+- 2026-12-23 low_temp_favourite: Will the lowest temperature in Munich be 5°C on December 25? -> Yes at 0.567 ($5.00)
 - 2026-12-22 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $5.5M on its 6th weekend? -> No at 0.732 ($5.00)
 - 2026-12-23 move_ai_clean: Will Microsoft Corporation (MSFT) hit (LOW) $450 Week of December 21 2026? -> Yes at 0.163 ($5.00)
 - 2026-12-23 move_ai: Will Microsoft Corporation (MSFT) hit (LOW) $450 Week of December 21 2026? -> Yes at 0.163 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-23 coin_flip: Zcash Up or Down - December 24, 7:45AM-7:50AM ET -> Down at 0.512 ($5.00)
-- 2026-12-23 low_temp_favourite: Will the lowest temperature in Wellington be 16°C on December 24? -> Yes at 0.794 ($5.00)
+- 2026-12-23 coin_flip: BNB Up or Down - December 24, 2:15PM-2:20PM ET -> Up at 0.512 ($5.00)
+- 2026-12-23 low_temp_favourite: Will the lowest temperature in Paris be 10°C on December 25? -> Yes at 0.432 ($5.00)
 - 2026-12-22 nothing_happens_week: Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'? -> No at 0.792 ($5.00)
 - 2026-12-23 move_ai_clean: Will XRP dip to $0.70 December 21-27? -> Yes at 0.252 ($5.00)
 - 2026-12-23 move_ai: Will XRP dip to $0.70 December 21-27? -> Yes at 0.252 ($5.00)
