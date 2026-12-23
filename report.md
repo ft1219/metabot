@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-23 12:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-23 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-23 12:47 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12276 | 6114/12276 | -3.2% | -$1917.95 | 48 | 204 | yardstick |
+| 8 | coin_flip | 12278 | 6114/12278 | -3.2% | -$1927.95 | 48 | 210 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-23 | +$4.79 |  |  |  |  |  | -$50.40 |
+| 2026-12-23 | +$4.79 |  |  |  |  |  | -$60.40 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
 | 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-23 move_ai: Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026? -> Yes at 0.333 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-23 coin_flip: XRP Up or Down - December 24, 12:55AM-1:00AM ET -> Down at 0.512 ($5.00)
+- 2026-12-23 coin_flip: Hyperliquid Up or Down - December 24, 8:10AM-8:15AM ET -> Up at 0.512 ($5.00)
 - 2026-12-23 low_temp_favourite: Will the lowest temperature in Wellington be 16°C on December 24? -> Yes at 0.794 ($5.00)
 - 2026-12-22 nothing_happens_week: Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'? -> No at 0.792 ($5.00)
 - 2026-12-23 move_ai_clean: Will the price of Bitcoin be between $46,000 and $48,000 on December 23? -> No at 0.592 ($5.00)
@@ -60,10 +60,10 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 4 checks, $0.46 of OpenAI credit (limit $1.00 a day). Since the start: 300 checks ($29.07 spent in all); on 177 the AI beat the price by 5c or more and 172 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 79 of the 300 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 5 checks, $0.57 of OpenAI credit (limit $1.00 a day). Since the start: 301 checks ($29.18 spent in all); on 177 the AI beat the price by 5c or more and 172 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 79 of the 301 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 272 with a result: AI error 0.239, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 91.
 - Checks where it saw no betting odds, 201 with a result: AI error 0.234, market price 0.188 (lower is better; always saying 50% scores 0.250); the AI was closer on 66.
-28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+29 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
