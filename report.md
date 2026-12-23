@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-23 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-23 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-23 14:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12288 | 6122/12288 | -3.1% | -$1900.46 | 48 | 208 | yardstick |
+| 8 | coin_flip | 12295 | 6125/12295 | -3.1% | -$1903.99 | 48 | 209 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-23 | +$4.79 |  |  |  |  |  | -$32.90 |
+| 2026-12-23 | +$4.79 |  |  |  |  |  | -$36.44 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
 | 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
 | 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-23 move_ai: Will OpenRouter process at least 1075T tokens Nov 30 to Dec 27, 2026? -> Yes at 0.333 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-23 coin_flip: Dogecoin Up or Down - December 24, 3:45AM-3:50AM ET -> Up at 0.512 ($5.00)
+- 2026-12-23 coin_flip: Hyperliquid Up or Down - December 23, 8:55PM-9:00PM ET -> Down at 0.512 ($5.00)
 - 2026-12-23 low_temp_favourite: Will the lowest temperature in Wellington be 16°C on December 24? -> Yes at 0.794 ($5.00)
 - 2026-12-22 nothing_happens_week: Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'? -> No at 0.792 ($5.00)
 - 2026-12-23 move_ai_clean: Will the price of Bitcoin be between $46,000 and $48,000 on December 23? -> No at 0.592 ($5.00)
