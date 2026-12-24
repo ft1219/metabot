@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-24 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-24 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 65 | 34/65 | +5.1% | +$16.50 | 7 | 23 | too early |
+| 1 | low_temp_favourite | 67 | 36/67 | +8.0% | +$26.88 | 7 | 21 | too early |
 | 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 19 | FAIL |
 | 3 | move_ai_clean | 117 | 30/117 | -10.1% | -$58.48 | 34 | 10 | too early |
 | 4 | move_ai | 161 | 45/161 | -10.8% | -$86.20 | 35 | 16 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12559 | 6256/12559 | -3.1% | -$1953.82 | 49 | 230 | yardstick |
+| 8 | coin_flip | 12572 | 6264/12572 | -3.1% | -$1941.15 | 49 | 225 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-24 | -$11.75 |  | -$5.00 | -$5.00 |  |  | -$73.01 |
+| 2026-12-24 | -$1.37 |  | -$5.00 | -$5.00 |  |  | -$60.34 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
 | 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-24 move_ai: Will there be no Codex weekly usage limit reset in the week of December 21? -> Yes at 0.268 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-24 coin_flip: Dogecoin Up or Down - December 24, 5:50PM-5:55PM ET -> Down at 0.512 ($5.00)
+- 2026-12-24 coin_flip: XRP Up or Down - December 24, 3:40PM-3:45PM ET -> Down at 0.512 ($5.00)
 - 2026-12-24 low_temp_favourite: Will the lowest temperature in Moscow be -3°C on December 25? -> Yes at 0.498 ($5.00)
 - 2026-12-22 nothing_happens_week: Will Spotify's top song on Christmas Eve 2026 be 'All I Want For Christmas Is You'? -> No at 0.792 ($5.00)
 - 2026-12-24 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 29? -> Yes at 0.388 ($5.00)
