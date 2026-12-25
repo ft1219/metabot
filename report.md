@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-25 10:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-25 10:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-25 10:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12747 | 6355/12747 | -3.0% | -$1904.29 | 50 | 274 | yardstick |
+| 8 | coin_flip | 12753 | 6356/12753 | -3.0% | -$1924.72 | 50 | 276 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-25 | +$3.59 |  |  | -$3.84 |  |  | -$3.39 |
+| 2026-12-25 | +$3.59 |  |  | -$3.84 |  |  | -$23.82 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-25 move_ai: Will the price of Bitcoin be above $46,000 on December 30? -> No at 0.141 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-25 coin_flip: Spread: Boreham Wood FC (-3.5) -> Boreham Wood FC at 0.208 ($5.00)
+- 2026-12-25 coin_flip: Mansfield Town FC vs. Barnsley FC: O/U 2.5 -> Over at 0.642 ($5.00)
 - 2026-12-24 low_temp_favourite: Will the lowest temperature in Seoul (Incheon) be -10°C on December 26? -> Yes at 0.482 ($5.00)
 - 2026-12-25 nothing_happens_week: Will Ukraine re-enter Terny by December 31, 2026? -> No at 0.889 ($5.00)
 - 2026-12-24 move_ai_clean: Will the price of Ethereum be above $1,500 on December 27? -> No at 0.302 ($5.00)
