@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-25 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-25 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | low_temp_favourite | 73 | 40/73 | +9.4% | +$34.21 | 8 | 21 | too early |
-| 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 28 | FAIL |
+| 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 35 | FAIL |
 | 3 | move_ai_clean | 121 | 30/121 | -13.2% | -$78.48 | 34 | 9 | too early |
 | 4 | move_ai | 167 | 46/167 | -13.3% | -$110.04 | 36 | 14 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12712 | 6336/12712 | -3.0% | -$1914.26 | 50 | 253 | yardstick |
+| 8 | coin_flip | 12715 | 6337/12715 | -3.0% | -$1921.35 | 50 | 258 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-25 | +$8.59 |  |  | +$1.16 |  |  | -$13.37 |
+| 2026-12-25 | +$8.59 |  |  | +$1.16 |  |  | -$20.45 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
@@ -46,14 +46,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-24 low_temp_favourite: Will the lowest temperature in New York City be between 36°F and 37°F on December 26? -> Yes at 0.468 ($5.00)
-- 2026-12-25 nothing_happens_week: Will the 7-day average ship traffic through the Panama Canal be 28+ on December 31? -> No at 0.662 ($5.00)
+- 2026-12-25 nothing_happens_week: Will the 7-day average ship traffic through the Malacca Strait be 230+ on December 31? -> No at 0.782 ($5.00)
 - 2026-12-25 move_ai_clean: Will the price of Bitcoin be above $46,000 on December 30? -> No at 0.141 ($5.00)
 - 2026-12-25 move_ai: Will the price of Bitcoin be above $46,000 on December 30? -> No at 0.141 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-25 coin_flip: Counter-Strike: The Huns Esports vs Wept Xyloid Melancholy (BO3) - VOID Masters Group B -> Wept Xyloid Melancholy at 0.592 ($5.00)
+- 2026-12-25 coin_flip: Vegas Golden Knights vs. San Jose Sharks: O/U 4.5 -> Under at 0.218 ($5.00)
 - 2026-12-24 low_temp_favourite: Will the lowest temperature in Seoul (Incheon) be -10°C on December 26? -> Yes at 0.482 ($5.00)
-- 2026-12-25 nothing_happens_week: NATO downs another Russian drone by December 31? -> No at 0.750 ($5.00)
+- 2026-12-25 nothing_happens_week: Next Muse Spark (1.4+) released by December 31, 2026? -> No at 0.856 ($5.00)
 - 2026-12-24 move_ai_clean: Will the price of Ethereum be above $1,500 on December 27? -> No at 0.302 ($5.00)
 - 2026-12-25 move_ai: Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026? -> No at 0.222 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 24 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
