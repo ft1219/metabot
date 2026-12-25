@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-25 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-25 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | low_temp_favourite | 73 | 40/73 | +9.4% | +$34.21 | 8 | 21 | too early |
-| 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 20 | FAIL |
-| 3 | move_ai_clean | 121 | 30/121 | -13.2% | -$78.48 | 34 | 8 | too early |
-| 4 | move_ai | 167 | 46/167 | -13.3% | -$110.04 | 36 | 13 | FAIL |
+| 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 28 | FAIL |
+| 3 | move_ai_clean | 121 | 30/121 | -13.2% | -$78.48 | 34 | 9 | too early |
+| 4 | move_ai | 167 | 46/167 | -13.3% | -$110.04 | 36 | 14 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12708 | 6334/12708 | -3.0% | -$1913.78 | 50 | 249 | yardstick |
+| 8 | coin_flip | 12712 | 6336/12712 | -3.0% | -$1914.26 | 50 | 253 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-25 | +$8.59 |  |  | +$1.16 |  |  | -$12.88 |
+| 2026-12-25 | +$8.59 |  |  | +$1.16 |  |  | -$13.37 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
@@ -46,24 +46,24 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-24 low_temp_favourite: Will the lowest temperature in New York City be between 36°F and 37°F on December 26? -> Yes at 0.468 ($5.00)
-- 2026-12-25 nothing_happens_week: Will Russia enter Oleksiievo-Druzhkivka by December 31? -> No at 0.900 ($5.00)
-- 2026-12-24 move_ai_clean: Will the price of Ethereum be above $1,500 on December 27? -> No at 0.302 ($5.00)
-- 2026-12-25 move_ai: Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026? -> No at 0.222 ($5.00)
+- 2026-12-25 nothing_happens_week: Will the 7-day average ship traffic through the Panama Canal be 28+ on December 31? -> No at 0.662 ($5.00)
+- 2026-12-25 move_ai_clean: Will the price of Bitcoin be above $46,000 on December 30? -> No at 0.141 ($5.00)
+- 2026-12-25 move_ai: Will the price of Bitcoin be above $46,000 on December 30? -> No at 0.141 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-25 coin_flip: Spread: Solihull Moors FC (-1.5) -> Tamworth FC at 0.720 ($5.00)
+- 2026-12-25 coin_flip: Counter-Strike: The Huns Esports vs Wept Xyloid Melancholy (BO3) - VOID Masters Group B -> Wept Xyloid Melancholy at 0.592 ($5.00)
 - 2026-12-24 low_temp_favourite: Will the lowest temperature in Seoul (Incheon) be -10°C on December 26? -> Yes at 0.482 ($5.00)
-- 2026-12-22 nothing_happens_week: Will "The Hunger Games: Sunrise on the Reaping" gross at least $5.5M on its 6th weekend? -> No at 0.732 ($5.00)
-- 2026-12-24 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 28? -> No at 0.232 ($5.00)
-- 2026-12-24 move_ai: Will the price of Ethereum be above $1,500 on December 27? -> No at 0.302 ($5.00)
+- 2026-12-25 nothing_happens_week: NATO downs another Russian drone by December 31? -> No at 0.750 ($5.00)
+- 2026-12-24 move_ai_clean: Will the price of Ethereum be above $1,500 on December 27? -> No at 0.302 ($5.00)
+- 2026-12-25 move_ai: Will Donald Trump post 80-99 Truth Social posts from December 18 to December 25, 2026? -> No at 0.222 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 3 checks, $0.22 of OpenAI credit (limit $1.00 a day). Since the start: 316 checks ($30.46 spent in all); on 186 the AI beat the price by 5c or more and 180 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 81 of the 316 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 4 checks, $0.28 of OpenAI credit (limit $1.00 a day). Since the start: 317 checks ($30.52 spent in all); on 187 the AI beat the price by 5c or more and 181 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 81 of the 317 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 286 with a result: AI error 0.240, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 94.
 - Checks where it saw no betting odds, 212 with a result: AI error 0.237, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 69.
-30 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+31 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
