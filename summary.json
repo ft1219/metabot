@@ -1,10 +1,10 @@
 {
  "ai_check": {
   "all": {
-   "ai_closer": 97,
-   "ai_error": 0.2414,
-   "market_error": 0.1908,
-   "n": 292
+   "ai_closer": 98,
+   "ai_error": 0.2397,
+   "market_error": 0.1891,
+   "n": 295
   },
   "answered": 323,
   "bought": 183,
@@ -12,9 +12,9 @@
   "checks_today": 10,
   "clean": {
    "ai_closer": 71,
-   "ai_error": 0.2375,
-   "market_error": 0.1925,
-   "n": 216
+   "ai_error": 0.2361,
+   "market_error": 0.1909,
+   "n": 218
   },
   "failed": 0,
   "left_out": 3,
@@ -22,27 +22,27 @@
   "saw_odds": 82,
   "spent": 31.02,
   "spent_today": 0.77,
-  "waiting": 31,
+  "waiting": 28,
   "wrong_question": 0
  },
- "runs_24h": 36,
- "runs_with_problems_24h": 36,
+ "runs_24h": 37,
+ "runs_with_problems_24h": 37,
  "strategies": {
   "coin_flip": {
    "active": true,
    "break_even_rate": 0.5112,
    "days": 50,
    "days_running": 50.9,
-   "open": 302,
-   "open_cost": 1502.2,
-   "p_luck": 0.9987015701413936,
-   "pnl": -2001.94,
-   "roi": -0.03143576567222005,
-   "settled": 12847,
-   "staked": 63683.43,
-   "trades": 13149,
+   "open": 304,
+   "open_cost": 1512.2,
+   "p_luck": 0.9986284594249747,
+   "pnl": -1993.1,
+   "roi": -0.0312822518253872,
+   "settled": 12853,
+   "staked": 63713.43,
+   "trades": 13157,
    "verdict": "yardstick",
-   "wins": 6397
+   "wins": 6401
   },
   "crypto_model": {
    "active": false,
@@ -206,17 +206,17 @@
   },
   "low_temp_favourite": {
    "active": true,
-   "break_even_rate": 0.508,
+   "break_even_rate": 0.5071,
    "days": 8,
    "days_running": 9.9,
-   "open": 19,
-   "open_cost": 95.0,
-   "p_luck": 0.4216672064662796,
-   "pnl": 17.79,
-   "roi": 0.04562184615384615,
-   "settled": 78,
-   "staked": 390.0,
-   "trades": 97,
+   "open": 18,
+   "open_cost": 90.0,
+   "p_luck": 0.506190151718505,
+   "pnl": 7.79,
+   "roi": 0.0194813,
+   "settled": 80,
+   "staked": 400.0,
+   "trades": 98,
    "verdict": "too early",
    "wins": 41
   },
@@ -381,6 +381,6 @@
    "wins": 858
   }
  },
- "updated": 1798231657,
+ "updated": 1798234045,
  "waiting_on_polymarket": 21
 }
