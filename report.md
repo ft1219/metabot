@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-25 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-25 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | low_temp_favourite | 75 | 40/75 | +6.5% | +$24.21 | 8 | 19 | too early |
-| 2 | nothing_happens_week | 58 | 43/58 | -3.6% | -$10.42 | 13 | 43 | FAIL |
-| 3 | move_ai_clean | 121 | 30/121 | -13.2% | -$78.48 | 34 | 10 | too early |
-| 4 | move_ai | 168 | 46/168 | -13.9% | -$115.04 | 36 | 14 | FAIL |
+| 2 | nothing_happens_week | 59 | 44/59 | -3.1% | -$9.10 | 14 | 42 | FAIL |
+| 3 | move_ai_clean | 121 | 30/121 | -13.2% | -$78.48 | 34 | 11 | too early |
+| 4 | move_ai | 168 | 46/168 | -13.9% | -$115.04 | 36 | 15 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12785 | 6371/12785 | -3.1% | -$1938.75 | 50 | 284 | yardstick |
+| 8 | coin_flip | 12791 | 6372/12791 | -3.1% | -$1958.99 | 50 | 286 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-25 | -$1.41 |  |  | -$3.84 |  |  | -$37.85 |
+| 2026-12-25 | -$1.41 | +$1.32 |  | -$3.84 |  |  | -$58.10 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
@@ -47,23 +47,23 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 - 2026-12-24 low_temp_favourite: Will the lowest temperature in New York City be between 36°F and 37°F on December 26? -> Yes at 0.468 ($5.00)
 - 2026-12-25 nothing_happens_week: Will the 30-year Treasury yield hit 5.50% before 2027? -> No at 0.773 ($5.00)
-- 2026-12-25 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 29? -> Yes at 0.101 ($5.00)
-- 2026-12-25 move_ai: Will the price of Ethereum be between $1,400 and $1,500 on December 29? -> Yes at 0.101 ($5.00)
+- 2026-12-25 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 27? -> No at 0.181 ($5.00)
+- 2026-12-25 move_ai: Will the price of Bitcoin be above $48,000 on December 27? -> No at 0.181 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-25 coin_flip: Dogecoin Up or Down - December 25, 7:05PM-7:10PM ET -> Up at 0.512 ($5.00)
+- 2026-12-25 coin_flip: Ethereum Up or Down - December 26, 2:45AM-2:50AM ET -> Up at 0.512 ($5.00)
 - 2026-12-24 low_temp_favourite: Will the lowest temperature in Seoul (Incheon) be -10°C on December 26? -> Yes at 0.482 ($5.00)
 - 2026-12-25 nothing_happens_week: Will Ukraine re-enter Terny by December 31, 2026? -> No at 0.889 ($5.00)
-- 2026-12-25 move_ai_clean: Will the price of Bitcoin be above $46,000 on December 30? -> No at 0.141 ($5.00)
-- 2026-12-25 move_ai: Will the price of Bitcoin be above $46,000 on December 30? -> No at 0.141 ($5.00)
+- 2026-12-25 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 29? -> Yes at 0.101 ($5.00)
+- 2026-12-25 move_ai: Will the price of Ethereum be between $1,400 and $1,500 on December 29? -> Yes at 0.101 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 7 checks, $0.51 of OpenAI credit (limit $1.00 a day). Since the start: 320 checks ($30.76 spent in all); on 188 the AI beat the price by 5c or more and 182 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 81 of the 320 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 8 checks, $0.61 of OpenAI credit (limit $1.00 a day). Since the start: 321 checks ($30.86 spent in all); on 189 the AI beat the price by 5c or more and 183 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 81 of the 321 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 286 with a result: AI error 0.240, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 94.
 - Checks where it saw no betting odds, 212 with a result: AI error 0.237, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 69.
-34 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+35 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 1 near-gaps recorded (full sets within a few cents of their payout). Cheapest: GPU rental prices (B200) end of 2026? (no), 9.169 for a $9 payout.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 24 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
