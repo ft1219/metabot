@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-25 19:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-25 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 78 | 41/78 | +4.6% | +$17.79 | 8 | 16 | too early |
-| 2 | nothing_happens_week | 59 | 44/59 | -3.1% | -$9.10 | 14 | 47 | FAIL |
+| 1 | low_temp_favourite | 78 | 41/78 | +4.6% | +$17.79 | 8 | 19 | too early |
+| 2 | nothing_happens_week | 59 | 44/59 | -3.1% | -$9.10 | 14 | 48 | FAIL |
 | 3 | move_ai_clean | 121 | 30/121 | -13.2% | -$78.48 | 34 | 11 | too early |
 | 4 | move_ai | 169 | 46/169 | -14.4% | -$120.04 | 36 | 14 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12836 | 6390/12836 | -3.2% | -$2014.30 | 50 | 297 | yardstick |
+| 8 | coin_flip | 12842 | 6394/12842 | -3.2% | -$2005.28 | 50 | 299 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-25 | -$7.82 | +$1.32 |  | -$8.84 |  |  | -$113.41 |
+| 2026-12-25 | -$7.82 | +$1.32 |  | -$8.84 |  |  | -$104.38 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
 | 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
@@ -45,15 +45,15 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-24 low_temp_favourite: Will the lowest temperature in New York City be between 36°F and 37°F on December 26? -> Yes at 0.468 ($5.00)
-- 2026-12-25 nothing_happens_week: Will any AI model reach 1580 Coding Arena Score by December 31, 2026? -> No at 0.904 ($5.00)
+- 2026-12-25 low_temp_favourite: Will the lowest temperature in Shanghai be -2°C on December 27? -> Yes at 0.482 ($5.00)
+- 2026-12-25 nothing_happens_week: Will the highest score achieved by a Google Gemini model on Humanity’s Last Exam in 2026 be 60% or higher? -> No at 0.856 ($5.00)
 - 2026-12-25 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 27? -> No at 0.181 ($5.00)
 - 2026-12-25 move_ai: Will the price of Bitcoin be above $48,000 on December 27? -> No at 0.181 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-25 coin_flip: BNB Up or Down - December 26, 3:30AM-3:35AM ET -> Up at 0.512 ($5.00)
-- 2026-12-24 low_temp_favourite: Will the lowest temperature in Seoul (Incheon) be -10°C on December 26? -> Yes at 0.482 ($5.00)
-- 2026-12-25 nothing_happens_week: Will GBP/USD hit 1.25 (Low) in 2026? -> No at 0.819 ($5.00)
+- 2026-12-25 coin_flip: Union Touarga Sports vs. RCA Zemamra: 1st Half O/U 0.5 -> Over at 0.602 ($5.00)
+- 2026-12-25 low_temp_favourite: Will the lowest temperature in Tokyo be 1°C on December 27? -> Yes at 0.422 ($5.00)
+- 2026-12-25 nothing_happens_week: Will any AI model reach 1580 Coding Arena Score by December 31, 2026? -> No at 0.904 ($5.00)
 - 2026-12-25 move_ai_clean: Will the price of Ethereum be between $1,400 and $1,500 on December 29? -> Yes at 0.101 ($5.00)
 - 2026-12-25 move_ai: Will the price of Ethereum be between $1,400 and $1,500 on December 29? -> Yes at 0.101 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
@@ -74,11 +74,11 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
 | 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
 | 3 | safe_no_week | 2540 | 2390/2540 | -1.7% | -$218.50 | 40 | 4 | FAIL |
-| 4 | follow_move | 1194 | 709/1194 | -6.2% | -$372.22 | 40 | 7 | FAIL |
-| 5 | fade_move | 1332 | 446/1332 | -6.3% | -$419.25 | 41 | 7 | FAIL |
+| 4 | fade_move | 1333 | 447/1333 | -6.2% | -$409.64 | 41 | 6 | FAIL |
+| 5 | follow_move | 1195 | 709/1195 | -6.3% | -$377.22 | 40 | 6 | FAIL |
 | 6 | follow_move_big | 596 | 380/596 | -8.7% | -$258.58 | 26 | 1 | FAIL |
 | 7 | crypto_model | 127 | 68/127 | -9.5% | -$58.53 | 22 | 0 | FAIL |
-| 8 | follow_move_2 | 763 | 440/763 | -10.2% | -$388.19 | 29 | 4 | FAIL |
+| 8 | follow_move_2 | 764 | 440/764 | -10.3% | -$393.19 | 29 | 3 | FAIL |
 | 9 | sports_underdog | 4488 | 1083/4488 | -11.0% | -$2455.90 | 31 | 0 | FAIL |
 | 10 | nothing_happens | 52 | 35/52 | -12.5% | -$32.40 | 15 | 1 | FAIL |
 | 11 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
@@ -89,8 +89,8 @@ These were judged and failed, so they make no new trades. Their trades still ope
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **sports_favourite** (stopped 2026-12-16): Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
 - **safe_no_week** (stopped 2026-12-02): Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
-- **follow_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went up.
 - **fade_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went down.
+- **follow_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went up.
 - **follow_move_big** (stopped 2026-12-02): follow_move, only after a 20c+ move in a day (from 17 Nov).
 - **crypto_model** (stopped 2026-12-16): Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **follow_move_2** (stopped 2026-12-02): Same as follow_move, restarted on 17 Nov so it is judged on new trades only.
@@ -107,4 +107,4 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-24 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+21 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
