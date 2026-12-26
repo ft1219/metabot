@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-25 23:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-26 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 81 | 42/81 | +3.5% | +$14.35 | 8 | 18 | too early |
-| 2 | nothing_happens_week | 60 | 45/60 | -2.3% | -$6.88 | 14 | 51 | FAIL |
-| 3 | move_ai_clean | 122 | 30/122 | -13.9% | -$83.48 | 35 | 11 | too early |
-| 4 | move_ai | 170 | 46/170 | -14.9% | -$125.04 | 36 | 14 | FAIL |
+| 1 | low_temp_favourite | 82 | 43/82 | +4.4% | +$18.18 | 9 | 18 | too early |
+| 2 | nothing_happens_week | 61 | 46/61 | -1.9% | -$5.87 | 15 | 51 | FAIL |
+| 3 | move_ai_clean | 122 | 30/122 | -13.9% | -$83.48 | 35 | 12 | too early |
+| 4 | move_ai | 170 | 46/170 | -14.9% | -$125.04 | 36 | 15 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 12875 | 6413/12875 | -3.1% | -$1981.92 | 50 | 306 | yardstick |
+| 8 | coin_flip | 12877 | 6414/12877 | -3.1% | -$1982.16 | 51 | 312 | yardstick |
 
 What each one does:
 
@@ -32,6 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
+| 2026-12-26 | +$3.82 | +$1.01 |  |  |  |  | -$0.24 |
 | 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
@@ -41,29 +42,28 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 | 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
 | 2026-12-18 | -$5.37 | +$1.01 | -$15.00 | -$20.00 |  |  | -$13.29 |
 | 2026-12-17 |  | -$0.01 | -$5.43 | -$10.43 |  |  | +$127.31 |
-| 2026-12-16 |  | +$4.57 | -$10.00 | -$9.85 |  |  | -$153.82 |
 
 ## Latest pretend buys (newest of each strategy first)
 
+- 2026-12-26 low_temp_favourite: Will the lowest temperature in London be 5°C on December 27? -> Yes at 0.502 ($5.00)
+- 2026-12-26 nothing_happens_week: Will the 2-year Treasury yield hit 4.90% before 2027? -> No at 0.702 ($5.00)
+- 2026-12-26 move_ai_clean: Will the price of Ethereum be above $1,500 on December 31? -> No at 0.212 ($5.00)
+- 2026-12-26 move_ai: Will the price of Ethereum be above $1,500 on December 31? -> No at 0.212 ($5.00)
+- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
+- 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
+- 2026-12-26 coin_flip: BNB Up or Down - December 25, 9:15PM-9:30PM ET -> Up at 0.512 ($5.00)
 - 2026-12-25 low_temp_favourite: Will the lowest temperature in New York City be between 38°F and 39°F on December 27? -> Yes at 0.562 ($5.00)
 - 2026-12-25 nothing_happens_week: Miguel Díaz-Canel out as leader of Cuba by December 31? -> No at 0.889 ($5.00)
 - 2026-12-25 move_ai_clean: Will any AI model reach a Chatbot Arena score of at least 1550 by December 31? -> Yes at 0.239 ($5.00)
 - 2026-12-25 move_ai: Will any AI model reach a Chatbot Arena score of at least 1550 by December 31? -> Yes at 0.239 ($5.00)
-- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
-- 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-25 coin_flip: Bitcoin Up or Down - December 26, 7:15AM-7:20AM ET -> Up at 0.522 ($5.00)
-- 2026-12-25 low_temp_favourite: Will the lowest temperature in Paris be 7°C on December 27? -> Yes at 0.432 ($5.00)
-- 2026-12-25 nothing_happens_week: US x Cuba military clash in 2026? -> No at 0.855 ($5.00)
-- 2026-12-25 move_ai_clean: Will the price of Bitcoin be above $48,000 on December 27? -> No at 0.181 ($5.00)
-- 2026-12-25 move_ai: Will the price of Bitcoin be above $48,000 on December 27? -> No at 0.181 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 11 checks, $0.89 of OpenAI credit (limit $1.00 a day). Since the start: 324 checks ($31.14 spent in all); on 190 the AI beat the price by 5c or more and 184 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 82 of the 324 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 1 checks, $0.06 of OpenAI credit (limit $1.00 a day). Since the start: 325 checks ($31.20 spent in all); on 191 the AI beat the price by 5c or more and 185 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 82 of the 325 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 297 with a result: AI error 0.239, market price 0.188 (lower is better; always saying 50% scores 0.250); the AI was closer on 98.
 - Checks where it saw no betting odds, 220 with a result: AI error 0.235, market price 0.190 (lower is better; always saying 50% scores 0.250); the AI was closer on 71.
-27 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -103,7 +103,7 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 ## Price gaps seen today
 
-1 near-gaps recorded (full sets within a few cents of their payout). Cheapest: GPU rental prices (B200) end of 2026? (no), 9.169 for a $9 payout.
+No near-gaps today.
 
 Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
