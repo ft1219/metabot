@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-26 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-26 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-26 14:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13014 | 6478/13014 | -3.2% | -$2051.41 | 51 | 343 | yardstick |
+| 8 | coin_flip | 13024 | 6484/13024 | -3.2% | -$2042.80 | 51 | 341 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-26 | -$4.34 | +$1.01 |  |  |  |  | -$69.49 |
+| 2026-12-26 | -$4.34 | +$1.01 |  |  |  |  | -$60.88 |
 | 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-26 move_ai: Will "Avengers: Doomsday" gross at least $130M on its 2nd weekend? -> Yes at 0.112 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-26 coin_flip: Bitcoin Up or Down - December 26, 12:00PM-12:15PM ET -> Down at 0.522 ($5.00)
+- 2026-12-26 coin_flip: US Catanzaro 1929 vs. Empoli FC: 1st Half O/U 1.5 -> Over at 0.392 ($5.00)
 - 2026-12-26 low_temp_favourite: Will the lowest temperature in Warsaw be 0°C on December 27? -> Yes at 0.412 ($5.00)
 - 2026-12-26 nothing_happens_week: Livvy Dunne and Paul Skenes engaged in 2026? -> No at 0.774 ($5.00)
 - 2026-12-26 move_ai_clean: Will the price of Ethereum be above $1,500 on December 31? -> No at 0.212 ($5.00)
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 21 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
