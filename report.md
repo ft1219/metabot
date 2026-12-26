@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-26 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-26 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 86 | 44/86 | +2.3% | +$10.01 | 9 | 19 | too early |
+| 1 | low_temp_favourite | 88 | 45/88 | +2.4% | +$10.38 | 9 | 17 | too early |
 | 2 | nothing_happens_week | 61 | 46/61 | -1.9% | -$5.87 | 15 | 55 | FAIL |
 | 3 | move_ai_clean | 122 | 30/122 | -13.9% | -$83.48 | 35 | 13 | too early |
 | 4 | move_ai | 170 | 46/170 | -14.9% | -$125.04 | 36 | 19 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13024 | 6484/13024 | -3.2% | -$2042.80 | 51 | 341 | yardstick |
+| 8 | coin_flip | 13041 | 6494/13041 | -3.1% | -$2027.37 | 51 | 332 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-26 | -$4.34 | +$1.01 |  |  |  |  | -$60.88 |
+| 2026-12-26 | -$3.98 | +$1.01 |  |  |  |  | -$45.45 |
 | 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
 | 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-26 move_ai: Will "Avengers: Doomsday" gross at least $130M on its 2nd weekend? -> Yes at 0.112 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-26 coin_flip: US Catanzaro 1929 vs. Empoli FC: 1st Half O/U 1.5 -> Over at 0.392 ($5.00)
+- 2026-12-26 coin_flip: Ethereum Up or Down - December 27, 5:55AM-6:00AM ET -> Down at 0.512 ($5.00)
 - 2026-12-26 low_temp_favourite: Will the lowest temperature in Warsaw be 0°C on December 27? -> Yes at 0.412 ($5.00)
 - 2026-12-26 nothing_happens_week: Livvy Dunne and Paul Skenes engaged in 2026? -> No at 0.774 ($5.00)
 - 2026-12-26 move_ai_clean: Will the price of Ethereum be above $1,500 on December 31? -> No at 0.212 ($5.00)
