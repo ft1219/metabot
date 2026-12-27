@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-27 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-27 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-27 05:27 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13306 | 6620/13306 | -3.2% | -$2127.40 | 52 | 233 | yardstick |
+| 8 | coin_flip | 13313 | 6623/13313 | -3.2% | -$2133.14 | 52 | 234 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 | -$5.00 |  |  |  |  |  | +$1.12 |
+| 2026-12-27 | -$5.00 |  |  |  |  |  | -$4.61 |
 | 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
 | 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-27 move_ai: Will Russia target Kyiv on December 27, 2026? -> No at 0.160 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-27 coin_flip: BNB Up or Down - December 27, 4:20AM-4:25AM ET -> Down at 0.512 ($5.00)
+- 2026-12-27 coin_flip: Bitcoin Up or Down - December 27, 7:30AM-7:35AM ET -> Down at 0.522 ($5.00)
 - 2026-12-27 low_temp_favourite: Will the lowest temperature in Shanghai be -1°C on December 28? -> Yes at 0.382 ($5.00)
 - 2026-12-26 nothing_happens_week: Will Hezbollah target Israel by December 31, 2026? -> No at 0.699 ($5.00)
 - 2026-12-26 move_ai_clean: Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%? -> Yes at 0.355 ($5.00)
