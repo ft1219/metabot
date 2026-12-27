@@ -1,24 +1,24 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-27 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-27 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | nothing_happens_week | 61 | 46/61 | -1.9% | -$5.87 | 15 | 63 | FAIL |
-| 2 | low_temp_favourite | 92 | 45/92 | -2.1% | -$9.62 | 10 | 30 | too early |
+| 1 | low_temp_favourite | 94 | 47/94 | +0.9% | +$4.33 | 10 | 28 | too early |
+| 2 | nothing_happens_week | 61 | 46/61 | -1.9% | -$5.87 | 15 | 63 | FAIL |
 | 3 | move_ai_clean | 123 | 30/123 | -14.6% | -$88.48 | 36 | 15 | too early |
 | 4 | move_ai | 173 | 46/173 | -16.4% | -$140.04 | 38 | 21 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13405 | 6669/13405 | -3.2% | -$2139.66 | 52 | 246 | yardstick |
+| 8 | coin_flip | 13409 | 6671/13409 | -3.2% | -$2137.16 | 52 | 250 | yardstick |
 
 What each one does:
 
-- **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **low_temp_favourite**: Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
+- **nothing_happens_week**: nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **move_ai_clean**: Same buys as move_ai, but only when the AI saw no betting or prediction-market odds while searching, so the record is its own reading (judged at 150 finished trades).
 - **move_ai**: After a traded 10c+ move in a day, an AI model reads the news and gives its own chance (it is not told the price); buy whichever side it rates at least 5c above the price (a random sample of moves, about $1 of AI a day; judged at 150 finished trades).
 - **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
@@ -30,30 +30,30 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## Profit by day (trades that finished that day)
 
-| Day | nothing_happens_week | low_temp_favourite | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
+| Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 |  | -$15.00 |  | -$5.00 |  |  | -$11.14 |
-| 2026-12-26 | +$1.01 | -$8.98 | -$5.00 | -$10.00 |  |  | -$146.61 |
-| 2026-12-25 | +$3.54 | -$11.26 | -$5.00 | -$13.84 |  |  | -$81.02 |
-| 2026-12-24 |  | -$2.63 | -$25.00 | -$30.00 |  |  | -$20.09 |
-| 2026-12-23 |  | -$3.37 | -$10.00 | -$10.00 |  |  | -$13.25 |
-| 2026-12-22 | -$4.98 | +$4.20 | +$1.31 | -$11.57 |  |  | +$29.16 |
-| 2026-12-21 | +$8.69 | +$14.00 | -$7.45 | -$12.45 |  |  | -$4.97 |
-| 2026-12-20 |  | +$0.30 | -$25.00 | -$25.00 |  |  | -$133.68 |
-| 2026-12-19 | +$1.05 | +$18.49 | -$15.00 | -$15.00 |  |  | -$177.77 |
-| 2026-12-18 | +$1.01 | -$5.37 | -$15.00 | -$20.00 |  |  | -$13.29 |
+| 2026-12-27 | -$1.04 |  |  | -$5.00 |  |  | -$8.64 |
+| 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
+| 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
+| 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
+| 2026-12-23 | -$3.37 |  | -$10.00 | -$10.00 |  |  | -$13.25 |
+| 2026-12-22 | +$4.20 | -$4.98 | +$1.31 | -$11.57 |  |  | +$29.16 |
+| 2026-12-21 | +$14.00 | +$8.69 | -$7.45 | -$12.45 |  |  | -$4.97 |
+| 2026-12-20 | +$0.30 |  | -$25.00 | -$25.00 |  |  | -$133.68 |
+| 2026-12-19 | +$18.49 | +$1.05 | -$15.00 | -$15.00 |  |  | -$177.77 |
+| 2026-12-18 | -$5.37 | +$1.01 | -$15.00 | -$20.00 |  |  | -$13.29 |
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-27 nothing_happens_week: Will Frank Ocean release a new song in 2026? -> No at 0.742 ($5.00)
 - 2026-12-27 low_temp_favourite: Will the lowest temperature in Moscow be -3°C on December 28? -> Yes at 0.582 ($5.00)
+- 2026-12-27 nothing_happens_week: Will Frank Ocean release a new song in 2026? -> No at 0.742 ($5.00)
 - 2026-12-27 move_ai_clean: Will AI-chip export licensing become law this year? -> Yes at 0.108 ($5.00)
 - 2026-12-27 move_ai: Will AI-chip export licensing become law this year? -> Yes at 0.108 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-27 coin_flip: Zcash Up or Down - December 28, 9:15AM-9:30AM ET -> Down at 0.512 ($5.00)
-- 2026-12-27 nothing_happens_week: Will Frank Ocean release an album in 2026? -> No at 0.859 ($5.00)
+- 2026-12-27 coin_flip: Hyperliquid Up or Down - December 28, 12:00AM-4:00AM ET -> Down at 0.512 ($5.00)
 - 2026-12-27 low_temp_favourite: Will the lowest temperature in Wellington be 17°C on December 28? -> Yes at 0.581 ($5.00)
+- 2026-12-27 nothing_happens_week: Will Frank Ocean release an album in 2026? -> No at 0.859 ($5.00)
 - 2026-12-26 move_ai_clean: Will Claude go down fewer than 5 times in December 2026? -> No at 0.104 ($5.00)
 - 2026-12-27 move_ai: Will Donald Trump post 40-59 Truth Social posts from December 22 to December 29, 2026? -> Yes at 0.138 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
