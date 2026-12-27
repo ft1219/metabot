@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-27 12:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-27 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-27 12:47 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13376 | 6656/13376 | -3.2% | -$2105.80 | 52 | 251 | yardstick |
+| 8 | coin_flip | 13383 | 6657/13383 | -3.2% | -$2131.04 | 52 | 252 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | nothing_happens_week | low_temp_favourite | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 |  | -$15.00 |  |  |  |  | +$22.73 |
+| 2026-12-27 |  | -$15.00 |  |  |  |  | -$2.51 |
 | 2026-12-26 | +$1.01 | -$8.98 | -$5.00 | -$10.00 |  |  | -$146.61 |
 | 2026-12-25 | +$3.54 | -$11.26 | -$5.00 | -$13.84 |  |  | -$81.02 |
 | 2026-12-24 |  | -$2.63 | -$25.00 | -$30.00 |  |  | -$20.09 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-27 move_ai: Will Donald Trump post 40-59 Truth Social posts from December 22 to December 29, 2026? -> Yes at 0.138 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-27 coin_flip: Solana Up or Down - December 28, 12:35AM-12:40AM ET -> Up at 0.512 ($5.00)
+- 2026-12-27 coin_flip: Zcash Up or Down - December 28, 5:30AM-5:35AM ET -> Down at 0.512 ($5.00)
 - 2026-12-27 nothing_happens_week: Will Hegseth sign the Pentagon memo to halt Ukraine support by December 31, 2026? -> No at 0.897 ($5.00)
 - 2026-12-27 low_temp_favourite: Will the lowest temperature in Wellington be 17°C on December 28? -> Yes at 0.581 ($5.00)
 - 2026-12-26 move_ai_clean: Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%? -> Yes at 0.355 ($5.00)
