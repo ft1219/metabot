@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-27 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-27 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-27 14:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13396 | 6663/13396 | -3.2% | -$2143.78 | 52 | 247 | yardstick |
+| 8 | coin_flip | 13405 | 6669/13405 | -3.2% | -$2139.66 | 52 | 246 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | nothing_happens_week | low_temp_favourite | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 |  | -$15.00 |  | -$5.00 |  |  | -$15.25 |
+| 2026-12-27 |  | -$15.00 |  | -$5.00 |  |  | -$11.14 |
 | 2026-12-26 | +$1.01 | -$8.98 | -$5.00 | -$10.00 |  |  | -$146.61 |
 | 2026-12-25 | +$3.54 | -$11.26 | -$5.00 | -$13.84 |  |  | -$81.02 |
 | 2026-12-24 |  | -$2.63 | -$25.00 | -$30.00 |  |  | -$20.09 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-27 move_ai: Will AI-chip export licensing become law this year? -> Yes at 0.108 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-27 coin_flip: Dogecoin Up or Down - December 28, 3:15AM-3:20AM ET -> Down at 0.512 ($5.00)
+- 2026-12-27 coin_flip: Zcash Up or Down - December 28, 9:15AM-9:30AM ET -> Down at 0.512 ($5.00)
 - 2026-12-27 nothing_happens_week: Will Frank Ocean release an album in 2026? -> No at 0.859 ($5.00)
 - 2026-12-27 low_temp_favourite: Will the lowest temperature in Wellington be 17°C on December 28? -> Yes at 0.581 ($5.00)
 - 2026-12-26 move_ai_clean: Will Claude go down fewer than 5 times in December 2026? -> No at 0.104 ($5.00)
