@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-27 02:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-27 02:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-27 02:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13269 | 6602/13269 | -3.2% | -$2121.78 | 52 | 230 | yardstick |
+| 8 | coin_flip | 13274 | 6604/13274 | -3.2% | -$2127.07 | 52 | 233 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-27 | -$5.00 |  |  |  |  |  | +$6.75 |
+| 2026-12-27 | -$5.00 |  |  |  |  |  | +$1.46 |
 | 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
 | 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
 | 2026-12-24 | -$2.63 |  | -$25.00 | -$30.00 |  |  | -$20.09 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-27 move_ai: Will Russia target Kyiv on December 27, 2026? -> No at 0.160 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-27 coin_flip: Dogecoin Up or Down - December 27, 4:35PM-4:40PM ET -> Down at 0.512 ($5.00)
+- 2026-12-27 coin_flip: Ethereum Up or Down - December 27, 5:20AM-5:25AM ET -> Down at 0.512 ($5.00)
 - 2026-12-27 low_temp_favourite: Will the lowest temperature in Munich be 3°C on December 28? -> Yes at 0.402 ($5.00)
 - 2026-12-26 nothing_happens_week: Will Hezbollah target Israel by December 31, 2026? -> No at 0.699 ($5.00)
 - 2026-12-26 move_ai_clean: Will South Korea’s 2026 Annual Inflation be between 2.4% and 2.6%? -> Yes at 0.355 ($5.00)
@@ -60,10 +60,10 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 ## AI check (move_ai, move_ai_clean)
 
-Today: 1 checks, $0.12 of OpenAI credit (limit $1.00 a day). Since the start: 334 checks ($32.16 spent in all); on 198 the AI beat the price by 5c or more and 192 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 88 of the 334 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
+Today: 2 checks, $0.25 of OpenAI credit (limit $1.00 a day). Since the start: 335 checks ($32.28 spent in all); on 198 the AI beat the price by 5c or more and 192 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 89 of the 335 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
 - All checked markets, 303 with a result: AI error 0.241, market price 0.189 (lower is better; always saying 50% scores 0.250); the AI was closer on 99.
 - Checks where it saw no betting odds, 225 with a result: AI error 0.236, market price 0.191 (lower is better; always saying 50% scores 0.250); the AI was closer on 72.
-31 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+32 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
