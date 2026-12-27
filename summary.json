@@ -30,19 +30,19 @@
  "strategies": {
   "coin_flip": {
    "active": true,
-   "break_even_rate": 0.5108,
+   "break_even_rate": 0.5109,
    "days": 52,
    "days_running": 52.1,
-   "open": 234,
-   "open_cost": 1166.14,
-   "p_luck": 0.9989855660988739,
-   "pnl": -2120.34,
-   "roi": -0.032259490080888735,
-   "settled": 13257,
-   "staked": 65727.57,
-   "trades": 13491,
+   "open": 230,
+   "open_cost": 1147.1,
+   "p_luck": 0.9989748437028164,
+   "pnl": -2121.78,
+   "roi": -0.03225239553207693,
+   "settled": 13269,
+   "staked": 65786.61,
+   "trades": 13499,
    "verdict": "yardstick",
-   "wins": 6595
+   "wins": 6602
   },
   "crypto_model": {
    "active": false,
@@ -381,6 +381,6 @@
    "wins": 858
   }
  },
- "updated": 1798334849,
+ "updated": 1798337246,
  "waiting_on_polymarket": 21
 }
