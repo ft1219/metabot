@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-28 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-28 20:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-28 20:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13741 | 6827/13741 | -3.4% | -$2298.44 | 53 | 262 | yardstick |
+| 8 | coin_flip | 13751 | 6833/13751 | -3.4% | -$2296.34 | 53 | 260 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-28 | -$6.38 | -$18.52 | -$15.95 | -$17.51 |  |  | -$41.33 |
+| 2026-12-28 | -$6.38 | -$18.52 | -$15.95 | -$17.51 |  |  | -$39.23 |
 | 2026-12-27 | -$7.57 | -$2.96 | -$10.00 | -$20.00 |  |  | -$128.59 |
 | 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
 | 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-28 move_ai: Will Micron Technology, Inc. (MU) hit (LOW) $720 in December? -> Yes at 0.632 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-28 coin_flip: USA 500 Up or Down - December 29, 9:45AM-10:00AM ET -> Down at 0.522 ($3.16)
+- 2026-12-28 coin_flip: Bitcoin Up or Down - December 28, 5:20PM-5:25PM ET -> Down at 0.512 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in Hong Kong be 18°C on December 30? -> Yes at 0.512 ($5.00)
 - 2026-12-28 nothing_happens_week: Will Trump's approval rating be at least 38.0 on January 1, 2027? -> No at 0.652 ($5.00)
 - 2026-12-28 move_ai_clean: Will the price of XRP be between $0.70 and $0.80 on December 29? -> No at 0.282 ($5.00)
