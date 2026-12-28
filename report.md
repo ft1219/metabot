@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-28 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-28 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-28 14:07 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13672 | 6790/13672 | -3.4% | -$2304.25 | 53 | 259 | yardstick |
+| 8 | coin_flip | 13682 | 6795/13682 | -3.4% | -$2305.47 | 53 | 257 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-28 | -$16.89 | -$10.00 | -$15.00 | -$20.00 |  |  | -$47.14 |
+| 2026-12-28 | -$16.89 | -$10.00 | -$15.00 | -$20.00 |  |  | -$48.35 |
 | 2026-12-27 | -$7.57 | -$2.96 | -$10.00 | -$20.00 |  |  | -$128.59 |
 | 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
 | 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-28 move_ai: Will Silver (XAGUSD) hit (LOW) $40 in December? -> Yes at 0.300 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-28 coin_flip: Dogecoin Up or Down - December 28, 3:55PM-4:00PM ET -> Up at 0.512 ($5.00)
+- 2026-12-28 coin_flip: Hyperliquid Up or Down - December 29, 5:30AM-5:35AM ET -> Up at 0.512 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in Milan be -2°C on December 29? -> Yes at 0.478 ($5.00)
 - 2026-12-27 nothing_happens_week: Will Frank Ocean release a new song in 2026? -> No at 0.742 ($5.00)
 - 2026-12-28 move_ai_clean: Will the price of Bitcoin be between $48,000 and $50,000 on December 28? -> Yes at 0.552 ($5.00)
