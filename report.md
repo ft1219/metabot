@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-28 11:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-28 12:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -13,7 +13,7 @@ Updated 2026-12-28 11:27 UTC. Each pretend trade is $5, bought at the real askin
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13655 | 6785/13655 | -3.3% | -$2266.40 | 53 | 244 | yardstick |
+| 8 | coin_flip | 13657 | 6786/13657 | -3.3% | -$2266.65 | 53 | 250 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-28 | -$16.89 | -$10.00 | -$15.00 | -$20.00 |  |  | -$9.29 |
+| 2026-12-28 | -$16.89 | -$10.00 | -$15.00 | -$20.00 |  |  | -$9.53 |
 | 2026-12-27 | -$7.57 | -$2.96 | -$10.00 | -$20.00 |  |  | -$128.59 |
 | 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
 | 2026-12-25 | -$11.26 | +$3.54 | -$5.00 | -$13.84 |  |  | -$81.02 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-28 move_ai: Will Silver (XAGUSD) hit (LOW) $40 in December? -> Yes at 0.300 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-28 coin_flip: Will Casa Pia AC win on 2026-12-29? -> No at 0.711 ($5.00)
+- 2026-12-28 coin_flip: Ethereum Up or Down - December 29, 2:00AM-3:00AM ET -> Down at 0.512 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in Hong Kong be 16°C on December 29? -> Yes at 0.532 ($5.00)
 - 2026-12-27 nothing_happens_week: Will Frank Ocean release a new song in 2026? -> No at 0.742 ($5.00)
 - 2026-12-28 move_ai_clean: Will the price of Bitcoin be between $48,000 and $50,000 on December 28? -> Yes at 0.552 ($5.00)
@@ -74,11 +74,11 @@ These were judged and failed, so they make no new trades. Their trades still ope
 | 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
 | 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
 | 3 | safe_no_week | 2540 | 2390/2540 | -1.7% | -$218.50 | 40 | 4 | FAIL |
-| 4 | fade_move | 1333 | 447/1333 | -6.2% | -$409.64 | 41 | 6 | FAIL |
-| 5 | follow_move | 1195 | 709/1195 | -6.3% | -$377.22 | 40 | 6 | FAIL |
+| 4 | fade_move | 1334 | 447/1334 | -6.2% | -$414.64 | 42 | 5 | FAIL |
+| 5 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
 | 6 | follow_move_big | 596 | 380/596 | -8.7% | -$258.58 | 26 | 1 | FAIL |
 | 7 | crypto_model | 127 | 68/127 | -9.5% | -$58.53 | 22 | 0 | FAIL |
-| 8 | follow_move_2 | 764 | 440/764 | -10.3% | -$393.19 | 29 | 3 | FAIL |
+| 8 | follow_move_2 | 765 | 441/765 | -10.3% | -$391.84 | 30 | 2 | FAIL |
 | 9 | sports_underdog | 4488 | 1083/4488 | -11.0% | -$2455.90 | 31 | 0 | FAIL |
 | 10 | nothing_happens | 52 | 35/52 | -12.5% | -$32.40 | 15 | 1 | FAIL |
 | 11 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
@@ -107,4 +107,4 @@ No near-gaps today.
 
 Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-21 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
