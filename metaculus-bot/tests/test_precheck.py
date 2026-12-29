@@ -12,11 +12,9 @@ def _payload(*posts) -> dict:
     return {"count": len(posts), "results": list(posts)}
 
 
-def test_tournaments_match_the_library():
-    assert precheck.DEFAULT_TOURNAMENTS == (
-        str(MetaculusClient.CURRENT_AI_COMPETITION_ID),
-        str(MetaculusClient.CURRENT_MINIBENCH_ID),
-    )
+def test_tournaments_cover_spring_2027_fall_2026_and_minibench():
+    assert precheck.DEFAULT_TOURNAMENTS == ("33232", "33121", "minibench")
+    assert precheck.MINIBENCH == MetaculusClient.CURRENT_MINIBENCH_ID
 
 
 def test_url_asks_for_open_questions_in_one_tournament():

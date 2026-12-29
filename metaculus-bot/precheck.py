@@ -25,9 +25,15 @@ import urllib.parse
 import urllib.request
 
 API_URL = "https://www.metaculus.com/api/posts/"
-# Must match forecasting_tools.MetaculusClient.CURRENT_AI_COMPETITION_ID and
-# CURRENT_MINIBENCH_ID (tests/test_precheck.py checks this).
-DEFAULT_TOURNAMENTS = ("33121", "minibench")
+# The main (prize) tournament(s). main.py reads this too, so the check and
+# the bot always look at the same seasons. Spring 2027 FutureEval
+# (metaculus.com/tournament/spring-futureeval-2027/, questions from 25 Jan
+# 2027) is listed before Fall 2026, which adds no new questions but is kept
+# until it closes (~6 Jan 2027) so a late question is still answered.
+# Next season: put its project id first here.
+MAIN_TOURNAMENTS = (33232, 33121)
+MINIBENCH = "minibench"
+DEFAULT_TOURNAMENTS = tuple(str(t) for t in MAIN_TOURNAMENTS) + (MINIBENCH,)
 PAGE_SIZE = 100
 MAX_PAGES = 5
 
