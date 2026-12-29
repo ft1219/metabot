@@ -396,7 +396,8 @@ def test_markets_of_marks_augmented_events():
     assert lab.market_view(next(lab.markets_of([ev])), NOW)["negRiskAugmented"] is True
 
 
-def test_report_verdicts_are_judged_once_and_need_real_evidence():
+def test_report_verdicts_are_judged_once_and_need_real_evidence(monkeypatch):
+    monkeypatch.setitem(S.STRATEGIES["sure_thing"], "active", True)  # judged as a running rule here
     # 40 wins out of 40 at 80c: the prices alone would give that about 1 time in 7,000
     good = report.stats([{"cost": 4.0, "pnl": 1.0, "payout_if_won": 5.0, "settled_at": NOW + i * 86400} for i in range(40)])
     assert good["p_luck"] == pytest.approx(0.8 ** 40, rel=1e-3)
