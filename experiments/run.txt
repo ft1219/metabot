@@ -1,1 +1,3 @@
-score_report.py
+arena.py lookup
+arena.py run opus56 --limit 2 --max-usd 2
+arena.py run fable --scope minibench --limit 2 --max-usd 2

@@ -1,21 +1,70 @@
 name: Bot improvement experiments (throwaway, thread branch only)
-# Runs the script named in experiments/run.txt on each push to the thread
-# branch. Read-only on Metaculus; never posts forecasts. Removed before any PR.
+# Runs each line of experiments/run.txt (a script in experiments/ and its
+# arguments) on a push that changes that file, then saves experiments/data
+# back to this branch. Only resolved questions; never posts forecasts.
+# Removed before any pull request.
 on:
   push:
     branches: [claude/project-thread-wijd1i]
     paths: [experiments/run.txt]
+concurrency:
+  group: experiments
+  cancel-in-progress: false
 permissions:
-  contents: read
+  contents: write  # this branch's experiments/data only
+  actions: read
 jobs:
   experiment:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        id: setup-python
         with:
-          persist-credentials: false
-      - name: Run the experiment
-        run: python3 -u experiments/$(head -1 experiments/run.txt)
+          python-version: "3.11"
+      - name: Install poetry
+        uses: snok/install-poetry@v1
+        with:
+          virtualenvs-create: true
+          virtualenvs-in-project: true
+          installer-parallel: true
+      - name: Load cached dependencies
+        uses: actions/cache@v4
+        with:
+          path: metaculus-bot/.venv
+          key: venv-${{ runner.os }}-${{ steps.setup-python.outputs.python-version }}-${{ hashFiles('metaculus-bot/poetry.lock') }}
+      - name: Install dependencies
+        working-directory: metaculus-bot
+        run: poetry install --no-interaction --no-root
+      - name: Run the experiment lines
+        working-directory: metaculus-bot
+        run: |
+          failed=0
+          while IFS= read -r line; do
+            case "$line" in ''|'#'*) continue;; esac
+            echo "::group::$line"
+            # shellcheck disable=SC2086
+            poetry run python -u ../experiments/$line || failed=1
+            echo "::endgroup::"
+          done < ../experiments/run.txt
+          exit $failed
         env:
+          GH_TOKEN: ${{ github.token }}
           METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      - name: Save the data to this branch
+        if: always()
+        run: |
+          git config user.name "experiments"
+          git config user.email "actions@users.noreply.github.com"
+          git add experiments/data
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -q -m "Experiment data $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 5
+          done
+          exit 1
