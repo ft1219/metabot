@@ -290,7 +290,7 @@ class TournamentClient:
     CURRENT_AI_COMPETITION_ID = 33121
     CURRENT_MINIBENCH_ID = "minibench"
     CURRENT_METACULUS_CUP_ID = "cup"
-    OFFSETS = {33121: 0, "minibench": 10, "cup": 20, "bot-testing-area": 30}
+    OFFSETS = {33232: 0, 33121: 40, "minibench": 10, "cup": 20, "bot-testing-area": 30}
 
     def get_all_open_questions_from_tournament(self, tournament_id):
         return [
@@ -302,7 +302,7 @@ class TournamentClient:
 @pytest.mark.parametrize(
     "run_mode, strong_posts, cheap_posts",
     [
-        ("tournament", [1000, 1001], [1010, 1011]),
+        ("tournament", [1000, 1001, 1040, 1041], [1010, 1011]),
         ("metaculus_cup", [], [1020, 1021]),
         ("test_questions", [1030, 1031], []),
     ],

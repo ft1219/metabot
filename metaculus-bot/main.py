@@ -11,6 +11,7 @@ import dotenv
 
 # Runtime helpers (env validation, banners, dependency-warning suppression).
 import claude_month
+from precheck import MAIN_TOURNAMENTS
 from budget import BudgetedLlm, RunBudget
 from claude_api import ClaudeApiLlm, ClaudeApiStatus
 from openai_credit import OpenAiParserLlm, OpenAiStatus, parser_status
@@ -970,7 +971,9 @@ def load_questions(
     practice questions use the stronger one, so a test run checks that setup.
     """
     if run_mode == "tournament":
-        strong, errors = collect_questions(client, [client.CURRENT_AI_COMPETITION_ID])
+        # Our own list, not the library's CURRENT_AI_COMPETITION_ID, which
+        # moves to a new season only when forecasting-tools is upgraded.
+        strong, errors = collect_questions(client, list(MAIN_TOURNAMENTS))
         cheap, more_errors = collect_questions(client, [client.CURRENT_MINIBENCH_ID])
         return strong, cheap, errors + more_errors
     if run_mode == "metaculus_cup":
@@ -1261,7 +1264,7 @@ if __name__ == "__main__":
     )
 
     TOURNAMENT_URLS = {
-        "tournament": "https://www.metaculus.com/tournament/fall-futureeval-2026/",
+        "tournament": "https://www.metaculus.com/tournament/spring-futureeval-2027/",
         "metaculus_cup": "https://www.metaculus.com/tournament/metaculus-cup-fall-2026/",
         "test_questions": "https://www.metaculus.com/tournament/bot-testing-area/",
     }
