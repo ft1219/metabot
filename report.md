@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-29 20:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-29 20:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -11,7 +11,7 @@ Updated 2026-12-29 20:07 UTC. Each pretend trade is $5, bought at the real askin
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 5 | temp_observed_low | 0 | - | - | +$0.00 | 0 | 4 | too early |
-| 6 | coin_flip | 14001 | 6970/14001 | -3.1% | -$2181.63 | 54 | 294 | yardstick |
+| 6 | coin_flip | 14011 | 6974/14011 | -3.2% | -$2188.15 | 54 | 292 | yardstick |
 
 What each one does:
 
@@ -29,7 +29,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | low_temp_favourite | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-29 | -$1.66 |  |  | +$68.94 |
+| 2026-12-29 | -$1.66 |  |  | +$62.42 |
 | 2026-12-28 | +$4.48 |  |  | +$6.54 |
 | 2026-12-27 | -$7.57 |  |  | -$128.59 |
 | 2026-12-26 | -$8.98 |  |  | -$146.61 |
@@ -46,11 +46,11 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
-- 2026-12-29 coin_flip: Solana Up or Down - December 30, 6:40AM-6:45AM ET -> Up at 0.512 ($5.00)
+- 2026-12-29 coin_flip: Solana Up or Down - December 30, 4:50AM-4:55AM ET -> Up at 0.512 ($5.00)
 - 2026-12-29 low_temp_favourite: Will the lowest temperature in Shanghai be 6°C on December 30? -> Yes at 0.525 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-29 coin_flip: Spread: Nevada Wolf Pack (-23.5) -> South Dakota State Jackrabbits at 0.730 ($5.00)
+- 2026-12-29 coin_flip: Zcash Up or Down - December 29, 7:45PM-8:00PM ET -> Down at 0.512 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.627 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Austin be between 32°F and 33°F on December 29? -> Yes at 0.421 ($5.00)
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 38 (38 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
