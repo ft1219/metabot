@@ -1,17 +1,17 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-29 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-29 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 122 | 61/122 | +0.9% | +$5.63 | 12 | 17 | too early |
+| 1 | low_temp_favourite | 123 | 61/123 | +0.1% | +$0.63 | 12 | 16 | too early |
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
 | 5 | temp_observed_low | 0 | - | - | +$0.00 | 0 | 3 | too early |
-| 6 | coin_flip | 13939 | 6938/13939 | -3.2% | -$2198.90 | 54 | 293 | yardstick |
+| 6 | coin_flip | 13949 | 6943/13949 | -3.2% | -$2204.79 | 54 | 290 | yardstick |
 
 What each one does:
 
@@ -29,7 +29,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | low_temp_favourite | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-29 | +$3.34 |  |  | +$51.68 |
+| 2026-12-29 | -$1.66 |  |  | +$45.79 |
 | 2026-12-28 | +$4.48 |  |  | +$6.54 |
 | 2026-12-27 | -$7.57 |  |  | -$128.59 |
 | 2026-12-26 | -$8.98 |  |  | -$146.61 |
@@ -46,11 +46,11 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-29 coin_flip: Ethereum Up or Down - December 30, 2:15AM-2:20AM ET -> Down at 0.512 ($5.00)
+- 2026-12-29 coin_flip: LIU Sharks vs. Florida Gators: O/U 152.5 -> Over at 0.412 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.627 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Austin be between 32°F and 33°F on December 29? -> Yes at 0.421 ($5.00)
-- 2026-12-29 coin_flip: Solana Up or Down - December 29, 7:00PM-8:00PM ET -> Up at 0.512 ($5.00)
+- 2026-12-29 coin_flip: Hapoel Haifa FC vs. Maccabi Netanya FC: Draw at halftime? -> No at 0.632 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in Miami be between 54°F and 55°F on December 30? -> Yes at 0.402 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in New York City be between 40°F and 41°F on December 29? -> Yes at 0.901 ($5.00)
