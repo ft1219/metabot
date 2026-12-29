@@ -1,0 +1,2674 @@
+{
+ "46275": {
+  "status": "open",
+  "checked": "2026-12-29T09:41:51+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "How many inches of snow will fall in Central Park in December 2026?",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "46479": {
+  "status": "open",
+  "checked": "2026-12-29T09:41:56+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which of these western US cities will have Tesla Robotaxi service on December 31, 2026?",
+  "scheduled": "2026-12-31T00:00:00+00:00"
+ },
+ "46480": {
+  "status": "open",
+  "checked": "2026-12-29T09:42:01+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many mass shootings will the U.S. experience in December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46481": {
+  "status": "open",
+  "checked": "2026-12-29T09:42:05+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "How many executive orders will the US president sign during December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46482": {
+  "status": "open",
+  "checked": "2026-12-29T09:42:09+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many EU member states will the AI Act National Implementation tracker classify as having clear market surveillance and notifying authorities on January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46483": {
+  "status": "open",
+  "checked": "2026-12-29T09:42:13+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Donald Trump's approval rating reach a new low in the second half of December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46498": {
+  "status": "open",
+  "checked": "2026-12-29T09:42:18+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "By how many points will Kiko Llaneras beat the Community Prediction in the 2026 Fall Metaculus Cup?",
+  "scheduled": "2027-01-01T18:00:00+00:00"
+ },
+ "46552": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:22+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Jensen Huang deliver the keynote at Nvidia GTC Washington, D.C. before December 4, 2026?",
+  "scheduled": "2026-12-04T05:01:00+00:00"
+ },
+ "46608": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:26+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will at least one of the two Ir-192 sources stolen from the Rivers State radiography facility be publicly confirmed recovered by 28 November 2026?",
+  "scheduled": "2026-11-28T00:00:00+00:00"
+ },
+ "46609": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:31+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many confirmed U.S. measles cases for 2026 will CDC report in its November 27, 2026 update?",
+  "scheduled": "2026-11-27T18:00:00+00:00"
+ },
+ "46610": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:35+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the CBRT's November 2026 Financial Stability Report devote a dedicated box to the 2026 fund liquidations?",
+  "scheduled": "2026-11-27T15:00:00+00:00"
+ },
+ "46611": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:39+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Ituri province report at least 10 more new confirmed Ebola cases than Nord-Kivu province for 26 November 2026?",
+  "scheduled": "2026-11-27T18:00:00+00:00"
+ },
+ "46612": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:44+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Dan S. Sullivan publicly concede Alaska's 2026 U.S. Senate race by November 27, 2026?",
+  "scheduled": "2026-11-27T23:59:00+00:00"
+ },
+ "46613": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:48+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which party's member will GPS name as its candidate for Sarawak's Bawang Assan seat before nomination day on 28 November 2026?",
+  "scheduled": "2026-11-27T20:00:00+00:00"
+ },
+ "46614": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:52+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "What will be the last date for filing claims and objections in Delhi's SIR, as of November 27, 2026?",
+  "scheduled": "2026-11-27T18:30:00+00:00"
+ },
+ "46615": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:42:56+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "On Black Friday (November 27, 2026), what will be the deepest percentage-off discount advertised on the childrensplace.com homepage?",
+  "scheduled": "2026-11-27T23:00:00+00:00"
+ },
+ "46616": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:01+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many confirmed measles cases will Wisconsin DHS report for 2026 as of November 27, 2026?",
+  "scheduled": "2026-11-27T23:59:00+00:00"
+ },
+ "46617": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:05+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What 2026 cumulative dengue case count will Colombia's INS report in the latest weekly epidemiological bulletin published on or before 27 November 2026?",
+  "scheduled": "2026-11-28T05:00:00+00:00"
+ },
+ "46618": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:10+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many storms will the UK–Ireland–Netherlands storm-naming group have named by the end of 28 November 2026?",
+  "scheduled": "2026-11-28T23:59:00+00:00"
+ },
+ "46619": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:14+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will be the highest observed water level (ft above MLLW) at NOAA's La Jolla, CA tide gauge (station 9410230) on November 26-27, 2026?",
+  "scheduled": "2026-11-28T18:00:00+00:00"
+ },
+ "46620": {
+  "status": "annulled",
+  "checked": "2026-12-29T09:43:18+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the Banco Central del Paraguay announce a payment start date for ueno bank CDA holders by 28 November 2026?",
+  "scheduled": "2026-11-29T03:00:00+00:00"
+ },
+ "46621": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:22+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which film will win the Étoile d’Or at the 2026 Marrakech International Film Festival?",
+  "scheduled": "2026-11-29T00:00:00+00:00"
+ },
+ "46622": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:27+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "What will the first reported revenues after October 2026 be for Snowflake?",
+  "scheduled": "2026-12-02T00:00:00+00:00"
+ },
+ "46623": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:31+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will Salesforce report for GAAP diluted EPS for Q3 FY2027?",
+  "scheduled": "2026-12-03T00:00:00+00:00"
+ },
+ "46624": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:35+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Belgian State and Engie conclude an agreement for Belgium's acquisition of Engie's nuclear activities before December 14, 2026?",
+  "scheduled": "2026-12-14T00:00:00+00:00"
+ },
+ "46625": {
+  "status": "open",
+  "checked": "2026-12-29T09:43:40+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many trillion dollar companies will there be on December 18, 2026?",
+  "scheduled": "2026-12-19T00:00:00+00:00"
+ },
+ "46626": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:43:44+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many votes of no confidence will Thai PM Anutin Charnvirakul receive?",
+  "scheduled": "2026-12-23T00:00:00+00:00"
+ },
+ "46627": {
+  "status": "open",
+  "checked": "2026-12-29T09:43:49+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46628": {
+  "status": "open",
+  "checked": "2026-12-29T09:43:53+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the total TSA checkpoint passenger volumes during December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46629": {
+  "status": "open",
+  "checked": "2026-12-29T09:43:57+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46630": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:01+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many Clade I Mpox cases will have been reported in the US before 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46631": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:06+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Russian Foreign Minister Sergey Lavrov visit Florida in December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46632": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:10+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will a US governor, congressperson or cabinet member formally declare a 2028 presidential run before 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46633": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:14+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Senegal's National Assembly be dissolved before January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46634": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:18+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will be the water level of the Great Salt Lake on December 31, 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46635": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:22+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the average US 30-year Fixed-Rate Mortgage on December 31, 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46636": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:26+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the European Council reach a political agreement on the overall 2028-2034 Multiannual Financial Framework before January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46637": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:44:30+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which epidemiological week will be the onset week for the flu in HHS Region 8 in 2026-27?",
+  "scheduled": "2027-01-05T00:00:00+00:00"
+ },
+ "46638": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:34+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which epidemiological week will be the onset week for the flu in HHS Region 7 in 2026-27?",
+  "scheduled": "2027-01-05T00:00:00+00:00"
+ },
+ "46639": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:39+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which epidemiological week will be the onset week for the flu in HHS Region 5 in 2026-27?",
+  "scheduled": "2027-01-05T00:00:00+00:00"
+ },
+ "46717": {
+  "status": "open",
+  "checked": "2026-12-29T09:44:44+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will any of these high-ranking U.S. officials leave office before January 1, 2027?",
+  "scheduled": "2026-12-16T15:39:45+00:00"
+ },
+ "46751": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:44:48+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Donald Trump and Vladimir Putin meet in person or talk on the phone before January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46752": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:44:53+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will fiscal Q4 2026 GAAP diluted EPS be for Broadcom?",
+  "scheduled": "2026-12-11T00:00:00+00:00"
+ },
+ "46753": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:44:57+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the fuel loading of the Palisades Nuclear Generating Station's reactor core be completed before December 16, 2026?",
+  "scheduled": "2026-12-16T00:00:00+00:00"
+ },
+ "46754": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:45:01+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will Micron Technology’s GAAP operating income be for fiscal Q1 2027?",
+  "scheduled": "2026-12-18T00:00:00+00:00"
+ },
+ "46755": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:45:06+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Dune: Part Three gross domestically during its opening weekend?",
+  "scheduled": "2026-12-21T00:00:00+00:00"
+ },
+ "46756": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:10+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which of these companies will have the highest rank among their group on CompaniesMarketCap on December 28, 2026?",
+  "scheduled": "2026-12-27T00:00:00+00:00"
+ },
+ "46757": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:45:14+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Who will have the #1 lab rank on Arena AI's overall Text Arena leaderboard on December 27, 2026?",
+  "scheduled": "2026-12-27T00:00:00+00:00"
+ },
+ "46758": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:18+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which company will be the world's 2nd most valuable by market cap on December 29, 2026?",
+  "scheduled": "2026-12-29T00:00:00+00:00"
+ },
+ "46759": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:23+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will be the Paraguay River level at Asunción on December 31, 2026?",
+  "scheduled": "2026-12-31T00:00:00+00:00"
+ },
+ "46760": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:27+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Moderna and Merck's FDA application for intismeran autogene for melanoma be submitted before 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46761": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:31+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the lowest temperature at Summit, Greenland during December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46762": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:36+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Who will be ranked first in the Men's FIS Alpine Ski World Cup standings at the end of 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46763": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:40+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "How many Swiss regions will be classified as \"Very Dry\" or \"Extremely Dry\" according to the Swiss drought platform on January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46764": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:44+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many US banks will fail in December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46765": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:48+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Kuwait, the UAE, Qatar, Bahrain, Saudi Arabia, Oman or Jordan officially accuse Iran of a missile or drone strike targeting its territory in December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46766": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:53+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will Donald Trump's net approval be on December 31, 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46767": {
+  "status": "open",
+  "checked": "2026-12-29T09:45:57+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Sun have a spotless day during December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46768": {
+  "status": "open",
+  "checked": "2026-12-29T09:46:01+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will any North American country have a CDC travel advisory issued in December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46769": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:06+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
+  "scheduled": "2026-12-11T00:00:00+00:00"
+ },
+ "46770": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:11+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+  "scheduled": "2026-12-03T00:00:00+00:00"
+ },
+ "46771": {
+  "status": "open",
+  "checked": "2026-12-29T09:46:15+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will VVD withdraw from the Dutch government before January 1, 2027?",
+  "scheduled": "2027-01-01T17:00:00+00:00"
+ },
+ "46772": {
+  "status": "open",
+  "checked": "2026-12-29T09:46:19+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will Moderna's closing stock price be on December 31, 2026?",
+  "scheduled": "2027-01-02T17:00:00+00:00"
+ },
+ "46773": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:23+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Avengers: Doomsday set the all-time domestic gross opening weekend record?",
+  "scheduled": "2026-12-21T00:00:00+00:00"
+ },
+ "46802": {
+  "status": "open",
+  "checked": "2026-12-29T09:46:28+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
+  "scheduled": "2027-01-01T12:00:00+00:00"
+ },
+ "46803": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:31+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Who will win the 2026 NBA Cup?",
+  "scheduled": "2026-12-12T12:00:00+00:00"
+ },
+ "46804": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:35+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many awards will Grand Theft Auto VI win at The Game Awards 2026?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46813": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:40+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
+  "scheduled": "2026-12-09T00:00:00+00:00"
+ },
+ "46814": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:45+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
+  "scheduled": "2026-12-10T00:00:00+00:00"
+ },
+ "46815": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:49+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be AI cloud infrastructure provider Oracle's return on incremental invested capital for Q2 2027?",
+  "scheduled": "2026-12-15T00:00:00+00:00"
+ },
+ "46816": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:54+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be Oracle's free cash flow for the second quarter of fiscal 2027?",
+  "scheduled": "2026-12-15T00:00:00+00:00"
+ },
+ "46817": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:46:58+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
+  "scheduled": "2026-12-25T00:00:00+00:00"
+ },
+ "46818": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:47:02+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "What will the first reported earnings per share after November 2026 be for Micron?",
+  "scheduled": "2026-12-18T00:00:00+00:00"
+ },
+ "46819": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:47:06+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the average air quality index in Delhi on December 20, 2026?",
+  "scheduled": "2026-12-20T00:00:00+00:00"
+ },
+ "46820": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:10+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How many distinct critical CVEs will Epoch AI report as published in the December 8–21, 2026 time period?",
+  "scheduled": "2026-12-28T00:00:00+00:00"
+ },
+ "46821": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:14+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the UN General Assembly appoint a successor to António Guterres before December 29, 2026?",
+  "scheduled": "2026-12-29T00:00:00+00:00"
+ },
+ "46822": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:18+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
+  "scheduled": "2026-12-30T00:00:00+00:00"
+ },
+ "46823": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:22+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the Italian 10Y Bond Yield on December 30, 2026?",
+  "scheduled": "2026-12-31T00:00:00+00:00"
+ },
+ "46824": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:27+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46825": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:47:31+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the US and China extend their trade truce before 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46826": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:35+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be Lake Mead’s elevation at the end of 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46827": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:39+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46828": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:43+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the NASDAQ close below 22,000 during December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46829": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:47:47+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which will occur next in the FDA’s review of Camurus’s CAM2029 for acromegaly before January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46830": {
+  "status": "open",
+  "checked": "2026-12-29T09:47:51+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will OFAC authorize direct Venezuelan debt-restructuring negotiations before January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46831": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:47:55+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Anthropic's share price fall below $65 before December 22, 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46832": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:00+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the high yield be at the U.S. Treasury's 30-year bond reopening auction on December 10, 2026?",
+  "scheduled": "2026-12-10T22:00:00+00:00"
+ },
+ "46833": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:04+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the Tehran free-market US dollar sell rate be, in rials, on 10 December 2026?",
+  "scheduled": "2026-12-11T00:00:00+00:00"
+ },
+ "46834": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:08+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many Russian attacks will Ukraine's General Staff report in total in the Kostiantynivka sector for 10–11 December 2026?",
+  "scheduled": "2026-12-12T12:00:00+00:00"
+ },
+ "46835": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:13+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many cumulative suspected meningitis cases in Gaza since 1 October 2026 will OCHA's most recent situation report published before 12 December 2026 report?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46836": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:17+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will any of SCB's headline November 2026 CPIF or CPIF-XE figures differ from the 4 December flash estimate?",
+  "scheduled": "2026-12-11T07:30:00+00:00"
+ },
+ "46837": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:22+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the U.S. federal budget deficit for November 2026 be, as reported in the Monthly Treasury Statement (in billions of dollars)?",
+  "scheduled": "2026-12-10T23:00:00+00:00"
+ },
+ "46838": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:26+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will be the overall bid-to-cover ratio of Spain's Bonos y Obligaciones auction on 10 December 2026?",
+  "scheduled": "2026-12-11T00:00:00+00:00"
+ },
+ "46839": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:30+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will be the highest report number in the IACR ePrint 2026 archive published before December 11, 2026?",
+  "scheduled": "2026-12-11T00:00:00+00:00"
+ },
+ "46840": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:34+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Oracle's 5-year CDS spread be at or above 400 basis points on 10 December 2026?",
+  "scheduled": "2026-12-11T00:00:00+00:00"
+ },
+ "46841": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:38+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many cumulative confirmed Ebola cases will DR Congo's INSP report for 9 December 2026?",
+  "scheduled": "2026-12-11T00:00:00+00:00"
+ },
+ "46842": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:42+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the Houthis claim or be reported to have attacked a Saudi Red Sea port between 10 and 11 December 2026?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46843": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:46+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Kyrgyzstan's CEC have officially registered at least one presidential candidate before 11 December 2026?",
+  "scheduled": "2026-12-10T20:00:00+00:00"
+ },
+ "46844": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:50+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will Bolivia's official exchange rate (BCB TCO, Bs/USD) be on December 11, 2026?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46845": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:54+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What percentage of California's area will the U.S. Drought Monitor map released on December 10, 2026 show as abnormally dry or in drought (D0–D4)?",
+  "scheduled": "2026-12-11T00:00:00+00:00"
+ },
+ "46846": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:48:58+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many of the seven Centre Party MPs who voted against Ulf Kristersson on 30 November 2026 will no longer be listed as Centre Party members in the Riksdag on 11 December 2026?",
+  "scheduled": "2026-12-11T23:00:00+00:00"
+ },
+ "46847": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:02+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will Brazil's IPCA month-on-month inflation be for November 2026?",
+  "scheduled": "2026-12-11T18:00:00+00:00"
+ },
+ "46848": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:07+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will South Korea's year-over-year export growth be for December 1–10, 2026, as reported by the Korea Customs Service?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46849": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:11+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will SpaceX's (SPCX) closing price be on December 11, 2026?",
+  "scheduled": "2026-12-11T23:00:00+00:00"
+ },
+ "46850": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:15+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the 10-year Treasury par yield be at or above 5.00% on December 11, 2026?",
+  "scheduled": "2026-12-11T22:00:00+00:00"
+ },
+ "46851": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:19+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many combat clashes will Ukraine's General Staff report for 10 December 2026?",
+  "scheduled": "2026-12-11T08:00:00+00:00"
+ },
+ "46852": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:24+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Integris Medtech's shares close above ₹540 on their NSE listing day (11 December 2026)?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46853": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:28+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will the daily international sunspot number be for 10 December 2026?",
+  "scheduled": "2026-12-11T18:00:00+00:00"
+ },
+ "46854": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:33+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the New England Patriots beat the Minnesota Vikings in their Week 14 game on December 10, 2026?",
+  "scheduled": "2026-12-11T06:00:00+00:00"
+ },
+ "46855": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:37+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the UKHSA weekly COVID-19 hospital admission rate for England be in the surveillance report published 10 December 2026?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46856": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:41+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many earthquakes of magnitude 2.0 or greater will the USGS record within 30 km of the 28 November 2026 Manhattan Beach epicenter during 10 December 2026 (UTC)?",
+  "scheduled": "2026-12-11T18:00:00+00:00"
+ },
+ "46857": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:45+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will Argentina's riesgo país (JP Morgan EMBI spread) close at on December 11, 2026, according to Rava Bursátil?",
+  "scheduled": "2026-12-12T00:00:00+00:00"
+ },
+ "46859": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:50+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many attack drones will Russia launch at Ukraine during the night of 10–11 December 2026, according to Ukraine's Air Force?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46861": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:54+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will President Lee Jae-myung's job approval rating be 42% or higher in Gallup Korea's December 11, 2026 poll?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46863": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:49:59+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "What will be the highest planetary K index (Kp) recorded on 10 December 2026 (UTC)?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46865": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:03+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many orbital launch attempts will lift off worldwide between 00:00 UTC on 10 December and 12:00 UTC on 11 December 2026?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46867": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:07+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will the ONS's first estimate of month-on-month UK GDP growth be for October 2026?",
+  "scheduled": "2026-12-11T09:00:00+00:00"
+ },
+ "46869": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:11+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Swara Baby Products close above ₹111 per share on the NSE on December 11, 2026?",
+  "scheduled": "2026-12-11T14:30:00+00:00"
+ },
+ "46871": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:15+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will the IEA's December 2026 Oil Market Report estimate for Russia's November 2026 crude oil production be?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46873": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:20+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will USD1's circulating supply be on December 11, 2026?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46875": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:24+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Norse Atlantic ASA's (OSE: NORSE) closing share price on 11 December 2026 be at or above NOK 0.020?",
+  "scheduled": "2026-12-12T12:00:00+00:00"
+ },
+ "46877": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:29+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will Argentina's dólar blue sell rate be on December 11, 2026?",
+  "scheduled": "2026-12-12T00:00:00+00:00"
+ },
+ "46879": {
+  "status": "annulled",
+  "checked": "2026-12-29T09:50:34+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Deshaun Watson have undergone surgery on his injured left knee before December 11, 2026?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46880": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:38+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the bankruptcy court enter an order granting airBaltic's priming motion before December 11, 2026?",
+  "scheduled": "2026-12-11T21:00:00+00:00"
+ },
+ "46881": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:42+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "By December 11, 2026, will a new four-way (US–Ukraine–Russia–Europe) round of Ukraine peace talks have been publicly given a specific start date on or before December 31, 2026?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46882": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:47+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the Coinbase WLFI/USD price be at 12:00 UTC on December 11, 2026?",
+  "scheduled": "2026-12-11T12:15:00+00:00"
+ },
+ "46883": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:50+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Putin say at his December 10, 2026 year-end press conference that he will personally attend the G20 summit in Miami?",
+  "scheduled": "2026-12-11T12:00:00+00:00"
+ },
+ "46884": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:55+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the Assemblée nationale adopt the anti-foreign-interference bill at first reading by the end of its sitting of 11 December 2026?",
+  "scheduled": "2026-12-11T23:00:00+00:00"
+ },
+ "46885": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:50:59+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the SDNY bankruptcy court have entered an order authorizing airBaltic's Tranche 2 or Tranche 3 DIP borrowing by 11:59 p.m. ET on December 11, 2026?",
+  "scheduled": "2026-12-12T04:59:00+00:00"
+ },
+ "46886": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:04+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many companies will be removed from the Nasdaq-100 Index in the December 2026 annual reconstitution?",
+  "scheduled": "2026-12-12T12:00:00+00:00"
+ },
+ "46887": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:08+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will cumulative flu vaccine uptake among adults aged 65 and over in England be in UKHSA's report published on 10 December 2026?",
+  "scheduled": "2026-12-11T17:00:00+00:00"
+ },
+ "46888": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:12+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will US spot bitcoin ETFs record more than $400 million in net outflows on 10 December 2026?",
+  "scheduled": "2026-12-11T23:00:00+00:00"
+ },
+ "46889": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:16+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will at least 10 of Quebec's 127 MNAs have taken the oath of allegiance to King Charles III by December 11, 2026?",
+  "scheduled": "2026-12-12T04:59:00+00:00"
+ },
+ "46890": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:20+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Cho Hee-dae still be exercising the duties of Chief Justice of South Korea as of December 11, 2026?",
+  "scheduled": "2026-12-12T00:00:00+00:00"
+ },
+ "46891": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:24+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Prime Minister Tarique Rahman hold a formal dialogue meeting with Bangladesh Jamaat-e-Islami or the 11-party alliance it leads before 12 December 2026?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46892": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:29+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the LBMA Gold Price PM be on Friday, December 11, 2026?",
+  "scheduled": "2026-12-12T12:00:00+00:00"
+ },
+ "46893": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:33+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Alberto Núñez Feijóo and Santiago Abascal meet in person before 12 December 2026?",
+  "scheduled": "2026-12-12T22:59:00+00:00"
+ },
+ "46894": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:37+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the Cleveland Browns have at least four quarterbacks on their 53-man active roster on December 11, 2026?",
+  "scheduled": "2026-12-11T21:00:00+00:00"
+ },
+ "46895": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:42+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "As of December 11, 2026, will NASA report that Voyager 1 is again transmitting science or engineering data?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46896": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:46+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will Bitcoin's USD price be at the close of December 11, 2026 (UTC)?",
+  "scheduled": "2026-12-12T12:00:00+00:00"
+ },
+ "46897": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:50+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the United States have officially invited Ukraine to the Miami G20 Leaders' Summit before December 12, 2026?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46898": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:54+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which chambers will have passed the FY2027 NDAA compromise by December 11, 2026?",
+  "scheduled": "2026-12-12T04:59:00+00:00"
+ },
+ "46899": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:51:58+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will a bill on the oath to the King be introduced in Quebec's National Assembly on or before December 11, 2026?",
+  "scheduled": "2026-12-11T23:59:00+00:00"
+ },
+ "46900": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:52:02+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "What will be the next U.S. federal funding deadline set by appropriations legislation enacted by 11:59 p.m. ET on December 11, 2026?",
+  "scheduled": "2026-12-12T04:59:00+00:00"
+ },
+ "46901": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:52:06+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the Constitutional Court of Korea publicly designate a lead justice (주심 재판관) for the impeachment of Supreme Court Chief Justice Cho Hee-dae by December 12, 2026?",
+  "scheduled": "2026-12-12T15:00:00+00:00"
+ },
+ "46902": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:52:10+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will a federal funding lapse (shutdown) be in effect at 12:00 p.m. EST on December 12, 2026?",
+  "scheduled": "2026-12-12T18:00:00+00:00"
+ },
+ "46913": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:14+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "scheduled": "2026-12-18T21:00:00+00:00"
+ },
+ "46914": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:52:18+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 7 - Dec 18 (wider range))",
+  "scheduled": "2026-12-18T21:00:00+00:00"
+ },
+ "46915": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:22+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "scheduled": "2026-12-18T21:00:00+00:00"
+ },
+ "46916": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:27+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "scheduled": "2026-12-18T21:00:00+00:00"
+ },
+ "46917": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:31+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "scheduled": "2026-12-18T21:00:00+00:00"
+ },
+ "46918": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:35+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "scheduled": "2026-12-18T21:00:00+00:00"
+ },
+ "46919": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:40+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026? (Dec 7 - Dec 18)",
+  "scheduled": "2026-12-18T21:00:00+00:00"
+ },
+ "46920": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:44+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 7 - Dec 18)",
+  "scheduled": "2026-12-18T21:00:00+00:00"
+ },
+ "46929": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:49+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What first round vote share will Radomir Saičić win in the 2026 Serbian presidential election?",
+  "scheduled": "2027-01-03T23:59:00+00:00"
+ },
+ "46930": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:52:53+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "How many regions in England will have Cold-Health Alerts on December 28, 2026?",
+  "scheduled": "2026-12-28T09:00:00+00:00"
+ },
+ "46931": {
+  "status": "open",
+  "checked": "2026-12-29T09:52:57+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the weekly overall influenza hospital admission rate in England for week commencing December 21, 2026?",
+  "scheduled": "2026-12-31T17:00:00+00:00"
+ },
+ "46934": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:02+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will USCBP report greater than 11 thousand southwest border encounters for November 2026?",
+  "scheduled": "2026-12-15T00:00:00+00:00"
+ },
+ "46935": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:06+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will NIKE report as its GAAP diluted earnings per share for Q2 FY2027?",
+  "scheduled": "2026-12-17T00:00:00+00:00"
+ },
+ "46936": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:11+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the 2026 G20 Miami summit result in a leaders' declaration adopted by consensus before December 20, 2026?",
+  "scheduled": "2026-12-20T00:00:00+00:00"
+ },
+ "46937": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:16+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will Lake Okeechobee's daily stage (feet, NGVD29) be on December 21, 2026, according to the USACE Jacksonville District?",
+  "scheduled": "2026-12-21T00:00:00+00:00"
+ },
+ "46938": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:20+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46939": {
+  "status": "open",
+  "checked": "2026-12-29T09:53:25+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the French Parliament pass the 2027 national budget by vote before 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46940": {
+  "status": "open",
+  "checked": "2026-12-29T09:53:30+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Who will be the next UN Secretary-General?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46941": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:34+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be Russia's official US Dollar/Russian Ruble exchange rate on December 22, 2026?",
+  "scheduled": "2026-12-23T00:00:00+00:00"
+ },
+ "46942": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:39+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the UK Maritime Trade Operations recent incidents portal record at least 4 ship attacks in the vicinity of Iran in the second complete week of December 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "46943": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:43+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
+  "scheduled": "2026-12-25T00:00:00+00:00"
+ },
+ "46944": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:47+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "What will be Voyager 1's data-return status as of December 23, 2026?",
+  "scheduled": "2026-12-27T00:00:00+00:00"
+ },
+ "46945": {
+  "status": "open",
+  "checked": "2026-12-29T09:53:51+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will US Christmas air travel in 2026 set a new record?",
+  "scheduled": "2026-12-28T00:00:00+00:00"
+ },
+ "46946": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:53:56+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will South Korea export more than US$75 billion in goods in the first 20 days of December 2026?",
+  "scheduled": "2026-12-30T00:00:00+00:00"
+ },
+ "46947": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:00+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the Japanese 10Y Bond Yield on December 30, 2026?",
+  "scheduled": "2026-12-31T00:00:00+00:00"
+ },
+ "46948": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:04+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "How many days will Colorado City experience rain during the last 10 days of 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46949": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:08+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Ukraine President official website report in December 2026 the release of at least 1,000 Ukrainian captives from Russia?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46950": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:13+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What percentage of AI Gateway requests will DeepSeek have on December 30, 2026 according to Vercel?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "46951": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:17+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the SEC publicly consider requiring filers to use the term \"super intelligence\" before January 7, 2027?",
+  "scheduled": "2027-01-07T00:00:00+00:00"
+ },
+ "46952": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:21+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the highest score in the Fall 2026 FutureEval Bot Tournament be higher than in the previous tournament?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "46966": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:54:25+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?",
+  "scheduled": "2027-01-01T23:59:00+00:00"
+ },
+ "47039": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:29+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Steam set a new record for concurrent users during its 2026 Winter Sale?",
+  "scheduled": "2027-01-05T00:00:00+00:00"
+ },
+ "47040": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:54:33+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Radomir Saičić win the 2026 Serbian Presidential Election in the 1st round?",
+  "scheduled": "2026-12-28T00:00:00+00:00"
+ },
+ "47041": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:54:37+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "What federal sentence will Luigi Mangione receive before January 7, 2027?",
+  "scheduled": "2026-12-21T00:00:00+00:00"
+ },
+ "47042": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:54:41+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will Turkey's Consumer Confidence Index be for December 2026?",
+  "scheduled": "2026-12-21T00:00:00+00:00"
+ },
+ "47043": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:45+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will US seasonally-adjusted initial jobless claims be for the week of December 26, 2026?",
+  "scheduled": "2026-12-31T00:00:00+00:00"
+ },
+ "47044": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:49+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the US High Yield Option-Adjusted Spread rise during December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47045": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:54+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will Anthropic's (Nasdaq: ANT) closing share price be on December 31, 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47046": {
+  "status": "open",
+  "checked": "2026-12-29T09:54:58+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will China's Manufacturing PMI rise during December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47047": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:03+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Nvidia's market capitalization be higher than Alphabet's at the close of trading on December 31, 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47048": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:06+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will OpenAI announce the final close of its ~$20B funding round (at a valuation of at least $1.25T) before January 1, 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47049": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:11+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will there be 50 or more PLA incursions into Taiwan's ADIZ in the final week of December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47050": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:15+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will the total stablecoin market capitalization be on December 31, 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47051": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:18+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many additional US states will enter litigation against Kalshi or Polymarket during December 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47052": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:23+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "Which lab's model will rank #1 on the LMArena (arena.ai) Text leaderboard (overall, default view) on January 5, 2027?",
+  "scheduled": "2027-01-05T00:00:00+00:00"
+ },
+ "47053": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:27+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will AMD announce a Zen 6 desktop Ryzen processor before January 6, 2027?",
+  "scheduled": "2027-01-06T00:00:00+00:00"
+ },
+ "47054": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:31+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Anthropic make a successor to Claude Opus 5.5 or Claude Fable 5.2 generally available before January 7, 2027?",
+  "scheduled": "2027-01-07T00:00:00+00:00"
+ },
+ "47055": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:35+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Nvidia announce a GeForce RTX 50 SUPER desktop graphics card before January 7, 2027?",
+  "scheduled": "2027-01-07T00:00:00+00:00"
+ },
+ "47056": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:39+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Ninth Circuit issue its decision in xAI's appeal challenging California's AB 2013 (generative-AI training-data transparency law) before January 8, 2027?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47057": {
+  "status": "open",
+  "checked": "2026-12-29T09:55:43+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "main",
+  "title": "How many Democratic members-elect will vote for someone other than Hakeem Jeffries or answer “Present” on the first Speaker ballot of the 120th Congress?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47068": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:55:48+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will be the highest temperature reported at Tocumen Airport (MPTO), Panama City, in METAR/SPECI observations from 05:00 to 23:59 UTC on 24 December 2026?",
+  "scheduled": "2026-12-24T23:59:00+00:00"
+ },
+ "47069": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:55:52+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many combined total yards will the Packers and Bears gain in their Christmas Day game on December 25, 2026?",
+  "scheduled": "2026-12-25T23:00:00+00:00"
+ },
+ "47070": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:55:57+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What percent of the 1991–2020 median will Upper Colorado River Basin snowpack be on December 25, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47071": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:01+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the S&P 500 close above 7,000 on 24 December 2026 (NYSE/Nasdaq early-close session)?",
+  "scheduled": "2026-12-24T23:00:00+00:00"
+ },
+ "47072": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:05+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will Deribit's ETH-USD delivery price be on 25 December 2026?",
+  "scheduled": "2026-12-25T09:00:00+00:00"
+ },
+ "47073": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:09+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many HPAI cases in poultry and other captive birds will England have confirmed in the 2026-27 season by 24 December 2026?",
+  "scheduled": "2026-12-24T23:59:00+00:00"
+ },
+ "47074": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:14+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "What volcano alert level will USGS HVO list for Kīlauea in the daily update issued on December 25, 2026?",
+  "scheduled": "2026-12-25T22:00:00+00:00"
+ },
+ "47075": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:18+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which model will be ranked #1 in the Overall category of LMArena's Text Arena leaderboard as of December 26, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47076": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:22+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the ETH/BTC ratio be at Deribit's 25 December 2026 quarterly settlement?",
+  "scheduled": "2026-12-25T09:00:00+00:00"
+ },
+ "47077": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:27+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will the minimum temperature at Central Park be on December 24, 2026?",
+  "scheduled": "2026-12-25T06:30:00+00:00"
+ },
+ "47078": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:31+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the Paraguay River level at Asunción be on 24 December 2026?",
+  "scheduled": "2026-12-24T21:00:00+00:00"
+ },
+ "47079": {
+  "status": "open",
+  "checked": "2026-12-29T09:56:35+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the Treasury General Account balance be for the week ended December 23, 2026, as reported in the H.4.1 released December 24, 2026?",
+  "scheduled": "2026-12-24T22:00:00+00:00"
+ },
+ "47080": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:39+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will be the December 2026 year-on-year change in the Tokyo 23-ward CPI excluding fresh food (\"core\"), as first published on 25 December 2026?",
+  "scheduled": "2026-12-24T23:30:00+00:00"
+ },
+ "47081": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:44+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which parties will hold the speaker and deputy speaker posts of the New Taipei City Council after the 25 December 2026 election?",
+  "scheduled": "2026-12-25T12:00:00+00:00"
+ },
+ "47082": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:49+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the ICE Brent February 2027 futures settlement price be on 24 December 2026?",
+  "scheduled": "2026-12-25T12:00:00+00:00"
+ },
+ "47083": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:53+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will be the highest number of outage queues (черги) in Ukrenergo's announced hourly outage schedules for 25 December 2026?",
+  "scheduled": "2026-12-25T23:00:00+00:00"
+ },
+ "47084": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:56:58+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will an M4.0 or larger earthquake occur within 175 km of the 30 November 2026 M7.4 Aleutian epicenter between 2026-12-24 00:00 UTC and 2026-12-25 12:00 UTC?",
+  "scheduled": "2026-12-25T18:00:00+00:00"
+ },
+ "47085": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:02+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will SpaceXAI release Grok 4.8 to its public API before December 26, 2026?",
+  "scheduled": "2026-12-25T23:59:00+00:00"
+ },
+ "47086": {
+  "status": "open",
+  "checked": "2026-12-29T09:57:07+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will currency in circulation exceed $2,535 billion in the H.4.1 released December 24, 2026?",
+  "scheduled": "2026-12-24T22:00:00+00:00"
+ },
+ "47087": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:11+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "In which price range will the ICE EUA December 2027 futures settle on 24 December 2026?",
+  "scheduled": "2026-12-24T18:00:00+00:00"
+ },
+ "47088": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:15+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will UKMTO report Bab el-Mandeb transits at least 16% below pre-22 July 2026 levels in its late-December 2026 weekly overview?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47089": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:19+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Who will be sworn in as Yunlin County magistrate on December 25, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47090": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:23+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will Avengers: Doomsday gross domestically on Christmas Eve (December 24, 2026)?",
+  "scheduled": "2026-12-25T23:59:00+00:00"
+ },
+ "47091": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:28+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will be the total precipitation recorded at Brest-Guipavas on 25 December 2026 (mm)?",
+  "scheduled": "2026-12-26T12:00:00+00:00"
+ },
+ "47092": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:33+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Linux Mint 27 \"Adrien\" be released on or before December 25, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47093": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:37+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the Kuomintang's nominee for Speaker of the Taipei City Council receive at least 32 votes in the first round of voting on December 25, 2026?",
+  "scheduled": "2026-12-25T12:00:00+00:00"
+ },
+ "47094": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:42+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will be the total Eurojackpot stake (Spieleinsatz) for the Friday 25 December 2026 draw?",
+  "scheduled": "2026-12-25T23:00:00+00:00"
+ },
+ "47095": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:46+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Giannis Antetokounmpo score 30 or more points in the Heat–Celtics Christmas Day game on December 25, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47096": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:51+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many poultry-farm HPAI cases will Japan have reported in the 2026–27 season by 25 December 2026?",
+  "scheduled": "2026-12-25T15:00:00+00:00"
+ },
+ "47097": {
+  "status": "open",
+  "checked": "2026-12-29T09:57:55+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which of the following will WHO's Western Pacific avian influenza weekly update Number 1076 (expected 25 December 2026) report?",
+  "scheduled": "2026-12-25T00:00:00+00:00"
+ },
+ "47098": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:57:59+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Minneapolis–St. Paul International Airport report at least 1 inch of snow depth on December 25, 2026 (a 'white Christmas')?",
+  "scheduled": "2026-12-26T12:00:00+00:00"
+ },
+ "47099": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:04+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will Dune: Part Three's India net collection be on Thursday, 24 December 2026?",
+  "scheduled": "2026-12-25T12:30:00+00:00"
+ },
+ "47100": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:08+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will emergency (аварійні) power outages be in effect in Kharkiv Oblast at any point on December 25, 2026?",
+  "scheduled": "2026-12-25T22:00:00+00:00"
+ },
+ "47101": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:12+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the Houthis claim responsibility for an attack on Riyadh city or Riyadh Province on December 24 or 25, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47102": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:17+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many cumulative confirmed Bundibugyo Ebola cases will the DRC's INSP bulletin for 23 December 2026 report?",
+  "scheduled": "2026-12-25T23:59:00+00:00"
+ },
+ "47103": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:21+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will at least 1 inch of snow be on the ground at Missoula Montana Airport on the morning of December 25, 2026?",
+  "scheduled": "2026-12-26T18:00:00+00:00"
+ },
+ "47104": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:25+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will measurable rain (≥1.0 mm) be recorded at Tocumen International Airport on 24 December 2026?",
+  "scheduled": "2026-12-25T18:00:00+00:00"
+ },
+ "47105": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:29+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will at least one person be reported killed or injured in Saudi Arabia by a Houthi aerial attack on 24–25 December 2026?",
+  "scheduled": "2026-12-26T23:59:00+00:00"
+ },
+ "47106": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:34+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the Deribit BTC_USD index settlement price be at the 25DEC26 expiry (08:00 UTC on 25 December 2026)?",
+  "scheduled": "2026-12-25T08:00:00+00:00"
+ },
+ "47107": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:39+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Binghamton, NY, report at least 1 inch of snow on the ground on December 25, 2026?",
+  "scheduled": "2026-12-25T23:59:00+00:00"
+ },
+ "47108": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:43+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many Sheveluch volcanic ash advisories will Tokyo VAAC itself issue between 00:00 UTC on 24 December and 23:59 UTC on 25 December 2026?",
+  "scheduled": "2026-12-26T12:00:00+00:00"
+ },
+ "47109": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:48+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will the Paraná River level at the Santa Fe port be on 25 December 2026?",
+  "scheduled": "2026-12-25T18:00:00+00:00"
+ },
+ "47110": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:52+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which film will post the highest domestic box office gross on Christmas Day 2026 (Friday, December 25), excluding Avengers: Doomsday?",
+  "scheduled": "2026-12-26T15:00:00+00:00"
+ },
+ "47111": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:58:57+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the spot silver (XAG/USD) closing price be on 24 December 2026?",
+  "scheduled": "2026-12-25T12:00:00+00:00"
+ },
+ "47112": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:01+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many UKMTO 'Attack' alerts will be recorded with incident dates of 24 or 25 December 2026 in the UKMTO Voluntary Reporting Area?",
+  "scheduled": "2026-12-26T23:59:00+00:00"
+ },
+ "47113": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:06+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many points will LeBron James score in the 76ers at Lakers game on December 25, 2026?",
+  "scheduled": "2026-12-26T08:00:00+00:00"
+ },
+ "47114": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:10+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the 850 hPa temperature at Pratica di Mare (central Italy) be below 0 °C at 12:00 UTC on 25 December 2026?",
+  "scheduled": "2026-12-25T18:00:00+00:00"
+ },
+ "47115": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:15+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many cumulative laboratory-confirmed Nipah cases will Telangana have reported as of December 26, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47116": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:20+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the Denver Broncos beat the Buffalo Bills in their Week 16 game on December 25, 2026?",
+  "scheduled": "2026-12-26T12:00:00+00:00"
+ },
+ "47117": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:24+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many combat clashes will the Ukrainian General Staff report on December 25, 2026 — the middle day of the proposed Christmas ceasefire?",
+  "scheduled": "2026-12-26T09:00:00+00:00"
+ },
+ "47118": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:29+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the last JINSA Iran War Update published on or before 25 December 2026 report at least 800 Iranian missiles and drones launched since 7 July 2026?",
+  "scheduled": "2026-12-25T23:59:00+00:00"
+ },
+ "47119": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:33+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Yemen's internationally recognised government military claim 60 or more air strikes against Houthi targets in a single statement on 24 or 25 December 2026?",
+  "scheduled": "2026-12-26T12:00:00+00:00"
+ },
+ "47120": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:37+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will any of the five major Prairie airports record at least 2 cm of snowfall on December 25, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47121": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:41+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many distinct organizations will be represented among the top 5 models in OpenRouter's daily token rankings for December 25, 2026?",
+  "scheduled": "2026-12-26T00:00:00+00:00"
+ },
+ "47122": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:45+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Minneapolis–St. Paul International Airport record at least 0.1 inch of snowfall on December 24 or December 25, 2026?",
+  "scheduled": "2026-12-26T18:00:00+00:00"
+ },
+ "47123": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:50+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Liverpool be in the top three of the Premier League table at the end of 26 December 2026?",
+  "scheduled": "2026-12-26T23:59:00+00:00"
+ },
+ "47124": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:54+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Anthropic publish at least one Claude changelog entry dated December 24 or 25, 2026?",
+  "scheduled": "2026-12-26T12:00:00+00:00"
+ },
+ "47125": {
+  "status": "resolved",
+  "checked": "2026-12-29T09:59:58+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will a named tropical cyclone be present in the South Pacific (RSMC Nadi area of responsibility) at any point between 24 and 26 December 2026?",
+  "scheduled": "2026-12-26T23:59:00+00:00"
+ },
+ "47126": {
+  "status": "resolved",
+  "checked": "2026-12-29T10:00:03+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "On December 26, 2026, which model will SpaceXSI's (formerly xAI) developer docs list as its flagship model?",
+  "scheduled": "2026-12-26T23:59:00+00:00"
+ },
+ "47127": {
+  "status": "resolved",
+  "checked": "2026-12-29T10:00:08+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will WHO publish a Disease Outbreak News item on the Telangana Nipah outbreak before 27 December 2026?",
+  "scheduled": "2026-12-26T23:59:00+00:00"
+ },
+ "47171": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:12+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Gold Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 18 - Jan 1)",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "47172": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:17+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 21 - Jan 1 (wider range))",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "47173": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:22+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Nasdaq-100 Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "47174": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:26+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Nvidia's stock price returns exceed Microsoft's in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "47175": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:31+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the maximum intraday value of the VIX over these biweekly periods in Q4 2026? (Dec 21 - Jan 1)",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "47176": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:35+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Nvidia's stock price returns exceed Apple's in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "47177": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:39+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How much will Crude Oil Futures total price returns exceed S&P 500 Futures in these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "47178": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:43+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will be the ending value of the UST 10Y Yield for these biweekly periods of Q4 2026? (Dec 21 - Jan 1)",
+  "scheduled": "2027-01-01T21:00:00+00:00"
+ },
+ "47230": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:47+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Congress pass an FY2027 NDAA containing new AI-chip export-control restrictions before 2027?",
+  "scheduled": "2027-01-03T02:59:00+00:00"
+ },
+ "47243": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:51+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will any Democrat file with the Kentucky Secretary of State to run for Attorney General before the January 8, 2027 filing deadline?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47244": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:55+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will North Korea's Supreme People's Assembly elect a Chairman of its Standing Committee between December 24, 2026 and January 7, 2027?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47245": {
+  "status": "open",
+  "checked": "2026-12-29T10:00:59+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Levent Alpöge's \"anonymous-for-now\" collaborator on the December 2026 abc conjecture proofs be publicly named between December 24, 2026 and January 7, 2027?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47246": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:04+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Lean FRO and/or the Mathlib Initiative publish a statement confirming OpenAI's Lean proof of the extended Riemann hypothesis between December 24, 2026 and January 7, 2027?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47247": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:09+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Case-Shiller home price index for Tampa rise year over year in October 2026?",
+  "scheduled": "2026-12-29T00:00:00+00:00"
+ },
+ "47248": {
+  "status": "resolved",
+  "checked": "2026-12-29T10:01:13+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Bank of Japan’s December 2026 Summary of Opinions use the word “neutral” at least five times?",
+  "scheduled": "2026-12-28T00:00:00+00:00"
+ },
+ "47249": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:17+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will the Case-Shiller home price index for Phoenix fall year over year in October 2026?",
+  "scheduled": "2026-12-29T00:00:00+00:00"
+ },
+ "47250": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:21+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Arbor Realty Trust declare dividends on all of its Series D, E and F preferred stock between December 20, 2026 and January 7, 2027?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47251": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:25+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will a Met Office snow or ice warning be in force anywhere in the UK on New Year’s Day 2027?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47252": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:30+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will be the closing price of Praxis Precision Medicines (NASDAQ: PRAX) stock on December 29, 2026?",
+  "scheduled": "2026-12-29T00:00:00+00:00"
+ },
+ "47253": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:34+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Maariv publish a Lazar Research Knesset seat projection from December 26, 2026 through January 6, 2027?",
+  "scheduled": "2027-01-07T00:00:00+00:00"
+ },
+ "47254": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:38+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will Lenovo (including Motorola) announce AI smart glasses with a price or availability date for a market outside mainland China before January 8, 2027?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47255": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:41+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "How many entries into Romania by Ukrainian citizens will the Romanian Border Police record on December 29, 2026?",
+  "scheduled": "2026-12-30T00:00:00+00:00"
+ },
+ "47256": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:46+00:00",
+  "type": "NumericQuestion",
+  "tournament": "main",
+  "title": "What will voter turnout be in the first round of Serbia’s December 2026 presidential election?",
+  "scheduled": "2027-01-07T00:00:00+00:00"
+ },
+ "47257": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:50+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will Turkey's annual core CPI inflation (special CPI aggregate indicator C) be for December 2026, as published by TURKSTAT?",
+  "scheduled": "2027-01-04T00:00:00+00:00"
+ },
+ "47258": {
+  "status": "open",
+  "checked": "2026-12-29T10:01:55+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "main",
+  "title": "Will South Korea’s National Assembly pass at least 20 bills in the last six days of 2026?",
+  "scheduled": "2027-01-01T00:00:00+00:00"
+ },
+ "47259": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:00+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What will South Korea's Manufacturing Average Capacity Utilization Rate be for November 2026, as first published by the Ministry of Data and Statistics?",
+  "scheduled": "2026-12-31T00:00:00+00:00"
+ },
+ "47260": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:04+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "What labour force participation rate for Saudi nationals will GASTAT report for Q3 2026?",
+  "scheduled": "2027-01-02T00:00:00+00:00"
+ },
+ "47325": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:08+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "main",
+  "title": "[PRACTICE] What will the average \"new forecasters per day\" be on this question before this question closes?",
+  "scheduled": "2027-01-25T07:00:00+00:00"
+ },
+ "47342": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:12+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will the high discount rate be at the January 7, 2027 4-week Treasury bill auction?",
+  "scheduled": "2027-01-07T18:00:00+00:00"
+ },
+ "47343": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:17+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will NASA hold the Artemis III short-stack tanking test news conference on January 7, 2027, as scheduled?",
+  "scheduled": "2027-01-08T05:00:00+00:00"
+ },
+ "47344": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:21+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will Eurostat's first estimate of euro area annual industrial producer price inflation (domestic market, total industry) for November 2026 be?",
+  "scheduled": "2027-01-07T10:00:00+00:00"
+ },
+ "47345": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:25+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will be the advance seasonally adjusted initial unemployment claims figure for the week ending January 2, 2027?",
+  "scheduled": "2027-01-07T14:00:00+00:00"
+ },
+ "47346": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:29+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "What term of imprisonment will Bay County Circuit Judge Shonna Young Gay impose on Charles Edd Caulk Jr. on January 8, 2027?",
+  "scheduled": "2027-01-08T23:00:00+00:00"
+ },
+ "47347": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:34+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Wolves v Everton, FA Cup third round (8 January 2027): what will the result be at the end of 90 minutes?",
+  "scheduled": "2027-01-08T23:00:00+00:00"
+ },
+ "47348": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:39+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will Destatis report as the revised October 2026 real retail turnover month-on-month change in its 7 January 2027 release?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47349": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:42+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Germany's November 2026 real retail turnover be higher than in October 2026 (month-on-month, calendar and seasonally adjusted)?",
+  "scheduled": "2027-01-07T09:00:00+00:00"
+ },
+ "47350": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:47+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will Japan's November 2026 preliminary real wage growth be, year-on-year?",
+  "scheduled": "2027-01-07T12:00:00+00:00"
+ },
+ "47351": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:51+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "In November 2026, will Estonia's unemployment rate be higher than France's?",
+  "scheduled": "2027-01-07T12:00:00+00:00"
+ },
+ "47352": {
+  "status": "open",
+  "checked": "2026-12-29T10:02:56+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What percentage of the UK population aged 16 and over will the ONS estimate identified as lesbian, gay or bisexual in 2025?",
+  "scheduled": "2027-01-07T12:00:00+00:00"
+ },
+ "47353": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:00+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the December 2026 change in total US nonfarm payrolls be, as first reported by the BLS (scheduled for January 8, 2027)?",
+  "scheduled": "2027-01-08T13:30:00+00:00"
+ },
+ "47354": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:04+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What quarterly cash dividend per share will TD SYNNEX declare in its January 2027 Q4 FY2026 results announcement?",
+  "scheduled": "2027-01-08T23:00:00+00:00"
+ },
+ "47355": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:08+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many sixes will be hit across the two BBL|16 matches on 7–8 January 2027 (Stars v Sixers at the MCG, Heat v Scorchers at the Gabba)?",
+  "scheduled": "2027-01-08T18:00:00+00:00"
+ },
+ "47356": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:13+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will be the year-on-year real change in Japan's household consumption expenditure (two-or-more-person households) in November 2026?",
+  "scheduled": "2027-01-07T23:30:00+00:00"
+ },
+ "47357": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:17+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will total UK retail footfall in December 2026 fall by at least 4.0% year-on-year?",
+  "scheduled": "2027-01-08T12:00:00+00:00"
+ },
+ "47358": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:22+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What HPC Hosting revenue will Applied Digital report for fiscal Q2 2027?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47359": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:27+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many job cuts will Challenger report for December 2026 (in thousands)?",
+  "scheduled": "2027-01-07T12:00:00+00:00"
+ },
+ "47360": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:31+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will be the percent change in Applied Digital's (APLD) closing stock price from January 7, 2027 to January 8, 2027?",
+  "scheduled": "2027-01-08T23:00:00+00:00"
+ },
+ "47361": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:35+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Finnish authorities announce before 8 January 2027 that a territorial violation occurred off Porvoo on 25 December 2026?",
+  "scheduled": "2027-01-08T16:00:00+00:00"
+ },
+ "47362": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:39+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many cumulative influenza-associated pediatric deaths will CDC report for the 2026-27 season in its Week 52 FluView report (data week ending January 2, 2027)?",
+  "scheduled": "2027-01-08T23:59:00+00:00"
+ },
+ "47363": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:44+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "What will Mohamed Sabry Soliman say on his own behalf at his January 7, 2027 federal sentencing hearing?",
+  "scheduled": "2027-01-08T18:00:00+00:00"
+ },
+ "47364": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:48+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will the euro area youth (under-25) seasonally adjusted unemployment rate be in November 2026?",
+  "scheduled": "2027-01-07T12:00:00+00:00"
+ },
+ "47365": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:53+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will NVIDIA's (NVDA) closing share price be on January 8, 2027?",
+  "scheduled": "2027-01-08T23:00:00+00:00"
+ },
+ "47366": {
+  "status": "open",
+  "checked": "2026-12-29T10:03:57+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will India's maximum all-India power demand met be on 7 January 2027, in GW?",
+  "scheduled": "2027-01-08T12:00:00+00:00"
+ },
+ "47367": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:01+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Los Bronces be under an SMA total-stoppage order authorised by Chile's Second Environmental Tribunal on 8 January 2027?",
+  "scheduled": "2027-01-08T15:00:00+00:00"
+ },
+ "47368": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:06+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which HHS region will report the highest influenza hospital admission rate in the first FluView weekly report published on or after January 7, 2027?",
+  "scheduled": "2027-01-08T21:00:00+00:00"
+ },
+ "47369": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:10+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will TSMC's consolidated net revenue for December 2026 be, in NT$ billions?",
+  "scheduled": "2027-01-08T06:00:00+00:00"
+ },
+ "47370": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:14+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many South Tyrol avalanche micro-regions will be rated danger level 3 or higher for 9 January 2027?",
+  "scheduled": "2027-01-08T18:00:00+00:00"
+ },
+ "47372": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:19+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will national clinical-laboratory influenza test positivity be for the week ending January 2, 2027 (CDC FluView Week 52)?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47373": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:23+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Judge John L. Kane sentence Mohamed Sabry Soliman to life in prison plus 50 years?",
+  "scheduled": "2027-01-08T18:00:00+00:00"
+ },
+ "47374": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:27+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will TD SYNNEX's fiscal Q4 2026 GAAP gross margin be below 6.50%?",
+  "scheduled": "2027-01-07T22:00:00+00:00"
+ },
+ "47375": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:31+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many separate Saudi-led coalition interception announcements will Saudi Arabia's SPA publish dated 7 or 8 January 2027?",
+  "scheduled": "2027-01-09T00:00:00+00:00"
+ },
+ "47376": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:36+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Taiwan's December 2026 trade surplus be at least US$16 billion?",
+  "scheduled": "2027-01-08T08:00:00+00:00"
+ },
+ "47377": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:40+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which range will managed-money net positioning in NYMEX WTI crude oil futures fall into in the CFTC Commitments of Traders report released January 8, 2027?",
+  "scheduled": "2027-01-08T20:30:00+00:00"
+ },
+ "47378": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:44+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will Stable's total DeFi TVL be on January 7, 2027, according to DefiLlama?",
+  "scheduled": "2027-01-08T06:00:00+00:00"
+ },
+ "47379": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:48+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "On January 7, 2027, what percentage will Rasmussen Reports' daily presidential tracking poll show approving of President Trump's job performance?",
+  "scheduled": "2027-01-08T00:00:00+00:00"
+ },
+ "47380": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:52+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the number of migrants prevented by French authorities exceed the number of migrants detected arriving by small boat in the week ending 3 January 2027?",
+  "scheduled": "2027-01-08T18:00:00+00:00"
+ },
+ "47381": {
+  "status": "open",
+  "checked": "2026-12-29T10:04:57+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "What will the U.S. oil-directed rig count be in the Baker Hughes weekly rig count release on Friday, January 8, 2027?",
+  "scheduled": "2027-01-09T00:00:00+00:00"
+ },
+ "47382": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:02+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Which nation will win the women's World Cup downhill in Val di Fassa on 9 January 2027?",
+  "scheduled": "2027-01-09T15:00:00+00:00"
+ },
+ "47383": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:06+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Arsenal or Everton be eliminated from the FA Cup in their third-round ties on Friday 8 January 2027?",
+  "scheduled": "2027-01-09T12:00:00+00:00"
+ },
+ "47384": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:10+00:00",
+  "type": "DiscreteQuestion",
+  "tournament": "minibench",
+  "title": "How many sanitary summary proceedings (sumarios sanitarios) will SEREMI de Salud Metropolitana have opened over the Mapocho contingency as of January 8, 2027?",
+  "scheduled": "2027-01-09T12:00:00+00:00"
+ },
+ "47385": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:14+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will Taiwan's 2026 full-year headline CPI inflation be reported at 2.09% or higher?",
+  "scheduled": "2027-01-08T12:00:00+00:00"
+ },
+ "47386": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:19+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the System Average Price (SAP) of gas in Great Britain exceed 5.10 p/kWh on 7 January 2027?",
+  "scheduled": "2027-01-08T12:00:00+00:00"
+ },
+ "47387": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:23+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many migrants will the Home Office report as prevented by French authorities from crossing the English Channel in the week ending 3 January 2027?",
+  "scheduled": "2027-01-08T12:00:00+00:00"
+ },
+ "47388": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:28+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "What will EIP-8560's status be on eips.ethereum.org on 9 January 2027: Final, Last Call, Review, or other?",
+  "scheduled": "2027-01-09T12:00:00+00:00"
+ },
+ "47389": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:32+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "How many deaths will be registered in England and Wales in the week ending 11 December 2026, according to the ONS release of 8 January 2027?",
+  "scheduled": "2027-01-08T12:00:00+00:00"
+ },
+ "47390": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:36+00:00",
+  "type": "MultipleChoiceQuestion",
+  "tournament": "minibench",
+  "title": "Will MediaTek's Q4 2026 revenue land below, within, or above its NT$210.1–221.8bn guidance range?",
+  "scheduled": "2027-01-08T12:00:00+00:00"
+ },
+ "47391": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:40+00:00",
+  "type": "BinaryQuestion",
+  "tournament": "minibench",
+  "title": "Will the December 2026 jobs report show average hourly earnings up less than 3.2% from a year earlier?",
+  "scheduled": "2027-01-08T14:00:00+00:00"
+ },
+ "47392": {
+  "status": "open",
+  "checked": "2026-12-29T10:05:44+00:00",
+  "type": "NumericQuestion",
+  "tournament": "minibench",
+  "title": "What will the front-month WTI crude oil futures settlement price be on January 8, 2027?",
+  "scheduled": "2027-01-08T22:00:00+00:00"
+ }
+}
