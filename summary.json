@@ -30,19 +30,19 @@
  "strategies": {
   "coin_flip": {
    "active": true,
-   "break_even_rate": 0.5109,
+   "break_even_rate": 0.511,
    "days": 54,
    "days_running": 54.4,
-   "open": 278,
-   "open_cost": 1384.41,
-   "p_luck": 0.9991590949707847,
-   "pnl": -2206.82,
-   "roi": -0.03204352691572592,
-   "settled": 13891,
-   "staked": 68869.49,
-   "trades": 14169,
+   "open": 276,
+   "open_cost": 1374.41,
+   "p_luck": 0.9990600099623711,
+   "pnl": -2188.53,
+   "roi": -0.03175485684016026,
+   "settled": 13901,
+   "staked": 68919.49,
+   "trades": 14177,
    "verdict": "yardstick",
-   "wins": 6913
+   "wins": 6920
   },
   "crypto_model": {
    "active": false,
@@ -221,7 +221,7 @@
    "wins": 61
   },
   "move_ai": {
-   "active": true,
+   "active": false,
    "break_even_rate": 0.357,
    "days": 40,
    "days_running": 40.4,
@@ -237,7 +237,7 @@
    "wins": 48
   },
   "move_ai_clean": {
-   "active": true,
+   "active": false,
    "break_even_rate": 0.3297,
    "days": 38,
    "days_running": 40.4,
@@ -249,7 +249,7 @@
    "settled": 130,
    "staked": 641.25,
    "trades": 142,
-   "verdict": "too early",
+   "verdict": "stopped early",
    "wins": 31
   },
   "nothing_happens": {
@@ -269,7 +269,7 @@
    "wins": 35
   },
   "nothing_happens_week": {
-   "active": true,
+   "active": false,
    "break_even_rate": 0.7662,
    "days": 18,
    "days_running": 27.4,
@@ -364,6 +364,22 @@
    "verdict": "FAIL",
    "wins": 5506
   },
+  "temp_observed_low": {
+   "active": true,
+   "break_even_rate": 1.0,
+   "days": 0,
+   "days_running": 0.0,
+   "open": 1,
+   "open_cost": 5.0,
+   "p_luck": 1.0,
+   "pnl": 0,
+   "roi": 0.0,
+   "settled": 0,
+   "staked": 0,
+   "trades": 1,
+   "verdict": "too early",
+   "wins": 0
+  },
   "weather_forecast": {
    "active": false,
    "break_even_rate": 0.6175,
@@ -381,6 +397,6 @@
    "wins": 858
   }
  },
- "updated": 1798536461,
+ "updated": 1798538848,
  "waiting_on_polymarket": 19
 }
