@@ -1,3 +1,2 @@
-arena.py lookup
-arena.py run opus56 --limit 2 --max-usd 2
-arena.py run fable --scope minibench --limit 2 --max-usd 2
+arena.py run opus56 --max-usd 32 --minutes 200
+arena.py run fable3 --scope minibench --max-usd 12 --minutes 30

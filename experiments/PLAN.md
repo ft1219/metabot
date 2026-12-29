@@ -45,3 +45,16 @@ p < 0.05 across H1-H5 (paired t-test), and it keeps the main tournament under
 the $95/month Claude limit. If none passes, the current setup stays and that
 is reported plainly. Verdict once, after the January wave (about 13-15 Jan),
 on every question resolved by then; earlier looks only check the pipeline.
+
+## Amendment 1 (2026-12-29 10:15 UTC, before any comparison was computed)
+Measured costs on a 2-question pipeline check: Fable 5 predictions ~$0.52 per
+question, Opus 5.6 ~$0.17. 173 questions have resolved (45 main, 128 MiniBench).
+To fit the money:
+- MiniBench questions get 3 Fable predictions (arm fable3), not 5, on as many
+  as the budget allows. There, "current" is those 3; H1 compares Opus 5.6's
+  first 3 predictions with them, so both sides have 3.
+- H3 is equal-sized and main-only: 3 live Fable + 2 Opus 5.6 vs 5 live Fable.
+- The fable (5) re-run is kept to ~15 main questions as the pipeline check.
+- Cap raised to $90 (at most ~$45 before 3 Jan from the December credit, which
+  would otherwise expire, and ~$45 after); the live bot keeps at least $55 of
+  January credit, about twice what it needs from 25 Jan to 2 Feb.

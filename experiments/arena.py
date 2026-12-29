@@ -48,7 +48,7 @@ from openai_credit import parser_status  # noqa: E402
 logger = logging.getLogger("arena")
 DATA = HERE / "data"
 QDIR = DATA / "questions"
-TOTAL_LIMIT_USD = 75.0  # PLAN.md: the whole test's Claude credit
+TOTAL_LIMIT_USD = 90.0  # PLAN.md amendment 1
 QUESTIONS_AT_ONCE = 4
 
 # Prices for models budget.py does not list (Anthropic's list, cached 2026-12-10).
@@ -240,7 +240,7 @@ async def run_arm(args) -> int:
     if args.limit:
         todo = todo[: args.limit]
     print(f"{args.arm}: {len(todo)} question(s) to forecast; budget ${budget.max_cost_usd:.2f}", flush=True)
-    per_q_guess = {"fable": 0.45, "fable3": 0.3, "opus56": 0.25}.get(args.arm, 0.5)
+    per_q_guess = {"fable": 0.55, "fable3": 0.38, "opus56": 0.2}.get(args.arm, 0.5)
     deadline = time.monotonic() + 60 * args.minutes
     problems, n_done = [], 0
     for i in range(0, len(todo), QUESTIONS_AT_ONCE):
