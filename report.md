@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-29 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-29 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 116 | 59/116 | +2.2% | +$12.62 | 12 | 22 | too early |
-| 2 | nothing_happens_week | 69 | 49/69 | -7.9% | -$27.35 | 17 | 63 | FAIL |
+| 1 | low_temp_favourite | 117 | 59/117 | +1.3% | +$7.62 | 12 | 21 | too early |
+| 2 | nothing_happens_week | 70 | 50/70 | -7.0% | -$24.44 | 18 | 62 | FAIL |
 | 3 | move_ai_clean | 130 | 31/130 | -17.8% | -$114.43 | 38 | 12 | too early |
-| 4 | move_ai | 183 | 48/183 | -19.1% | -$172.55 | 39 | 18 | FAIL |
+| 4 | move_ai | 184 | 48/184 | -19.5% | -$177.55 | 40 | 17 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13790 | 6856/13790 | -3.3% | -$2261.31 | 54 | 260 | yardstick |
+| 8 | coin_flip | 13796 | 6859/13796 | -3.3% | -$2258.24 | 54 | 262 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-29 | +$10.33 |  |  |  |  |  | -$10.73 |
+| 2026-12-29 | +$5.33 | +$2.91 |  | -$5.00 |  |  | -$7.67 |
 | 2026-12-28 | +$4.48 | -$18.52 | -$15.95 | -$17.51 |  |  | +$6.54 |
 | 2026-12-27 | -$7.57 | -$2.96 | -$10.00 | -$20.00 |  |  | -$128.59 |
 | 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-29 move_ai: Will Z.ai be the third-best Chinese AI company at the end of December 2026? -> No at 0.125 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-29 coin_flip: Bitcoin Up or Down - December 29, 5:45AM-5:50AM ET -> Up at 0.522 ($5.00)
+- 2026-12-29 coin_flip: BNB Up or Down - December 29, 1:40PM-1:45PM ET -> Down at 0.512 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in Miami be between 54°F and 55°F on December 30? -> Yes at 0.402 ($5.00)
 - 2026-12-28 nothing_happens_week: Will 320+ ships transit the Suez Canal week of December 28? -> No at 0.702 ($5.00)
 - 2026-12-28 move_ai_clean: Will Micron Technology, Inc. (MU) hit (LOW) $720 in December? -> Yes at 0.632 ($5.00)
@@ -61,9 +61,9 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 1 checks, $0.13 of OpenAI credit (limit $1.00 a day). Since the start: 350 checks ($33.81 spent in all); on 208 the AI beat the price by 5c or more and 201 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 95 of the 350 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 322 with a result: AI error 0.240, market price 0.186 (lower is better; always saying 50% scores 0.250); the AI was closer on 104.
+- All checked markets, 323 with a result: AI error 0.239, market price 0.185 (lower is better; always saying 50% scores 0.250); the AI was closer on 104.
 - Checks where it saw no betting odds, 240 with a result: AI error 0.232, market price 0.187 (lower is better; always saying 50% scores 0.250); the AI was closer on 76.
-28 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+27 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
