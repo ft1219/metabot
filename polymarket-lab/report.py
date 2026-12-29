@@ -136,7 +136,10 @@ def verdict(name: str, st: dict, days_running: float, stored: dict | None = None
         return "yardstick"
     if stored and stored.get("verdict"):
         return stored["verdict"]
-    return judge(name, st, days_running, opened) or "too early"
+    j = judge(name, st, days_running, opened)
+    if j is None and not S.STRATEGIES.get(name, {}).get("active"):
+        return "stopped early"  # switched off before its judgment day: not counted as a FAIL
+    return j or "too early"
 
 
 def _bigger_minimums() -> list[tuple[int, list[str]]]:

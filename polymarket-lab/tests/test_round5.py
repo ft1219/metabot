@@ -58,3 +58,8 @@ def test_round2_counts_only_trades_opened_after_round1(tmp_path, monkeypatch):
     assert v["verdict"] == "FAIL" and v["round1_at"] == r1_at and v["round2"]["settled"] == 45
     assert not S.STRATEGIES["new_rule"]["active"]  # the FAIL stops it at once
     assert "pass twice" in text
+
+
+def test_a_rule_stopped_before_its_judgment_shows_stopped_early_not_fail():
+    st = {"settled": 130, "wins": 31, "pnl": -114.0, "p_luck": 0.9, "days": 38}
+    assert report.verdict("move_ai_clean", st, 40) == "stopped early"
