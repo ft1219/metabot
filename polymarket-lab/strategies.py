@@ -387,11 +387,11 @@ STRATEGIES: dict[str, dict] = {
                         "plain": "follow_move, only after a 20c+ move in a day (from 17 Nov)"},
     "fade_move": {"rule": fade_move, "active": False, "retired": "2026-12-02", "since": "2026-11-05",
                   "plain": "After a traded 10c+ move in a day, buy the side that went down"},
-    "move_ai": {"rule": None, "active": True, "since": "2026-11-19", "min_settled": AI_MIN_SETTLED,
+    "move_ai": {"rule": None, "active": False, "retired": "2026-12-29", "since": "2026-11-19", "min_settled": AI_MIN_SETTLED,
                 "plain": "After a traded 10c+ move in a day, an AI model reads the news and gives its own chance "
                          "(it is not told the price); buy whichever side it rates at least 5c above the price "
                          "(a random sample of moves, about $1 of AI a day; judged at 150 finished trades)"},
-    "move_ai_clean": {"rule": None, "active": True, "since": "2026-11-19", "min_settled": AI_MIN_SETTLED,
+    "move_ai_clean": {"rule": None, "active": False, "retired": "2026-12-29", "since": "2026-11-19", "min_settled": AI_MIN_SETTLED,
                       "plain": "Same buys as move_ai, but only when the AI saw no betting or prediction-market odds "
                                "while searching, so the record is its own reading (judged at 150 finished trades)"},
     "weather_forecast": {"rule": None, "active": False, "retired": "2026-12-02", "since": "2026-11-05",
@@ -412,7 +412,7 @@ STRATEGIES: dict[str, dict] = {
                      "plain": "Daily Bitcoin, Ethereum, Solana and XRP price ladders (\"above ___ on <day>\", "
                               "\"price on <day>\"): work out each strike's chance with the options formula from "
                               "today's price and volatility, and buy the side it rates at least 7c above its price"},
-    "nothing_happens_week": {"rule": nothing_happens_week, "active": True, "since": "2026-12-02",
+    "nothing_happens_week": {"rule": nothing_happens_week, "active": False, "retired": "2026-12-29", "since": "2026-12-02",
                              "plain": "nothing_happens further out: the same Yes/No questions 3-7 days before the "
                                       "end, buy No at 60-90c"},
     "crypto_touch": {"rule": None, "active": False, "retired": "2026-12-16", "since": "2026-12-02",
@@ -431,6 +431,35 @@ STRATEGIES: dict[str, dict] = {
                            "plain": "Daily \"Lowest temperature in <city>\" markets, the day before (22-40 hours "
                                     "before the end): buy Yes on the range the market rates most likely, at 40-90c "
                                     "(past check: about +25-31% per $1 over ~125 buys)"},
+    "temp_observed_low": {"rule": None, "active": True, "since": "2026-12-30", "pass_rule": "strict",
+                          "plain": "Daily \"Lowest temperature in <city>\" markets, on the day itself: read the airport's "
+                                   "own weather reports (the ones the market is settled on) and, at 4-7 am or 8 pm-midnight "
+                                   "local time, buy Yes on the range holding the lowest reading so far, at 40-90c (past "
+                                   "check: about +5-12c a share in November and again in December; strict pass rule)"},
     "coin_flip": {"rule": coin_flip, "active": True, "since": "2026-11-05", "judge": "yardstick",
                   "plain": "Yardstick: random side, random market (should lose a little)"},
 }
+
+
+# Strategies added from 2026-12-30 on are judged by the strict rule
+# (report.judge): ideas are now added and dropped all the time, so some would
+# pass the old 1-in-100 test by luck alone. Set "pass_rule": STRICT on every
+# new entry.
+STRICT = "strict"
+
+
+def stop_failed(verdicts: dict) -> list[str]:
+    """
+    Take out every strategy whose stored verdict is FAIL: it makes no new
+    trades from now on (its open ones still settle and its record stays in the
+    report). Returns the names stopped by this call.
+    """
+    import datetime as dt
+    out = []
+    for name, v in (verdicts or {}).items():
+        cfg = STRATEGIES.get(name)
+        if cfg and cfg.get("active") and (v or {}).get("verdict") == "FAIL":
+            cfg["active"] = False
+            cfg.setdefault("retired", dt.datetime.fromtimestamp(v.get("at") or 0, dt.timezone.utc).strftime("%Y-%m-%d"))
+            out.append(name)
+    return out

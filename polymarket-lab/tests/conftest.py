@@ -28,3 +28,17 @@ def _no_crypto_touch_or_ladder_unless_asked(monkeypatch):
     import strategies as S
     monkeypatch.setitem(S.STRATEGIES["crypto_touch"], "active", False)
     monkeypatch.setitem(S.STRATEGIES["ladder_gap"], "active", False)
+
+
+@pytest.fixture(autouse=True)
+def _restore_strategy_switches():
+    """strategies.stop_failed switches strategies off in place: give every test the switches as written."""
+    import strategies as S
+    saved = {n: (c.get("active"), c.get("retired")) for n, c in S.STRATEGIES.items()}
+    yield
+    for n, (active, retired) in saved.items():
+        S.STRATEGIES[n]["active"] = active
+        if retired is None:
+            S.STRATEGIES[n].pop("retired", None)
+        else:
+            S.STRATEGIES[n]["retired"] = retired

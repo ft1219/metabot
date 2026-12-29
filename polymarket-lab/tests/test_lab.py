@@ -396,7 +396,8 @@ def test_markets_of_marks_augmented_events():
     assert lab.market_view(next(lab.markets_of([ev])), NOW)["negRiskAugmented"] is True
 
 
-def test_report_verdicts_are_judged_once_and_need_real_evidence():
+def test_report_verdicts_are_judged_once_and_need_real_evidence(monkeypatch):
+    monkeypatch.setitem(S.STRATEGIES["sure_thing"], "active", True)  # judged as a running rule here
     # 40 wins out of 40 at 80c: the prices alone would give that about 1 time in 7,000
     good = report.stats([{"cost": 4.0, "pnl": 1.0, "payout_if_won": 5.0, "settled_at": NOW + i * 86400} for i in range(40)])
     assert good["p_luck"] == pytest.approx(0.8 ** 40, rel=1e-3)
@@ -471,6 +472,7 @@ def test_nothing_to_judge_is_not_stored_and_gives_way_to_trades(tmp_path):
 
 
 def test_full_run_with_fake_api(tmp_path, monkeypatch):
+    monkeypatch.setitem(S.STRATEGIES["nothing_happens_week"], "active", True)  # stopped 29 Dec; still a handy rule to buy with
     serial(monkeypatch)
     m = gamma(cid="0xfav", end_h=100, bid=0.20, ask=0.22)  # No costs 80c four days out: nothing_happens_week buys it
 
@@ -497,6 +499,7 @@ def test_full_run_with_fake_api(tmp_path, monkeypatch):
 
 
 def test_report_failure_is_recorded_and_leaves_a_stub_report(tmp_path, monkeypatch):
+    monkeypatch.setitem(S.STRATEGIES["nothing_happens_week"], "active", True)  # stopped 29 Dec; still a handy rule to buy with
     serial(monkeypatch)
     m = gamma(cid="0xfav", end_h=100, bid=0.20, ask=0.22)  # No costs 80c four days out: nothing_happens_week buys it
 
