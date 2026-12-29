@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-29 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-29 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 119 | 59/119 | -0.4% | -$2.38 | 12 | 20 | too early |
+| 1 | low_temp_favourite | 121 | 61/121 | +1.8% | +$10.63 | 12 | 18 | too early |
 | 2 | nothing_happens_week | 70 | 50/70 | -7.0% | -$24.44 | 18 | 64 | FAIL |
 | 3 | move_ai_clean | 130 | 31/130 | -17.8% | -$114.43 | 38 | 12 | too early |
 | 4 | move_ai | 184 | 48/184 | -19.5% | -$177.55 | 40 | 18 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13860 | 6895/13860 | -3.2% | -$2228.34 | 54 | 262 | yardstick |
+| 8 | coin_flip | 13865 | 6899/13865 | -3.2% | -$2209.84 | 54 | 265 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-29 | -$4.67 | +$2.91 |  | -$5.00 |  |  | +$22.23 |
+| 2026-12-29 | +$8.34 | +$2.91 |  | -$5.00 |  |  | +$40.74 |
 | 2026-12-28 | +$4.48 | -$18.52 | -$15.95 | -$17.51 |  |  | +$6.54 |
 | 2026-12-27 | -$7.57 | -$2.96 | -$10.00 | -$20.00 |  |  | -$128.59 |
 | 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
@@ -51,7 +51,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 - 2026-12-29 move_ai: NATO downs another Russian drone by December 31? -> No at 0.604 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-29 coin_flip: WTI Crude Oil Up or Down - December 29, 4:00AM-4:15AM ET -> Up at 0.512 ($5.00)
+- 2026-12-29 coin_flip: Hyperliquid Up or Down - December 30, 12:05AM-12:10AM ET -> Down at 0.512 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.627 ($5.00)
 - 2026-12-29 nothing_happens_week: Will 1600+ ships transit the Malacca Strait week of December 28? -> No at 0.812 ($5.00)
 - 2026-12-28 move_ai_clean: Will Micron Technology, Inc. (MU) hit (LOW) $720 in December? -> Yes at 0.632 ($5.00)
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 19 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
