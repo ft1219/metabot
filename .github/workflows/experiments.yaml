@@ -1,0 +1,21 @@
+name: Bot improvement experiments (throwaway, thread branch only)
+# Runs the script named in experiments/run.txt on each push to the thread
+# branch. Read-only on Metaculus; never posts forecasts. Removed before any PR.
+on:
+  push:
+    branches: [claude/project-thread-wijd1i]
+    paths: [experiments/run.txt]
+permissions:
+  contents: read
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run the experiment
+        run: python3 -u experiments/$(head -1 experiments/run.txt)
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
