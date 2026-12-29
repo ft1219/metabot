@@ -19,7 +19,7 @@ def test_failed_rules_of_16_dec_are_stopped_and_the_new_rule_runs():
         assert not S.STRATEGIES[name]["active"] and S.STRATEGIES[name]["retired"] == "2026-12-16"
     cfg = S.STRATEGIES["low_temp_favourite"]
     assert cfg["active"] and cfg["since"] == "2026-12-16" and cfg.get("judge", "bet") == "bet"
-    for name in ("move_ai", "move_ai_clean", "nothing_happens_week", "price_gap", "ladder_gap", "kalshi_check"):
+    for name in ("price_gap", "ladder_gap", "kalshi_check"):
         assert "retired" not in S.STRATEGIES[name]
 
 

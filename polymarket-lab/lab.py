@@ -58,6 +58,7 @@ import pmapi  # noqa: E402  (shared read-only API helpers)
 import ai_check  # noqa: E402
 import crypto  # noqa: E402
 import kalshi  # noqa: E402
+import observed  # noqa: E402
 import report  # noqa: E402
 import strategies as S  # noqa: E402
 import weather  # noqa: E402
@@ -69,13 +70,15 @@ MAX_LIST_CALLS = 400
 MAX_FAILED_SLICES = 6  # more failed slice reads than this in one run: Gamma is down, stop
 # What a strategy gets to see of a market (the rest of Gamma's record is dropped to save memory)
 VIEW_KEYS = ("conditionId", "question", "groupItemTitle", "bestBid", "bestAsk", "oneDayPriceChange", "negRisk",
-             "negRiskAugmented", "endDate", "sportsMarketType", "gameStartTime", "orderMinSize", "volume24hr")
+             "negRiskAugmented", "endDate", "sportsMarketType", "gameStartTime", "orderMinSize", "volume24hr",
+             "description")
 GAP_BUDGET_USD = 20.0  # most a price_gap trade may spend
 GAP_MIN_EDGE = 0.005  # needs at least half a cent a share-set after fees
 GAP_MAX_OUTCOMES = 40
 GAP_NEAR = 0.02  # a set within 2% of its payout is worth looking at (and recording)
 GAP_MAX_EVENTS = 60  # most events whose books are read in one run (the nearest gaps first)
 STALE_DAYS = report.STALE_DAYS  # an open position this long past its market's end is looked up on Polymarket
+OBSERVED_PAST_HOURS = 30  # temperature events ended this recently may still be open (see recent_temperature_events)
 STUCK_DAYS = 30  # still waiting this long after its market's (latest) end: reported, the market may never settle
 REMEMBER_DAYS = 7  # how long after its end an event stays "already traded"
 
@@ -427,6 +430,45 @@ def pick_entries(views: list[dict], state: dict, rng: random.Random) -> dict[str
     return picks
 
 
+def recent_temperature_events(now: float, fetch=pmapi.http_json) -> list[dict]:
+    """
+    Temperature events whose end date (12:00 UTC on the day) passed in the last
+    OBSERVED_PAST_HOURS but which still take orders: the markets stay open
+    until the station's day is over, which the main listing (ends from now on)
+    does not see.
+    """
+    def iso(t: float) -> str:
+        return dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out: list[dict] = []
+    for offset in range(0, 500, 100):
+        q = urllib.parse.urlencode({"tag_slug": "daily-temperature", "closed": "false", "limit": 100, "offset": offset,
+                                    "end_date_min": iso(now - OBSERVED_PAST_HOURS * 3600), "end_date_max": iso(now)})
+        page = fetch(f"{pmapi.GAMMA}/events?{q}", None)
+        if not isinstance(page, list):
+            raise pmapi.ApiError("/events (temperature, past end): unexpected shape")
+        out.extend(page)
+        if len(page) < 100:
+            break
+    return out
+
+
+def observed_low_picks(views: list[dict], state: dict, now: float, rng: random.Random, fetch, problems: list[str]) -> list:
+    """temp_observed_low's buys this run (see observed.py)."""
+    extra = [v for v in (market_view(m, now) for m in markets_of(recent_temperature_events(now, fetch))) if v]
+    seen = {v["conditionId"] for v in extra}
+    cands = [v for v in views if v.get("temp") and v["conditionId"] not in seen] + extra
+    lows = [v for v in cands if (v.get("event_title") or "").startswith("Lowest temperature in ")]
+    stations = {observed.station_of(v.get("description")) for v in lows} - {None}
+    metars = observed.fetch_metars(stations & observed.STATIONS.keys(), now, fetch) if stations else {}
+    picks, unknown = observed.low_picks(lows, metars, now)
+    if unknown:
+        problems.append(f"temp_observed_low: no time zone for station(s) {', '.join(unknown)}; skipped")
+    traded = _traded(state, "temp_observed_low")
+    picks = [p for p in picks if p[0]["event_id"] not in traded]
+    rng.shuffle(picks)
+    return picks[: S.MAX_NEW_PER_RUN]
+
+
 def make_trade(name: str, v: dict, idx: int, cap: float, book: dict | None, now: float, note: dict | None = None) -> dict | None:
     shares, cost = fill_dollars(asks_of(book), S.STAKE_USD, cap, v["fee_rate"], v["fee_exp"])
     if cost < 1.0 or shares < v["min_size"] - 1e-9:  # below Polymarket's smallest order: no real trade possible
@@ -639,6 +681,7 @@ def run(data: Path, now: float | None = None, fetch=pmapi.http_json, seed: int |
     t0 = time.time()
     data.mkdir(parents=True, exist_ok=True)
     state = load_state(data)
+    S.stop_failed(state.get("verdicts"))  # a judged FAIL makes no new trades
     cache_file = data / "forecasts_cache.json"
     cache_before = cache_file.read_text() if cache_file.exists() else "{}"
     try:
@@ -751,6 +794,12 @@ def run(data: Path, now: float | None = None, fetch=pmapi.http_json, seed: int |
             lp = [p for p in lp if p[0]["event_id"] not in traded]
             rng.shuffle(lp)
             picks["low_temp_favourite"] = lp[: S.MAX_NEW_PER_RUN]
+        if S.STRATEGIES["temp_observed_low"]["active"]:
+            try:
+                picks["temp_observed_low"] = observed_low_picks(views, state, now, rng, fetch, problems)
+            except pmapi.ApiError as e:
+                problems.append(f"temp_observed_low: {e}"[:300])
+            lap("observed")
         wanted = {v["tokens"][i] for c in picks.values() for v, i, _, _ in c}
         books: dict = {}
         try:

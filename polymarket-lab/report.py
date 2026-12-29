@@ -29,6 +29,14 @@ JUDGE_DAYS = 14
 MIN_SETTLED = 30
 MIN_DAYS = 10  # finished trades on at least this many different days (one lucky day is not evidence)
 P_LUCK = 0.01  # a win count this likely by chance alone is not a pass
+# The strict rule (strategies with "pass_rule": "strict", added from 30 Dec
+# 2026): round 1 as above but at 1 in 1,000, because new ideas are now tried
+# all the time and some would clear 1 in 100 by luck; then round 2, on fresh
+# trades opened after round 1, judged the same way at 1 in 100. Only both
+# together make a PASS.
+P_LUCK_STRICT_1 = 0.001
+P_LUCK_STRICT_2 = 0.01
+ROUND1 = "round 1 passed"
 STALE_DAYS = 3  # a position this long past its market's end is looked up on Polymarket (lab.stale_check)
 DAILY_ROWS = 10
 
@@ -106,7 +114,17 @@ def judge(name: str, st: dict, days_running: float, opened: int = 0) -> str | No
         return None
     if cfg.get("judge") == "arbitrage":
         return "PASS" if st["pnl"] > 0 and st["wins"] == st["settled"] else "FAIL"
+    if cfg.get("pass_rule") == S.STRICT:
+        return ROUND1 if st["pnl"] > 0 and st["p_luck"] < P_LUCK_STRICT_1 else "FAIL"
     return "PASS" if st["pnl"] > 0 and st["p_luck"] < P_LUCK else "FAIL"
+
+
+def judge_round2(name: str, st2: dict, days_since_round1: float) -> str | None:
+    """Round 2 of the strict rule, on trades opened after round 1: PASS, FAIL or None (too early)."""
+    cfg = S.STRATEGIES.get(name, {})
+    if days_since_round1 < JUDGE_DAYS or st2["settled"] < cfg.get("min_settled", MIN_SETTLED) or st2["days"] < MIN_DAYS:
+        return None
+    return "PASS" if st2["pnl"] > 0 and st2["p_luck"] < P_LUCK_STRICT_2 else "FAIL"
 
 
 def verdict(name: str, st: dict, days_running: float, stored: dict | None = None, opened: int = 0) -> str:
@@ -195,14 +213,24 @@ def build(data: Path, now: float, state: dict | None = None, current: dict | Non
         still_open = [p for p in state["positions"] if p["strategy"] == name and S.counted(name, p)]
         if name not in verdicts:
             j = judge(name, st, days_running, len(opened))
-            if j in ("PASS", "FAIL"):  # only a real judgment is kept; "nothing to judge" is looked at again each run
+            if j in ("PASS", "FAIL", ROUND1):  # only a real judgment is kept; "nothing to judge" is looked at again each run
                 verdicts[name] = {"verdict": j, "at": int(now), "settled": st["settled"], "pnl": st["pnl"],
                                   "p_luck": st["p_luck"]}
+        elif verdicts[name].get("verdict") == ROUND1:
+            r1 = verdicts[name]
+            fresh = [r for r in mine if r.get("opened_at", 0) > r1["at"]]
+            st2 = stats(fresh)
+            j2 = judge_round2(name, st2, (now - r1["at"]) / 86400)
+            if j2:
+                verdicts[name] = dict(r1, verdict=j2, round1_at=r1["at"], at=int(now), round2={
+                    "settled": st2["settled"], "pnl": st2["pnl"], "p_luck": st2["p_luck"]})
         st.update({"trades": len(opened), "open": len(still_open),
                    "open_cost": round(sum(p["cost"] for p in still_open), 2),
                    "days_running": round(days_running, 1), "active": bool(cfg.get("active")),
                    "verdict": verdict(name, st, days_running, verdicts.get(name), len(opened))})
         by_s[name] = st
+    for name in S.stop_failed(verdicts):  # judged FAIL on this run: shown with the stopped ones from now on
+        by_s[name]["active"] = False
 
     def rank(k):
         st = by_s[k]
@@ -238,7 +266,7 @@ def build(data: Path, now: float, state: dict | None = None, current: dict | Non
     stopped: list[str] = []
     if retired:
         stopped += ["", "## Stopped strategies (results kept)", "",
-                  "These were judged and failed, so they make no new trades. Their trades still open are settled "
+                  "These failed their test (or could no longer pass it), so they make no new trades; a FAIL now stops a strategy by itself. Their trades still open are settled "
                   "as their markets finish, so the numbers below can still move a little.", "",
                   "| # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |",
                   "|---|---|---|---|---|---|---|---|---|"]
@@ -258,6 +286,11 @@ def build(data: Path, now: float, state: dict | None = None, current: dict | Non
                    "(set in advance: they trade only a few times a day, and a verdict on 30 would be close to a coin "
                    "toss). Even then a FAIL only means no big edge showed (about 10c a trade or more): a smaller one "
                    "cannot be told from luck in that many trades." for need, names in _bigger_minimums()),
+        ] + ([f"Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at less than 1 time in "
+              f"{round(1 / P_LUCK_STRICT_1):,}, because new ideas are now tried all the time and a few would clear 1 in 100 by "
+              f"luck; then again on fresh trades made after that, over another {JUDGE_DAYS} days, at less than 1 in "
+              f"{round(1 / P_LUCK_STRICT_2)}. Only then is it a PASS."]
+             if any(c.get("pass_rule") == S.STRICT for c in S.STRATEGIES.values()) else []) + [
         "",
         "## Profit by day (trades that finished that day)",
         "",

@@ -471,6 +471,7 @@ def test_nothing_to_judge_is_not_stored_and_gives_way_to_trades(tmp_path):
 
 
 def test_full_run_with_fake_api(tmp_path, monkeypatch):
+    monkeypatch.setitem(S.STRATEGIES["nothing_happens_week"], "active", True)  # stopped 29 Dec; still a handy rule to buy with
     serial(monkeypatch)
     m = gamma(cid="0xfav", end_h=100, bid=0.20, ask=0.22)  # No costs 80c four days out: nothing_happens_week buys it
 
@@ -497,6 +498,7 @@ def test_full_run_with_fake_api(tmp_path, monkeypatch):
 
 
 def test_report_failure_is_recorded_and_leaves_a_stub_report(tmp_path, monkeypatch):
+    monkeypatch.setitem(S.STRATEGIES["nothing_happens_week"], "active", True)  # stopped 29 Dec; still a handy rule to buy with
     serial(monkeypatch)
     m = gamma(cid="0xfav", end_h=100, bid=0.20, ask=0.22)  # No costs 80c four days out: nothing_happens_week buys it
 
