@@ -1,19 +1,19 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-29 01:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-29 02:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | low_temp_favourite | 117 | 59/117 | +1.3% | +$7.62 | 12 | 22 | too early |
-| 2 | nothing_happens_week | 70 | 50/70 | -7.0% | -$24.44 | 18 | 62 | FAIL |
+| 2 | nothing_happens_week | 70 | 50/70 | -7.0% | -$24.44 | 18 | 63 | FAIL |
 | 3 | move_ai_clean | 130 | 31/130 | -17.8% | -$114.43 | 38 | 12 | too early |
 | 4 | move_ai | 184 | 48/184 | -19.5% | -$177.55 | 40 | 17 | FAIL |
 | 5 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 6 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 7 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | too early |
-| 8 | coin_flip | 13806 | 6865/13806 | -3.3% | -$2251.09 | 54 | 260 | yardstick |
+| 8 | coin_flip | 13812 | 6870/13812 | -3.3% | -$2235.66 | 54 | 262 | yardstick |
 
 What each one does:
 
@@ -32,7 +32,7 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 
 | Day | low_temp_favourite | nothing_happens_week | move_ai_clean | move_ai | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|---|---|---|
-| 2026-12-29 | +$5.33 | +$2.91 |  | -$5.00 |  |  | -$0.51 |
+| 2026-12-29 | +$5.33 | +$2.91 |  | -$5.00 |  |  | +$14.91 |
 | 2026-12-28 | +$4.48 | -$18.52 | -$15.95 | -$17.51 |  |  | +$6.54 |
 | 2026-12-27 | -$7.57 | -$2.96 | -$10.00 | -$20.00 |  |  | -$128.59 |
 | 2026-12-26 | -$8.98 | +$1.01 | -$5.00 | -$10.00 |  |  | -$146.61 |
@@ -46,14 +46,14 @@ Pass rule (fixed in advance): a strategy is judged once, on the first run after 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-29 low_temp_favourite: Will the lowest temperature in Shanghai be 6°C on December 30? -> Yes at 0.525 ($5.00)
-- 2026-12-28 nothing_happens_week: Will 38+ ships transit the Bab el-Mandeb Strait on any day week of December 28? -> No at 0.841 ($5.00)
+- 2026-12-29 nothing_happens_week: Will 1600+ ships transit the Malacca Strait week of December 28? -> No at 0.812 ($5.00)
 - 2026-12-28 move_ai_clean: Will NVIDIA (NVDA) hit (HIGH) $144 in December? -> Yes at 0.711 ($5.00)
 - 2026-12-29 move_ai: Will Z.ai be the third-best Chinese AI company at the end of December 2026? -> No at 0.125 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-29 coin_flip: Bitcoin Up or Down - December 29, 4:20PM-4:25PM ET -> Up at 0.522 ($5.00)
+- 2026-12-29 coin_flip: BNB Up or Down - December 29, 12:10AM-12:15AM ET -> Up at 0.512 ($5.00)
 - 2026-12-28 low_temp_favourite: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.627 ($5.00)
-- 2026-12-28 nothing_happens_week: Will 320+ ships transit the Suez Canal week of December 28? -> No at 0.702 ($5.00)
+- 2026-12-28 nothing_happens_week: Will 38+ ships transit the Bab el-Mandeb Strait on any day week of December 28? -> No at 0.841 ($5.00)
 - 2026-12-28 move_ai_clean: Will Micron Technology, Inc. (MU) hit (LOW) $720 in December? -> Yes at 0.632 ($5.00)
 - 2026-12-28 move_ai: Will NVIDIA (NVDA) hit (HIGH) $144 in December? -> Yes at 0.711 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
@@ -105,6 +105,6 @@ These were judged and failed, so they make no new trades. Their trades still ope
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
