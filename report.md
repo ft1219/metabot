@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-30 04:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-30 05:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2026-12-30 04:47 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 3 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
 | 4 | temp_observed_low | 0 | - | - | +$0.00 | 0 | 4 | too early |
-| 5 | coin_flip | 14164 | 7048/14164 | -3.2% | -$2230.53 | 55 | 235 | yardstick |
+| 5 | coin_flip | 14182 | 7056/14182 | -3.2% | -$2246.22 | 55 | 225 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|
-| 2026-12-30 |  |  | +$18.39 |
+| 2026-12-30 |  |  | +$2.70 |
 | 2026-12-29 |  |  | +$1.65 |
 | 2026-12-28 |  |  | +$6.54 |
 | 2026-12-27 |  |  | -$128.59 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
-- 2026-12-30 coin_flip: Zcash Up or Down - December 30, 5:35PM-5:40PM ET -> Down at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Hyperliquid Up or Down - December 30, 11:00AM-11:05AM ET -> Up at 0.512 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-30 coin_flip: Spread: Dayton Flyers (-18.5) -> La Salle Explorers at 0.781 ($5.00)
+- 2026-12-30 coin_flip: Blackpool FC vs. Doncaster Rovers FC: 1st Half O/U 1.5 -> Over at 0.398 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Austin be between 32°F and 33°F on December 29? -> Yes at 0.421 ($5.00)
-- 2026-12-30 coin_flip: Hyperliquid Up or Down - December 30, 7:15PM-7:20PM ET -> Down at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Dogecoin Up or Down - December 30, 11:10PM-11:15PM ET -> Down at 0.512 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in New York City be between 40°F and 41°F on December 29? -> Yes at 0.901 ($5.00)
-- 2026-12-30 coin_flip: Hyperliquid Up or Down - December 30, 2:20AM-2:25AM ET -> Down at 0.512 ($5.00)
+- 2026-12-30 coin_flip: XRP Up or Down - December 30, 5:30PM-5:35PM ET -> Down at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -109,5 +109,5 @@ These failed their test (or could no longer pass it), so they make no new trades
 No near-gaps today.
 
 Runs in the last 24 hours: 38 (38 with a problem).
-Latest problem: 6 position(s) ended more than 30 days ago and Polymarket has still not settled their market
-18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
+Latest problem: 8 position(s) ended more than 30 days ago and Polymarket has still not settled their market
+16 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
