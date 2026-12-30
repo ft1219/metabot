@@ -1,23 +1,23 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-30 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-30 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
-| 2 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
-| 3 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 4 | temp_observed_low | 0 | - | - | +$0.00 | 0 | 4 | too early |
-| 5 | coin_flip | 14197 | 7065/14197 | -3.2% | -$2239.34 | 55 | 218 | yardstick |
+| 2 | temp_observed_low | 2 | 2/2 | +46.0% | +$4.60 | 1 | 2 | too early |
+| 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
+| 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
+| 5 | coin_flip | 14206 | 7068/14206 | -3.2% | -$2252.12 | 55 | 217 | yardstick |
 
 What each one does:
 
 - **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
+- **temp_observed_low**: Daily "Lowest temperature in <city>" markets, on the day itself: read the airport's own weather reports (the ones the market is settled on) and, at 4-7 am or 8 pm-midnight local time, buy Yes on the range holding the lowest reading so far, at 40-90c (past check: about +5-12c a share in November and again in December; strict pass rule).
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **kalshi_check**: NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a bigger US prediction market) and buy a team on Polymarket when it costs at least 3c less than Kalshi's price for the same team.
-- **temp_observed_low**: Daily "Lowest temperature in <city>" markets, on the day itself: read the airport's own weather reports (the ones the market is settled on) and, at 4-7 am or 8 pm-midnight local time, buy Yes on the range holding the lowest reading so far, at 40-90c (past check: about +5-12c a share in November and again in December; strict pass rule).
 - **coin_flip**: Yardstick: random side, random market (should lose a little).
 
 Pass rule (fixed in advance): a strategy is judged once, on the first run after 14 days with at least 30 finished trades on at least 10 different days. It passes only if it made money AND its number of wins is one that the prices alone would produce less than 1 time in 100 (so it is unlikely to be luck). The verdict is then kept, not recomputed. Before that, "too early"; "nothing to judge" means no trade at all after a month. "Days" counts the different days on which its trades finished. move_ai and move_ai_clean wait for 150 finished trades instead (set in advance: they trade only a few times a day, and a verdict on 30 would be close to a coin toss). Even then a FAIL only means no big edge showed (about 10c a trade or more): a smaller one cannot be told from luck in that many trades.
@@ -25,33 +25,33 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 ## Profit by day (trades that finished that day)
 
-| Day | ladder_gap | price_gap | coin_flip |
-|---|---|---|---|
-| 2026-12-30 |  |  | +$9.59 |
-| 2026-12-29 |  |  | +$1.65 |
-| 2026-12-28 |  |  | +$6.54 |
-| 2026-12-27 |  |  | -$128.59 |
-| 2026-12-26 |  |  | -$146.61 |
-| 2026-12-25 |  |  | -$81.02 |
-| 2026-12-24 |  |  | -$20.09 |
-| 2026-12-23 |  |  | -$13.25 |
-| 2026-12-22 |  |  | +$29.16 |
-| 2026-12-21 |  |  | -$4.97 |
+| Day | ladder_gap | temp_observed_low | price_gap | coin_flip |
+|---|---|---|---|---|
+| 2026-12-30 |  | +$4.60 |  | -$3.20 |
+| 2026-12-29 |  |  |  | +$1.65 |
+| 2026-12-28 |  |  |  | +$6.54 |
+| 2026-12-27 |  |  |  | -$128.59 |
+| 2026-12-26 |  |  |  | -$146.61 |
+| 2026-12-25 |  |  |  | -$81.02 |
+| 2026-12-24 |  |  |  | -$20.09 |
+| 2026-12-23 |  |  |  | -$13.25 |
+| 2026-12-22 |  |  |  | +$29.16 |
+| 2026-12-21 |  |  |  | -$4.97 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
-- 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
-- 2026-12-30 coin_flip: 1H Spread: Notre Dame (-9.5) -> Notre Dame at 0.428 ($5.00)
+- 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
+- 2026-12-30 coin_flip: Silver Up or Down - December 30, 8:30AM-8:45AM ET -> Up at 0.512 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-30 coin_flip: Zcash Up or Down - December 30, 3:00AM-3:15AM ET -> Up at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Oklahoma Sooners vs. Ole Miss Rebels (W) -> Ole Miss Rebels at 0.368 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Austin be between 32°F and 33°F on December 29? -> Yes at 0.421 ($5.00)
-- 2026-12-30 coin_flip: Dogecoin Up or Down - December 30, 5:45PM-5:50PM ET -> Down at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Silver Up or Down - December 30, 9:30PM-9:45PM ET -> Up at 0.512 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in New York City be between 40°F and 41°F on December 29? -> Yes at 0.901 ($5.00)
-- 2026-12-30 coin_flip: Solana Up or Down - December 30, 7:00AM-7:15AM ET -> Up at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Rochdale AFC vs. Chesterfield FC: 1st Half O/U 1.5 -> Over at 0.422 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -69,7 +69,7 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
 | 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
 | 3 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
-| 4 | low_temp_favourite | 130 | 63/130 | -2.3% | -$14.92 | 13 | 10 | FAIL |
+| 4 | low_temp_favourite | 132 | 64/132 | -2.6% | -$16.89 | 13 | 8 | FAIL |
 | 5 | fade_move | 1334 | 447/1334 | -6.2% | -$414.64 | 42 | 5 | FAIL |
 | 6 | nothing_happens_week | 77 | 55/77 | -6.3% | -$24.11 | 18 | 57 | FAIL |
 | 7 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
