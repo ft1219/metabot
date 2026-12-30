@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-30 16:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-30 16:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2026-12-30 16:07 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14289 | 7111/14289 | -3.2% | -$2254.78 | 55 | 244 | yardstick |
+| 5 | coin_flip | 14300 | 7117/14300 | -3.2% | -$2251.24 | 55 | 241 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-30 | +$0.34 |  |  | -$5.86 |
+| 2026-12-30 | +$0.34 |  |  | -$2.32 |
 | 2026-12-29 |  |  |  | +$1.65 |
 | 2026-12-28 |  |  |  | +$6.54 |
 | 2026-12-27 |  |  |  | -$128.59 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-30 coin_flip: Ethereum Up or Down - December 31, 4:40AM-4:45AM ET -> Down at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Morehead State Eagles vs. UT Martin Skyhawks: O/U 142.5 -> Over at 0.502 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in Miami be between 58°F and 59°F on December 30? -> Yes at 0.432 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-30 coin_flip: Bitcoin Up or Down - December 30, 11:15PM-11:30PM ET -> Down at 0.522 ($5.00)
+- 2026-12-30 coin_flip: Ethereum Up or Down - December 30, 8:30PM-8:45PM ET -> Down at 0.512 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-30 coin_flip: Dogecoin Up or Down - December 31, 7:00AM-8:00AM ET -> Up at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Ethereum Up or Down - December 30, 6:50PM-6:55PM ET -> Down at 0.512 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-30 coin_flip: Louisiana-Lafayette Ragin' Cajuns vs. Georgia Southern Eagles -> Louisiana-Lafayette Ragin' Cajuns at 0.537 ($5.00)
+- 2026-12-30 coin_flip: Boston United FC vs. Eastleigh FC: O/U 4.5 -> Over at 0.218 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -69,7 +69,7 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
 | 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
 | 3 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
-| 4 | low_temp_favourite | 133 | 64/133 | -3.3% | -$21.89 | 13 | 7 | FAIL |
+| 4 | low_temp_favourite | 134 | 65/134 | -2.6% | -$17.37 | 13 | 6 | FAIL |
 | 5 | fade_move | 1334 | 447/1334 | -6.2% | -$414.64 | 42 | 5 | FAIL |
 | 6 | nothing_happens_week | 77 | 55/77 | -6.3% | -$24.11 | 18 | 57 | FAIL |
 | 7 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
