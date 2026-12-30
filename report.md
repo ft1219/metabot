@@ -1,16 +1,16 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-30 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-30 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
 | 1 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
-| 2 | temp_observed_low | 2 | 2/2 | +46.0% | +$4.60 | 1 | 2 | too early |
+| 2 | temp_observed_low | 3 | 2/3 | -2.7% | -$0.40 | 1 | 1 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14206 | 7068/14206 | -3.2% | -$2252.12 | 55 | 217 | yardstick |
+| 5 | coin_flip | 14217 | 7072/14217 | -3.2% | -$2272.31 | 55 | 213 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | ladder_gap | temp_observed_low | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-30 |  | +$4.60 |  | -$3.20 |
+| 2026-12-30 |  | -$0.40 |  | -$23.39 |
 | 2026-12-29 |  |  |  | +$1.65 |
 | 2026-12-28 |  |  |  | +$6.54 |
 | 2026-12-27 |  |  |  | -$128.59 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-30 coin_flip: Silver Up or Down - December 30, 8:30AM-8:45AM ET -> Up at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Will Accrington Stanley FC vs. Shrewsbury Town FC end in a draw? -> Yes at 0.300 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-30 coin_flip: Oklahoma Sooners vs. Ole Miss Rebels (W) -> Ole Miss Rebels at 0.368 ($5.00)
+- 2026-12-30 coin_flip: Stanford Cardinal vs. Notre Dame Fighting Irish: O/U 132.5 -> Under at 0.321 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Austin be between 32°F and 33°F on December 29? -> Yes at 0.421 ($5.00)
-- 2026-12-30 coin_flip: Silver Up or Down - December 30, 9:30PM-9:45PM ET -> Up at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Dogecoin Up or Down - December 30, 6:15AM-6:30AM ET -> Up at 0.512 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in New York City be between 40°F and 41°F on December 29? -> Yes at 0.901 ($5.00)
-- 2026-12-30 coin_flip: Rochdale AFC vs. Chesterfield FC: 1st Half O/U 1.5 -> Over at 0.422 ($5.00)
+- 2026-12-30 coin_flip: XRP Up or Down - December 30, 11:10AM-11:15AM ET -> Up at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 38 (38 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 8 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 16 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
