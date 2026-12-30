@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-30 02:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-30 03:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2026-12-30 02:47 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 3 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
 | 4 | temp_observed_low | 0 | - | - | +$0.00 | 0 | 4 | too early |
-| 5 | coin_flip | 14125 | 7024/14125 | -3.2% | -$2263.70 | 55 | 250 | yardstick |
+| 5 | coin_flip | 14138 | 7032/14138 | -3.2% | -$2253.75 | 55 | 245 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|
-| 2026-12-30 |  |  | -$14.78 |
+| 2026-12-30 |  |  | -$4.83 |
 | 2026-12-29 |  |  | +$1.65 |
 | 2026-12-28 |  |  | +$6.54 |
 | 2026-12-27 |  |  | -$128.59 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
-- 2026-12-30 coin_flip: Ethereum Up or Down - December 30, 2:15PM-2:30PM ET -> Down at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Dogecoin Up or Down - December 30, 1:00AM-1:15AM ET -> Up at 0.512 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-30 coin_flip: AFC Wimbledon vs. Peterborough United FC: O/U 1.5 -> Over at 0.808 ($5.00)
+- 2026-12-30 coin_flip: Dogecoin Up or Down - December 30, 12:30AM-12:45AM ET -> Down at 0.512 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Austin be between 32°F and 33°F on December 29? -> Yes at 0.421 ($5.00)
-- 2026-12-30 coin_flip: BNB Up or Down - December 30, 4:00AM-5:00AM ET -> Down at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Difaâ Hassani El Jadida vs. Maghreb AS de Fès: O/U 2.5 -> Over at 0.351 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in New York City be between 40°F and 41°F on December 29? -> Yes at 0.901 ($5.00)
-- 2026-12-30 coin_flip: Bitcoin Up or Down - December 30, 1:05AM-1:10AM ET -> Down at 0.522 ($5.00)
+- 2026-12-30 coin_flip: BNB Up or Down - December 30, 10:15PM-10:20PM ET -> Up at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -66,10 +66,10 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | low_temp_favourite | 128 | 63/128 | -0.8% | -$4.92 | 13 | 12 | FAIL |
-| 2 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
-| 3 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
-| 4 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
+| 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
+| 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
+| 3 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
+| 4 | low_temp_favourite | 130 | 63/130 | -2.3% | -$14.92 | 13 | 10 | FAIL |
 | 5 | fade_move | 1334 | 447/1334 | -6.2% | -$414.64 | 42 | 5 | FAIL |
 | 6 | nothing_happens_week | 77 | 55/77 | -6.3% | -$24.11 | 18 | 57 | FAIL |
 | 7 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
@@ -85,10 +85,10 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 17 | follow_move_cheap | 465 | 131/465 | -23.2% | -$539.96 | 27 | 2 | FAIL |
 | 18 | crypto_touch | 40 | 18/40 | -31.3% | -$61.33 | 14 | 0 | FAIL |
 
-- **low_temp_favourite** (stopped 2026-12-30): Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
 - **sports_favourite** (stopped 2026-12-16): Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
 - **safe_no_week** (stopped 2026-12-02): Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
+- **low_temp_favourite** (stopped 2026-12-30): Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
 - **fade_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went down.
 - **nothing_happens_week** (stopped 2026-12-29): nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **follow_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went up.
