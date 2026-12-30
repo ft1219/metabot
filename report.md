@@ -1,21 +1,21 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-30 14:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-30 15:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
-| 2 | temp_observed_low | 3 | 2/3 | -2.7% | -$0.40 | 1 | 3 | too early |
+| 1 | temp_observed_low | 4 | 3/4 | +1.7% | +$0.34 | 1 | 2 | too early |
+| 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14276 | 7104/14276 | -3.2% | -$2257.09 | 55 | 241 | yardstick |
+| 5 | coin_flip | 14280 | 7107/14280 | -3.2% | -$2248.81 | 55 | 245 | yardstick |
 
 What each one does:
 
-- **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
 - **temp_observed_low**: Daily "Lowest temperature in <city>" markets, on the day itself: read the airport's own weather reports (the ones the market is settled on) and, at 4-7 am or 8 pm-midnight local time, buy Yes on the range holding the lowest reading so far, at 40-90c (past check: about +5-12c a share in November and again in December; strict pass rule).
+- **ladder_gap**: A coin's two daily price ladders ("above ___" and "price on") for the same day: when No on "above K" plus Yes on every range from K up costs less than $1, buy the set (one of them always pays).
 - **price_gap**: Multi-choice markets whose prices add up to less than $1: buy every choice.
 - **kalshi_check**: NBA, NFL, NHL and college games before kick-off: compare Polymarket with Kalshi (a bigger US prediction market) and buy a team on Polymarket when it costs at least 3c less than Kalshi's price for the same team.
 - **coin_flip**: Yardstick: random side, random market (should lose a little).
@@ -25,9 +25,9 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 ## Profit by day (trades that finished that day)
 
-| Day | ladder_gap | temp_observed_low | price_gap | coin_flip |
+| Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-30 |  | -$0.40 |  | -$8.17 |
+| 2026-12-30 | +$0.34 |  |  | +$0.12 |
 | 2026-12-29 |  |  |  | +$1.65 |
 | 2026-12-28 |  |  |  | +$6.54 |
 | 2026-12-27 |  |  |  | -$128.59 |
@@ -40,18 +40,18 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
+- 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-30 coin_flip: Ethereum Up or Down - December 31, 6:20AM-6:25AM ET -> Up at 0.512 ($5.00)
-- 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
+- 2026-12-30 coin_flip: Solana Up or Down - December 30, 9:05PM-9:10PM ET -> Down at 0.512 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in Miami be between 58°F and 59°F on December 30? -> Yes at 0.432 ($5.00)
-- 2026-12-30 coin_flip: XRP Up or Down - December 31, 5:30AM-5:35AM ET -> Up at 0.512 ($5.00)
-- 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
+- 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
+- 2026-12-30 coin_flip: Rockets vs. Warriors: 1Q O/U 53.5 -> Over at 0.586 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
-- 2026-12-30 coin_flip: Solana Up or Down - December 30, 10:40PM-10:45PM ET -> Down at 0.512 ($5.00)
+- 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
+- 2026-12-30 coin_flip: BNB Up or Down - December 30, 1:55PM-2:00PM ET -> Down at 0.512 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-30 coin_flip: BNB Up or Down - December 30, 11:10PM-11:15PM ET -> Up at 0.512 ($5.00)
+- 2026-12-30 coin_flip: Hyperliquid Up or Down - December 30, 1:55PM-2:00PM ET -> Down at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -69,7 +69,7 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
 | 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
 | 3 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
-| 4 | low_temp_favourite | 132 | 64/132 | -2.6% | -$16.89 | 13 | 8 | FAIL |
+| 4 | low_temp_favourite | 133 | 64/133 | -3.3% | -$21.89 | 13 | 7 | FAIL |
 | 5 | fade_move | 1334 | 447/1334 | -6.2% | -$414.64 | 42 | 5 | FAIL |
 | 6 | nothing_happens_week | 77 | 55/77 | -6.3% | -$24.11 | 18 | 57 | FAIL |
 | 7 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 8 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
