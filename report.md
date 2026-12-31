@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-31 13:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-31 14:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2026-12-31 13:27 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14544 | 7231/14544 | -3.3% | -$2350.71 | 56 | 245 | yardstick |
+| 5 | coin_flip | 14548 | 7232/14548 | -3.3% | -$2360.96 | 56 | 249 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-31 | +$7.72 |  |  | -$39.60 |
+| 2026-12-31 | +$7.72 |  |  | -$49.85 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
 | 2026-12-28 |  |  |  | +$6.54 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Jeddah be 21°C on December 31? -> Yes at 0.861 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-31 coin_flip: Abha Saudi Club leading at halftime? -> Yes at 0.321 ($5.00)
+- 2026-12-31 coin_flip: XRP Up or Down - January 1, 5:05AM-5:10AM ET -> Up at 0.512 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Solana Up or Down - January 1, 5:40AM-5:45AM ET -> Down at 0.512 ($5.00)
+- 2026-12-31 coin_flip: Dogecoin Up or Down - December 31, 6:15PM-6:20PM ET -> Down at 0.512 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in Miami be between 58°F and 59°F on December 30? -> Yes at 0.432 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Bitcoin Up or Down - January 1, 2:00AM-3:00AM ET -> Up at 0.512 ($5.00)
+- 2026-12-31 coin_flip: Bakersfield Roadrunners vs. Utah Valley Wolverines: O/U 149.5 -> Under at 0.472 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
-- 2026-12-31 coin_flip: Bitcoin Up or Down - December 31, 6:40PM-6:45PM ET -> Down at 0.522 ($5.00)
+- 2026-12-31 coin_flip: Will Grimsby Town FC win on 2027-01-01? -> No at 0.462 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
