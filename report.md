@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-31 02:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-31 02:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2026-12-31 02:07 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14425 | 7171/14425 | -3.2% | -$2320.67 | 56 | 228 | yardstick |
+| 5 | coin_flip | 14436 | 7178/14436 | -3.2% | -$2309.98 | 56 | 225 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-31 |  |  |  | -$9.56 |
+| 2026-12-31 |  |  |  | +$1.13 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
 | 2026-12-28 |  |  |  | +$6.54 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-31 coin_flip: Will Western Sydney Wanderers FC win on 2027-01-01? -> Yes at 0.622 ($5.00)
+- 2026-12-31 coin_flip: USA 500 Up or Down - December 31, 12:00PM-1:00PM ET -> Up at 0.526 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in Miami be between 58°F and 59°F on December 30? -> Yes at 0.432 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: UC Santa Barbara Gauchos vs. California Baptist Lancers: O/U 141.5 -> Under at 0.532 ($5.00)
+- 2026-12-31 coin_flip: Spread: AC Milan (-1.5) -> AC Monza at 0.720 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Spread: Commanders (-2.5) -> Commanders at 0.239 ($5.00)
+- 2026-12-31 coin_flip: Torino FC vs. Venezia FC: Both Teams to Score -> No at 0.482 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-31 coin_flip: Map Handicap: FNC (-1.5) vs Johnny Speeds (+1.5) -> Johnny Speeds at 0.442 ($5.00)
+- 2026-12-31 coin_flip: Memphis vs. Louisiana Tech -> Louisiana Tech at 0.208 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -78,9 +78,9 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 10 | follow_move_2 | 765 | 441/765 | -10.3% | -$391.84 | 30 | 2 | FAIL |
 | 11 | sports_underdog | 4488 | 1083/4488 | -11.0% | -$2455.90 | 31 | 0 | FAIL |
 | 12 | nothing_happens | 52 | 35/52 | -12.5% | -$32.40 | 15 | 1 | FAIL |
-| 13 | move_ai_clean | 135 | 33/135 | -17.8% | -$118.64 | 40 | 7 | stopped early |
+| 13 | move_ai_clean | 136 | 33/136 | -18.4% | -$123.64 | 41 | 6 | stopped early |
 | 14 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
-| 15 | move_ai | 192 | 50/192 | -20.7% | -$196.76 | 41 | 10 | FAIL |
+| 15 | move_ai | 193 | 50/193 | -21.1% | -$201.76 | 42 | 9 | FAIL |
 | 16 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
 | 17 | follow_move_cheap | 465 | 131/465 | -23.2% | -$539.96 | 27 | 2 | FAIL |
 | 18 | crypto_touch | 40 | 18/40 | -31.3% | -$61.33 | 14 | 0 | FAIL |
