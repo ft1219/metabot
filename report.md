@@ -1,16 +1,16 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-31 20:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-31 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | temp_observed_low | 6 | 5/6 | +26.9% | +$8.06 | 2 | 3 | too early |
+| 1 | temp_observed_low | 7 | 6/7 | +25.3% | +$8.87 | 2 | 2 | too early |
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14603 | 7262/14603 | -3.2% | -$2333.08 | 56 | 274 | yardstick |
+| 5 | coin_flip | 14612 | 7266/14612 | -3.2% | -$2342.92 | 56 | 273 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-31 | +$7.72 |  |  | -$21.97 |
+| 2026-12-31 | +$8.53 |  |  | -$31.81 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
 | 2026-12-28 |  |  |  | +$6.54 |
@@ -43,22 +43,22 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Paris be 5°C on December 31? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-31 coin_flip: Will Woking FC vs. Scunthorpe United FC end in a draw? -> Yes at 0.259 ($5.00)
+- 2026-12-31 coin_flip: Will the highest temperature in Manila be 32°C on January 2? -> Yes at 0.462 ($5.00)
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Munich be 2°C on December 31? -> Yes at 0.542 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Dogecoin Up or Down - December 31, 6:30PM-6:45PM ET -> Up at 0.512 ($5.00)
+- 2026-12-31 coin_flip: Will Málaga CF win on 2027-01-03? -> No at 0.642 ($5.00)
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Jeddah be 21°C on December 31? -> Yes at 0.861 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Zcash Up or Down - December 31, 9:10PM-9:15PM ET -> Down at 0.512 ($5.00)
+- 2026-12-31 coin_flip: Ethereum Up or Down - January 1, 11:35AM-11:40AM ET -> Up at 0.512 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
-- 2026-12-31 coin_flip: BNB Up or Down - January 1, 1:55AM-2:00AM ET -> Up at 0.512 ($5.00)
+- 2026-12-31 coin_flip: Ethereum Up or Down - December 31, 6:40PM-6:45PM ET -> Down at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 0 checks, $0.00 of OpenAI credit (limit $1.00 a day). Since the start: 352 checks ($34.03 spent in all); on 209 the AI beat the price by 5c or more and 202 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 96 of the 352 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 334 with a result: AI error 0.238, market price 0.184 (lower is better; always saying 50% scores 0.250); the AI was closer on 105.
-- Checks where it saw no betting odds, 247 with a result: AI error 0.229, market price 0.184 (lower is better; always saying 50% scores 0.250); the AI was closer on 77.
-18 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+- All checked markets, 336 with a result: AI error 0.239, market price 0.185 (lower is better; always saying 50% scores 0.250); the AI was closer on 106.
+- Checks where it saw no betting odds, 249 with a result: AI error 0.232, market price 0.185 (lower is better; always saying 50% scores 0.250); the AI was closer on 78.
+16 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -79,9 +79,9 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 11 | sports_underdog | 4488 | 1083/4488 | -11.0% | -$2455.90 | 31 | 0 | FAIL |
 | 12 | nothing_happens | 52 | 35/52 | -12.5% | -$32.40 | 15 | 1 | FAIL |
 | 13 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
-| 14 | move_ai_clean | 137 | 33/137 | -19.0% | -$128.64 | 41 | 5 | stopped early |
+| 14 | move_ai_clean | 138 | 33/138 | -19.6% | -$133.64 | 41 | 4 | stopped early |
 | 15 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
-| 16 | move_ai | 195 | 50/195 | -21.9% | -$211.76 | 42 | 7 | FAIL |
+| 16 | move_ai | 196 | 50/196 | -22.4% | -$216.76 | 42 | 6 | FAIL |
 | 17 | follow_move_cheap | 465 | 131/465 | -23.2% | -$539.96 | 27 | 2 | FAIL |
 | 18 | crypto_touch | 40 | 18/40 | -31.3% | -$61.33 | 14 | 0 | FAIL |
 
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 18 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 9 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
