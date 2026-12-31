@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-31 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-31 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2026-12-31 21:27 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14612 | 7266/14612 | -3.2% | -$2342.92 | 56 | 273 | yardstick |
+| 5 | coin_flip | 14619 | 7271/14619 | -3.2% | -$2331.17 | 56 | 274 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-31 | +$8.53 |  |  | -$31.81 |
+| 2026-12-31 | +$8.53 |  |  | -$20.06 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
 | 2026-12-28 |  |  |  | +$6.54 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Paris be 5°C on December 31? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-31 coin_flip: Will the highest temperature in Manila be 32°C on January 2? -> Yes at 0.462 ($5.00)
+- 2026-12-31 coin_flip: Middlesbrough FC vs. Preston North End FC: Draw at halftime? -> No at 0.701 ($5.00)
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Munich be 2°C on December 31? -> Yes at 0.542 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Will Málaga CF win on 2027-01-03? -> No at 0.642 ($5.00)
+- 2026-12-31 coin_flip: Dundee FC vs. Dundee United FC: Dundee FC O/U 0.5 -> Over at 0.789 ($5.00)
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Jeddah be 21°C on December 31? -> Yes at 0.861 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Ethereum Up or Down - January 1, 11:35AM-11:40AM ET -> Up at 0.512 ($5.00)
+- 2026-12-31 coin_flip: Forest Green Rovers FC leading at halftime? -> Yes at 0.382 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
-- 2026-12-31 coin_flip: Ethereum Up or Down - December 31, 6:40PM-6:45PM ET -> Down at 0.512 ($5.00)
+- 2026-12-31 coin_flip: BNB Up or Down - January 1, 12:50AM-12:55AM ET -> Down at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -71,8 +71,8 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 3 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
 | 4 | low_temp_favourite | 139 | 68/139 | -2.1% | -$14.28 | 14 | 1 | FAIL |
 | 5 | fade_move | 1334 | 447/1334 | -6.2% | -$414.64 | 42 | 5 | FAIL |
-| 6 | nothing_happens_week | 80 | 57/80 | -6.2% | -$24.97 | 20 | 54 | FAIL |
-| 7 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
+| 6 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
+| 7 | nothing_happens_week | 82 | 57/82 | -8.5% | -$34.97 | 20 | 52 | FAIL |
 | 8 | follow_move_big | 596 | 380/596 | -8.7% | -$258.58 | 26 | 1 | FAIL |
 | 9 | crypto_model | 127 | 68/127 | -9.5% | -$58.53 | 22 | 0 | FAIL |
 | 10 | follow_move_2 | 765 | 441/765 | -10.3% | -$391.84 | 30 | 2 | FAIL |
@@ -90,8 +90,8 @@ These failed their test (or could no longer pass it), so they make no new trades
 - **safe_no_week** (stopped 2026-12-02): Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
 - **low_temp_favourite** (stopped 2026-12-30): Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
 - **fade_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went down.
-- **nothing_happens_week** (stopped 2026-12-29): nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **follow_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went up.
+- **nothing_happens_week** (stopped 2026-12-29): nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **follow_move_big** (stopped 2026-12-02): follow_move, only after a 20c+ move in a day (from 17 Nov).
 - **crypto_model** (stopped 2026-12-16): Daily Bitcoin, Ethereum, Solana and XRP price ladders ("above ___ on <day>", "price on <day>"): work out each strike's chance with the options formula from today's price and volatility, and buy the side it rates at least 7c above its price.
 - **follow_move_2** (stopped 2026-12-02): Same as follow_move, restarted on 17 Nov so it is judged on new trades only.
