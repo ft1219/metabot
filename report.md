@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-31 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2026-12-31 00:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2026-12-31 00:07 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14409 | 7164/14409 | -3.2% | -$2306.84 | 56 | 220 | yardstick |
+| 5 | coin_flip | 14416 | 7167/14416 | -3.2% | -$2313.11 | 56 | 221 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2026-12-31 |  |  |  | +$4.27 |
+| 2026-12-31 |  |  |  | -$2.00 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
 | 2026-12-28 |  |  |  | +$6.54 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-31 coin_flip: Hyperliquid Up or Down - December 31, 9:15AM-9:30AM ET -> Down at 0.512 ($5.00)
+- 2026-12-31 coin_flip: AFC Bournemouth vs. Aston Villa FC: 1st Half O/U 1.5 -> Under at 0.642 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in Miami be between 58°F and 59°F on December 30? -> Yes at 0.432 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: BNB Up or Down - December 31, 9:00AM-9:05AM ET -> Down at 0.512 ($5.00)
+- 2026-12-31 coin_flip: Spread: Carolina Hurricanes (-2.5) -> Detroit Red Wings at 0.671 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -3°C on December 30? -> Yes at 0.871 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: WTI Crude Oil Up or Down - December 30, 8:45PM-9:00PM ET -> Down at 0.512 ($5.00)
+- 2026-12-31 coin_flip: FC Lorient vs. AJ Auxerre: O/U 9.5 Total Corners -> Over at 0.517 ($5.00)
 - 2026-12-29 temp_observed_low: Will the lowest temperature in Miami be between 56°F and 57°F on December 29? -> Yes at 0.552 ($5.00)
-- 2026-12-31 coin_flip: Woking FC vs. Scunthorpe United FC: O/U 4.5 -> Over at 0.259 ($5.00)
+- 2026-12-31 coin_flip: BNB Up or Down - December 31, 12:45AM-1:00AM ET -> Up at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -69,7 +69,7 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
 | 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
 | 3 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
-| 4 | low_temp_favourite | 135 | 66/135 | -1.8% | -$12.01 | 13 | 5 | FAIL |
+| 4 | low_temp_favourite | 136 | 66/136 | -2.5% | -$17.01 | 14 | 4 | FAIL |
 | 5 | fade_move | 1334 | 447/1334 | -6.2% | -$414.64 | 42 | 5 | FAIL |
 | 6 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
 | 7 | nothing_happens_week | 79 | 56/79 | -6.6% | -$25.94 | 19 | 55 | FAIL |
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 8 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 18 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
