@@ -1,16 +1,16 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2027-01-01 21:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2027-01-01 22:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | temp_observed_low | 10 | 8/10 | +18.5% | +$9.25 | 3 | 4 | too early |
+| 1 | temp_observed_low | 10 | 8/10 | +18.5% | +$9.25 | 3 | 5 | too early |
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14852 | 7386/14852 | -3.2% | -$2371.69 | 57 | 320 | yardstick |
+| 5 | coin_flip | 14859 | 7389/14859 | -3.2% | -$2378.59 | 57 | 321 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2027-01-01 | +$5.38 |  |  | -$6.93 |
+| 2027-01-01 | +$5.38 |  |  | -$13.83 |
 | 2026-12-31 | +$3.53 |  |  | -$53.65 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
@@ -40,18 +40,18 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2027-01-01 temp_observed_low: Will the lowest temperature in Chengdu be 4°C on January 2? -> Yes at 0.522 ($5.00)
+- 2027-01-01 temp_observed_low: Will the lowest temperature in London be 3°C on January 1? -> Yes at 0.492 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2027-01-01 coin_flip: Will Dundee FC vs. Dundee United FC end in a draw? -> Yes at 0.280 ($5.00)
-- 2027-01-01 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -8°C on January 2? -> Yes at 0.762 ($5.00)
+- 2027-01-01 coin_flip: Zcash Up or Down - January 2, 12:40AM-12:45AM ET -> Up at 0.512 ($5.00)
+- 2027-01-01 temp_observed_low: Will the lowest temperature in Chengdu be 4°C on January 2? -> Yes at 0.522 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2027-01-01 coin_flip: Florida Gators vs. Arkansas Razorbacks (W) -> Arkansas Razorbacks at 0.422 ($5.00)
-- 2027-01-01 temp_observed_low: Will the lowest temperature in Moscow be 0°C on January 1? -> Yes at 0.812 ($5.00)
+- 2027-01-01 coin_flip: Toulouse FC vs. Angers SCO: Both Teams to Score -> No at 0.482 ($5.00)
+- 2027-01-01 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -8°C on January 2? -> Yes at 0.762 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2027-01-01 coin_flip: Will the highest temperature in Milan be 10°C on January 3? -> No at 0.642 ($5.00)
-- 2027-01-01 temp_observed_low: Will the lowest temperature in Miami be between 58°F and 59°F on January 1? -> Yes at 0.432 ($5.00)
-- 2027-01-01 coin_flip: XRP Up or Down on January 2? -> Down at 0.782 ($5.00)
+- 2027-01-01 coin_flip: Ethereum Up or Down - January 1, 7:55PM-8:00PM ET -> Up at 0.512 ($5.00)
+- 2027-01-01 temp_observed_low: Will the lowest temperature in Moscow be 0°C on January 1? -> Yes at 0.812 ($5.00)
+- 2027-01-01 coin_flip: Galatasaray SK vs. Konyaspor: Galatasaray SK O/U 3.5 -> Over at 0.218 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 14 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 9 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
