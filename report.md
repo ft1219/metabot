@@ -1,16 +1,16 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2027-01-01 08:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2027-01-01 09:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | temp_observed_low | 9 | 7/9 | +18.0% | +$8.09 | 3 | 1 | too early |
+| 1 | temp_observed_low | 9 | 7/9 | +18.0% | +$8.09 | 3 | 2 | too early |
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14728 | 7324/14728 | -3.2% | -$2344.28 | 57 | 292 | yardstick |
+| 5 | coin_flip | 14731 | 7324/14731 | -3.2% | -$2354.31 | 57 | 297 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2027-01-01 | +$4.22 |  |  | +$20.48 |
+| 2027-01-01 | +$4.22 |  |  | +$10.46 |
 | 2026-12-31 | +$3.53 |  |  | -$53.65 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
@@ -40,25 +40,25 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 ## Latest pretend buys (newest of each strategy first)
 
-- 2027-01-01 temp_observed_low: Will the lowest temperature in Munich be 2°C on January 1? -> Yes at 0.861 ($5.00)
+- 2027-01-01 temp_observed_low: Will the lowest temperature in Miami be between 58°F and 59°F on January 1? -> Yes at 0.432 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2027-01-01 coin_flip: Dogecoin Up or Down - January 1, 5:30AM-5:35AM ET -> Up at 0.512 ($5.00)
-- 2026-12-31 temp_observed_low: Will the lowest temperature in Paris be 5°C on December 31? -> Yes at 0.762 ($5.00)
+- 2027-01-01 coin_flip: Spread: Cardinals (-4.5) -> Cardinals at 0.218 ($5.00)
+- 2027-01-01 temp_observed_low: Will the lowest temperature in Munich be 2°C on January 1? -> Yes at 0.861 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2027-01-01 coin_flip: XRP Up or Down - January 1, 7:55AM-8:00AM ET -> Down at 0.512 ($5.00)
-- 2026-12-31 temp_observed_low: Will the lowest temperature in Munich be 2°C on December 31? -> Yes at 0.542 ($5.00)
+- 2027-01-01 coin_flip: Will AFC Bournemouth vs. Aston Villa FC end in a draw? -> No at 0.759 ($5.00)
+- 2026-12-31 temp_observed_low: Will the lowest temperature in Paris be 5°C on December 31? -> Yes at 0.762 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2027-01-01 coin_flip: Solana Up or Down - January 1, 6:00AM-6:15AM ET -> Up at 0.512 ($5.00)
-- 2026-12-31 temp_observed_low: Will the lowest temperature in Jeddah be 21°C on December 31? -> Yes at 0.861 ($5.00)
-- 2027-01-01 coin_flip: Ethereum Up or Down - January 1, 11:30AM-11:35AM ET -> Down at 0.512 ($5.00)
+- 2027-01-01 coin_flip: XRP Up or Down - January 1, 2:05PM-2:10PM ET -> Down at 0.512 ($5.00)
+- 2026-12-31 temp_observed_low: Will the lowest temperature in Munich be 2°C on December 31? -> Yes at 0.542 ($5.00)
+- 2027-01-01 coin_flip: Real Oviedo to score first vs. CD Castellón? -> No at 0.681 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 0 checks, $0.00 of OpenAI credit (limit $1.00 a day). Since the start: 352 checks ($34.03 spent in all); on 209 the AI beat the price by 5c or more and 202 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 96 of the 352 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 345 with a result: AI error 0.241, market price 0.182 (lower is better; always saying 50% scores 0.250); the AI was closer on 107.
-- Checks where it saw no betting odds, 252 with a result: AI error 0.233, market price 0.184 (lower is better; always saying 50% scores 0.250); the AI was closer on 78.
-7 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+- All checked markets, 347 with a result: AI error 0.241, market price 0.181 (lower is better; always saying 50% scores 0.250); the AI was closer on 107.
+- Checks where it saw no betting odds, 254 with a result: AI error 0.234, market price 0.182 (lower is better; always saying 50% scores 0.250); the AI was closer on 78.
+5 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -70,7 +70,7 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
 | 3 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
 | 4 | low_temp_favourite | 139 | 68/139 | -2.1% | -$14.28 | 14 | 1 | FAIL |
-| 5 | nothing_happens_week | 93 | 68/93 | -5.9% | -$27.33 | 21 | 41 | FAIL |
+| 5 | nothing_happens_week | 95 | 70/95 | -5.4% | -$25.79 | 21 | 39 | FAIL |
 | 6 | fade_move | 1334 | 447/1334 | -6.2% | -$414.64 | 42 | 5 | FAIL |
 | 7 | follow_move | 1196 | 710/1196 | -6.3% | -$375.87 | 41 | 5 | FAIL |
 | 8 | follow_move_big | 596 | 380/596 | -8.7% | -$258.58 | 26 | 1 | FAIL |
@@ -79,10 +79,10 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 11 | sports_underdog | 4488 | 1083/4488 | -11.0% | -$2455.90 | 31 | 0 | FAIL |
 | 12 | nothing_happens | 52 | 35/52 | -12.5% | -$32.40 | 15 | 1 | FAIL |
 | 13 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
-| 14 | move_ai_clean | 139 | 33/139 | -20.2% | -$138.64 | 42 | 3 | stopped early |
+| 14 | move_ai_clean | 141 | 33/141 | -21.3% | -$148.64 | 42 | 1 | stopped early |
 | 15 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
 | 16 | follow_move_cheap | 465 | 131/465 | -23.2% | -$539.96 | 27 | 2 | FAIL |
-| 17 | move_ai | 199 | 50/199 | -23.5% | -$231.76 | 43 | 3 | FAIL |
+| 17 | move_ai | 201 | 50/201 | -24.3% | -$241.76 | 43 | 1 | FAIL |
 | 18 | crypto_touch | 40 | 18/40 | -31.3% | -$61.33 | 14 | 0 | FAIL |
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 18 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 9 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
