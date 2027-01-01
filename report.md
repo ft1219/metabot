@@ -1,16 +1,16 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2026-12-31 23:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2027-01-01 00:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | temp_observed_low | 8 | 6/8 | +9.7% | +$3.87 | 2 | 1 | too early |
+| 1 | temp_observed_low | 9 | 7/9 | +18.0% | +$8.09 | 3 | 0 | too early |
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14641 | 7279/14641 | -3.3% | -$2364.76 | 56 | 268 | yardstick |
+| 5 | coin_flip | 14652 | 7282/14652 | -3.3% | -$2392.21 | 57 | 265 | yardstick |
 
 What each one does:
 
@@ -27,6 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
+| 2027-01-01 | +$4.22 |  |  | -$27.45 |
 | 2026-12-31 | +$3.53 |  |  | -$53.65 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
@@ -36,29 +37,28 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 | 2026-12-25 |  |  |  | -$81.02 |
 | 2026-12-24 |  |  |  | -$20.09 |
 | 2026-12-23 |  |  |  | -$13.25 |
-| 2026-12-22 |  |  |  | +$29.16 |
 
 ## Latest pretend buys (newest of each strategy first)
 
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Paris be 5°C on December 31? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2026-12-31 coin_flip: Norwich City FC vs. Lincoln City FC: Lincoln City FC O/U 0.5 -> Under at 0.402 ($5.00)
+- 2027-01-01 coin_flip: Ohio vs. North Dakota State: O/U 48.5 -> Over at 0.398 ($5.00)
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Munich be 2°C on December 31? -> Yes at 0.542 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Solana Up or Down - January 1, 5:30AM-5:35AM ET -> Down at 0.512 ($5.00)
+- 2027-01-01 coin_flip: Zcash Up or Down - January 1, 1:15AM-1:30AM ET -> Down at 0.512 ($5.00)
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Jeddah be 21°C on December 31? -> Yes at 0.861 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2026-12-31 coin_flip: Will the highest temperature in Mexico City be 24°C on January 1? -> Yes at 0.572 ($5.00)
+- 2027-01-01 coin_flip: FC Lorient vs. AJ Auxerre: FC Lorient 1st Half O/U 0.5 -> Over at 0.562 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
-- 2026-12-31 coin_flip: Spread: Wrexham AFC (-1.5) -> Wrexham AFC at 0.259 ($5.00)
+- 2027-01-01 coin_flip: Spread: Western Sydney Wanderers FC (-1.5) -> Western Sydney Wanderers FC at 0.382 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 0 checks, $0.00 of OpenAI credit (limit $1.00 a day). Since the start: 352 checks ($34.03 spent in all); on 209 the AI beat the price by 5c or more and 202 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 96 of the 352 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 336 with a result: AI error 0.239, market price 0.185 (lower is better; always saying 50% scores 0.250); the AI was closer on 106.
+- All checked markets, 337 with a result: AI error 0.239, market price 0.184 (lower is better; always saying 50% scores 0.250); the AI was closer on 106.
 - Checks where it saw no betting odds, 249 with a result: AI error 0.232, market price 0.185 (lower is better; always saying 50% scores 0.250); the AI was closer on 78.
-16 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+15 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -81,7 +81,7 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 13 | weather_forecast | 1630 | 858/1630 | -18.5% | -$1489.45 | 27 | 0 | FAIL |
 | 14 | move_ai_clean | 138 | 33/138 | -19.6% | -$133.64 | 41 | 4 | stopped early |
 | 15 | follow_move_crypto | 243 | 126/243 | -21.7% | -$263.69 | 21 | 0 | FAIL |
-| 16 | move_ai | 196 | 50/196 | -22.4% | -$216.76 | 42 | 6 | FAIL |
+| 16 | move_ai | 197 | 50/197 | -22.8% | -$221.76 | 43 | 5 | FAIL |
 | 17 | follow_move_cheap | 465 | 131/465 | -23.2% | -$539.96 | 27 | 2 | FAIL |
 | 18 | crypto_touch | 40 | 18/40 | -31.3% | -$61.33 | 14 | 0 | FAIL |
 
