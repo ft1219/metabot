@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2027-01-01 03:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2027-01-01 04:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2027-01-01 03:27 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14675 | 7295/14675 | -3.3% | -$2373.95 | 57 | 282 | yardstick |
+| 5 | coin_flip | 14682 | 7299/14682 | -3.2% | -$2360.40 | 57 | 283 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2027-01-01 | +$4.22 |  |  | -$9.18 |
+| 2027-01-01 | +$4.22 |  |  | +$4.37 |
 | 2026-12-31 | +$3.53 |  |  | -$53.65 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
 | 2026-12-29 |  |  |  | +$1.65 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Paris be 5°C on December 31? -> Yes at 0.762 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2027-01-01 coin_flip: Will the highest temperature in Ankara be 8°C on January 2? -> No at 0.662 ($5.00)
+- 2027-01-01 coin_flip: Will Al Dhafra SSC win on 2027-01-02? -> No at 0.779 ($5.00)
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Munich be 2°C on December 31? -> Yes at 0.542 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2027-01-01 coin_flip: Hyperliquid Up or Down - January 1, 4:40PM-4:45PM ET -> Up at 0.512 ($5.00)
+- 2027-01-01 coin_flip: Boston United FC leading at halftime? -> No at 0.701 ($5.00)
 - 2026-12-31 temp_observed_low: Will the lowest temperature in Jeddah be 21°C on December 31? -> Yes at 0.861 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2027-01-01 coin_flip: Dogecoin Up or Down - January 1, 1:20AM-1:25AM ET -> Down at 0.512 ($5.00)
+- 2027-01-01 coin_flip: Cavese 1919 leading at halftime? -> Yes at 0.290 ($5.00)
 - 2026-12-30 temp_observed_low: Will the lowest temperature in New York City be between 34°F and 35°F on December 30? -> Yes at 0.812 ($5.00)
-- 2027-01-01 coin_flip: Will the highest temperature in Miami be between 72°F and 73°F on January 1? -> Yes at 0.202 ($5.00)
+- 2027-01-01 coin_flip: Zcash Up or Down - January 1, 5:30PM-5:45PM ET -> Down at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
