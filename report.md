@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2027-01-02 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2027-01-02 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2027-01-02 06:47 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14920 | 7414/14920 | -3.3% | -$2445.29 | 58 | 364 | yardstick |
+| 5 | coin_flip | 14924 | 7416/14924 | -3.3% | -$2446.80 | 58 | 368 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2027-01-02 | -$9.19 |  |  | -$57.60 |
+| 2027-01-02 | -$9.19 |  |  | -$59.11 |
 | 2027-01-01 | +$5.38 |  |  | -$22.93 |
 | 2026-12-31 | +$3.53 |  |  | -$53.65 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
@@ -43,22 +43,22 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2027-01-02 temp_observed_low: Will the lowest temperature in Paris be 1°C on January 2? -> Yes at 0.754 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2027-01-02 coin_flip: Grand Canyon Antelopes vs. UC Davis Aggies: O/U 139.5 -> Under at 0.208 ($5.00)
+- 2027-01-02 coin_flip: Bitcoin Up or Down - January 2, 6:00PM-6:05PM ET -> Down at 0.522 ($5.00)
 - 2027-01-02 temp_observed_low: Will the lowest temperature in London be 1°C on January 2? -> Yes at 0.604 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2027-01-02 coin_flip: Girona FC vs. CE Sabadell FC: Draw at halftime? -> No at 0.572 ($5.00)
+- 2027-01-02 coin_flip: BNB Up or Down - January 2, 3:55PM-4:00PM ET -> Down at 0.512 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in London be 3°C on January 1? -> Yes at 0.492 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2027-01-02 coin_flip: Vancouver Canucks vs. Utah: O/U 6.5 -> Under at 0.572 ($5.00)
+- 2027-01-02 coin_flip: Bitcoin Up or Down - January 2, 2:15PM-2:20PM ET -> Up at 0.522 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in Chengdu be 4°C on January 2? -> Yes at 0.522 ($5.00)
-- 2027-01-02 coin_flip: Spread: Sacramento State Hornets (-9.5) -> Sacramento State Hornets at 0.270 ($5.00)
+- 2027-01-02 coin_flip: Celta Fortuna leading at halftime? -> Yes at 0.208 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 0 checks, $0.00 of OpenAI credit (limit $1.00 a day). Since the start: 352 checks ($34.03 spent in all); on 209 the AI beat the price by 5c or more and 202 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 96 of the 352 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 349 with a result: AI error 0.241, market price 0.180 (lower is better; always saying 50% scores 0.250); the AI was closer on 107.
+- All checked markets, 350 with a result: AI error 0.240, market price 0.180 (lower is better; always saying 50% scores 0.250); the AI was closer on 108.
 - Checks where it saw no betting odds, 255 with a result: AI error 0.234, market price 0.182 (lower is better; always saying 50% scores 0.250); the AI was closer on 78.
-3 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+2 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -66,11 +66,11 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | sure_thing | 5943 | 5506/5943 | -1.1% | -$330.61 | 34 | 3 | FAIL |
-| 2 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
-| 3 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
-| 4 | low_temp_favourite | 139 | 68/139 | -2.1% | -$14.28 | 14 | 1 | FAIL |
-| 5 | nothing_happens_week | 108 | 83/108 | -2.3% | -$12.49 | 22 | 26 | FAIL |
+| 1 | sure_thing | 5944 | 5507/5944 | -1.1% | -$330.40 | 35 | 2 | FAIL |
+| 2 | nothing_happens_week | 112 | 87/112 | -1.2% | -$6.98 | 22 | 22 | FAIL |
+| 3 | sports_favourite | 3160 | 2290/3160 | -1.3% | -$206.43 | 18 | 4 | FAIL |
+| 4 | safe_no_week | 2541 | 2391/2541 | -1.7% | -$218.13 | 41 | 3 | FAIL |
+| 5 | low_temp_favourite | 139 | 68/139 | -2.1% | -$14.28 | 14 | 1 | FAIL |
 | 6 | fade_move | 1335 | 448/1335 | -6.2% | -$412.90 | 43 | 4 | FAIL |
 | 7 | follow_move | 1197 | 710/1197 | -6.4% | -$380.87 | 42 | 4 | FAIL |
 | 8 | follow_move_big | 596 | 380/596 | -8.7% | -$258.58 | 26 | 1 | FAIL |
@@ -86,10 +86,10 @@ These failed their test (or could no longer pass it), so they make no new trades
 | 18 | crypto_touch | 40 | 18/40 | -31.3% | -$61.33 | 14 | 0 | FAIL |
 
 - **sure_thing** (stopped 2026-12-02): Buy the almost-sure side (90-97c) in the last 24 hours (sports and other markets).
+- **nothing_happens_week** (stopped 2026-12-29): nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **sports_favourite** (stopped 2026-12-16): Team-against-team sports lines in the 3 hours before kick-off: buy the favourite at 60-88c (the other side of sports_underdog, which lost 11%).
 - **safe_no_week** (stopped 2026-12-02): Buy the almost-sure side (92-98.5c), 1-7 days before the end, no sports.
 - **low_temp_favourite** (stopped 2026-12-30): Daily "Lowest temperature in <city>" markets, the day before (22-40 hours before the end): buy Yes on the range the market rates most likely, at 40-90c (past check: about +25-31% per $1 over ~125 buys).
-- **nothing_happens_week** (stopped 2026-12-29): nothing_happens further out: the same Yes/No questions 3-7 days before the end, buy No at 60-90c.
 - **fade_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went down.
 - **follow_move** (stopped 2026-12-02): After a traded 10c+ move in a day, buy the side that went up.
 - **follow_move_big** (stopped 2026-12-02): follow_move, only after a 20c+ move in a day (from 17 Nov).
@@ -109,5 +109,5 @@ These failed their test (or could no longer pass it), so they make no new trades
 No near-gaps today.
 
 Runs in the last 24 hours: 36 (36 with a problem).
-Latest problem: 14 position(s) ended more than 30 days ago and Polymarket has still not settled their market
+Latest problem: 13 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 10 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
