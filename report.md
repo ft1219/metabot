@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2027-01-02 07:27 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2027-01-02 08:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2027-01-02 07:27 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14924 | 7416/14924 | -3.3% | -$2446.80 | 58 | 368 | yardstick |
+| 5 | coin_flip | 14927 | 7419/14927 | -3.3% | -$2432.72 | 58 | 373 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2027-01-02 | -$9.19 |  |  | -$59.11 |
+| 2027-01-02 | -$9.19 |  |  | -$45.03 |
 | 2027-01-01 | +$5.38 |  |  | -$22.93 |
 | 2026-12-31 | +$3.53 |  |  | -$53.65 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2027-01-02 temp_observed_low: Will the lowest temperature in Paris be 1°C on January 2? -> Yes at 0.754 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2027-01-02 coin_flip: Bitcoin Up or Down - January 2, 6:00PM-6:05PM ET -> Down at 0.522 ($5.00)
+- 2027-01-02 coin_flip: Spread: Liberty Flames (-3.5) -> Delaware Fightin' Blue Hens at 0.290 ($5.00)
 - 2027-01-02 temp_observed_low: Will the lowest temperature in London be 1°C on January 2? -> Yes at 0.604 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2027-01-02 coin_flip: BNB Up or Down - January 2, 3:55PM-4:00PM ET -> Down at 0.512 ($5.00)
+- 2027-01-02 coin_flip: Spread: Atalanta BC (-1.5) -> Atalanta BC at 0.259 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in London be 3°C on January 1? -> Yes at 0.492 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2027-01-02 coin_flip: Bitcoin Up or Down - January 2, 2:15PM-2:20PM ET -> Up at 0.522 ($5.00)
+- 2027-01-02 coin_flip: Spread: Bryant Bulldogs (-7.5) -> Bryant Bulldogs at 0.572 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in Chengdu be 4°C on January 2? -> Yes at 0.522 ($5.00)
-- 2027-01-02 coin_flip: Celta Fortuna leading at halftime? -> Yes at 0.208 ($5.00)
+- 2027-01-02 coin_flip: Ethereum Up or Down - January 2, 6:30PM-6:45PM ET -> Up at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
