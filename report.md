@@ -1,16 +1,16 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2027-01-02 06:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2027-01-02 06:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
 | # | Strategy | Finished | Won | Per $1 | Profit | Days | Open | Verdict |
 |---|---|---|---|---|---|---|---|---|
-| 1 | temp_observed_low | 12 | 9/12 | +8.4% | +$5.05 | 4 | 5 | too early |
+| 1 | temp_observed_low | 13 | 9/13 | +0.1% | +$0.05 | 4 | 4 | too early |
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14912 | 7412/14912 | -3.3% | -$2424.81 | 58 | 364 | yardstick |
+| 5 | coin_flip | 14920 | 7414/14920 | -3.3% | -$2445.29 | 58 | 364 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2027-01-02 | -$4.19 |  |  | -$37.12 |
+| 2027-01-02 | -$9.19 |  |  | -$57.60 |
 | 2027-01-01 | +$5.38 |  |  | -$22.93 |
 | 2026-12-31 | +$3.53 |  |  | -$53.65 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
@@ -43,15 +43,15 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2027-01-02 temp_observed_low: Will the lowest temperature in Paris be 1°C on January 2? -> Yes at 0.754 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2027-01-02 coin_flip: Clippers vs. Wizards -> Wizards at 0.532 ($5.00)
+- 2027-01-02 coin_flip: Grand Canyon Antelopes vs. UC Davis Aggies: O/U 139.5 -> Under at 0.208 ($5.00)
 - 2027-01-02 temp_observed_low: Will the lowest temperature in London be 1°C on January 2? -> Yes at 0.604 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2027-01-02 coin_flip: Cosenza Calcio vs. Audace Cerignola: Draw at halftime? -> Yes at 0.442 ($5.00)
+- 2027-01-02 coin_flip: Girona FC vs. CE Sabadell FC: Draw at halftime? -> No at 0.572 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in London be 3°C on January 1? -> Yes at 0.492 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2027-01-02 coin_flip: Dogecoin Up or Down - January 2, 9:35PM-9:40PM ET -> Up at 0.512 ($5.00)
+- 2027-01-02 coin_flip: Vancouver Canucks vs. Utah: O/U 6.5 -> Under at 0.572 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in Chengdu be 4°C on January 2? -> Yes at 0.522 ($5.00)
-- 2027-01-02 coin_flip: Will the lowest temperature in Miami be between 56°F and 57°F on January 3? -> Yes at 0.432 ($5.00)
+- 2027-01-02 coin_flip: Spread: Sacramento State Hornets (-9.5) -> Sacramento State Hornets at 0.270 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 37 (37 with a problem).
+Runs in the last 24 hours: 36 (36 with a problem).
 Latest problem: 14 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 10 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
