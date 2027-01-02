@@ -31,18 +31,18 @@
   "coin_flip": {
    "active": true,
    "break_even_rate": 0.5106,
-   "days": 57,
+   "days": 58,
    "days_running": 58.0,
-   "open": 324,
-   "open_cost": 1615.67,
-   "p_luck": 0.9994706707674885,
-   "pnl": -2387.69,
-   "roi": -0.032371169428990716,
-   "settled": 14872,
-   "staked": 73759.82,
-   "trades": 15196,
+   "open": 326,
+   "open_cost": 1625.67,
+   "p_luck": 0.9994950783811019,
+   "pnl": -2398.37,
+   "roi": -0.03250266830387899,
+   "settled": 14878,
+   "staked": 73789.82,
+   "trades": 15204,
    "verdict": "yardstick",
-   "wins": 7395
+   "wins": 7397
   },
   "crypto_model": {
    "active": false,
@@ -270,19 +270,19 @@
   },
   "nothing_happens_week": {
    "active": false,
-   "break_even_rate": 0.7854,
-   "days": 21,
+   "break_even_rate": 0.7842,
+   "days": 22,
    "days_running": 31.0,
-   "open": 28,
-   "open_cost": 140.0,
-   "p_luck": 0.7469061591913152,
-   "pnl": -16.26,
-   "roi": -0.030683664150943396,
-   "settled": 106,
-   "staked": 530.0,
+   "open": 27,
+   "open_cost": 135.0,
+   "p_luck": 0.7193033699700689,
+   "pnl": -13.6,
+   "roi": -0.025414697196261684,
+   "settled": 107,
+   "staked": 535.0,
    "trades": 134,
    "verdict": "FAIL",
-   "wins": 81
+   "wins": 82
   },
   "price_gap": {
    "active": true,
@@ -366,19 +366,19 @@
   },
   "temp_observed_low": {
    "active": true,
-   "break_even_rate": 0.6967,
-   "days": 3,
+   "break_even_rate": 0.7116,
+   "days": 4,
    "days_running": 3.0,
-   "open": 5,
-   "open_cost": 25.0,
-   "p_luck": 0.3739236821632366,
-   "pnl": 9.25,
-   "roi": 0.18493621999999998,
-   "settled": 10,
-   "staked": 50.0,
+   "open": 4,
+   "open_cost": 20.0,
+   "p_luck": 0.34339586777434444,
+   "pnl": 10.05,
+   "roi": 0.1827752,
+   "settled": 11,
+   "staked": 55.0,
    "trades": 15,
    "verdict": "too early",
-   "wins": 8
+   "wins": 9
   },
   "weather_forecast": {
    "active": false,
@@ -397,6 +397,6 @@
    "wins": 858
   }
  },
- "updated": 1798846044,
+ "updated": 1798848458,
  "waiting_on_polymarket": 9
 }
