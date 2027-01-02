@@ -1,6 +1,6 @@
 # Polymarket strategy lab (pretend money)
 
-Updated 2027-01-02 02:07 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
+Updated 2027-01-02 02:47 UTC. Each pretend trade is $5, bought at the real asking price plus fees, held to the result. Pretend money is unlimited, so the dollar columns show the size of the test, not what a small real account would make; compare strategies by "Per $1".
 
 ## Scoreboard (finished trades only)
 
@@ -10,7 +10,7 @@ Updated 2027-01-02 02:07 UTC. Each pretend trade is $5, bought at the real askin
 | 2 | ladder_gap | 3 | 3/3 | +0.6% | +$0.11 | 3 | 0 | too early |
 | 3 | price_gap | 1 | 1/1 | +0.5% | +$0.08 | 1 | 0 | too early |
 | 4 | kalshi_check | 0 | - | - | +$0.00 | 0 | 0 | nothing to judge |
-| 5 | coin_flip | 14889 | 7403/14889 | -3.2% | -$2396.60 | 58 | 339 | yardstick |
+| 5 | coin_flip | 14890 | 7403/14890 | -3.3% | -$2401.60 | 58 | 346 | yardstick |
 
 What each one does:
 
@@ -27,7 +27,7 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 
 | Day | temp_observed_low | ladder_gap | price_gap | coin_flip |
 |---|---|---|---|---|
-| 2027-01-02 | -$4.19 |  |  | -$8.91 |
+| 2027-01-02 | -$4.19 |  |  | -$13.91 |
 | 2027-01-01 | +$5.38 |  |  | -$22.93 |
 | 2026-12-31 | +$3.53 |  |  | -$53.65 |
 | 2026-12-30 | +$0.34 |  |  | -$62.19 |
@@ -43,22 +43,22 @@ Strategies added from 30 Dec 2026 on (marked strict) must pass twice: first at l
 - 2027-01-01 temp_observed_low: Will the lowest temperature in London be 3°C on January 1? -> Yes at 0.492 ($5.00)
 - 2026-12-11 ladder_gap: No above 56,000 + every range above, BTC December 14 -> No 56,000 at 0.994 ($8.95)
 - 2026-11-11 price_gap: All Yes on: Japan GDP growth in Q3 2026 (QoQ Annualized)? at 0.995 ($15.92)
-- 2027-01-02 coin_flip: Tennessee Tech Golden Eagles vs. Furman Paladins: O/U 182.5 -> Under at 0.770 ($5.00)
+- 2027-01-02 coin_flip: Spread: Chattanooga Mocs (-9.5) -> The Citadel Bulldogs at 0.632 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in Chengdu be 4°C on January 2? -> Yes at 0.522 ($5.00)
 - 2026-12-07 ladder_gap: No above 64,000 + every range above, BTC December 10 -> No 64,000 at 0.994 ($4.97)
-- 2027-01-02 coin_flip: Dogecoin Up or Down - January 1, 11:00PM-11:05PM ET -> Up at 0.512 ($5.00)
+- 2027-01-02 coin_flip: Bitcoin Up or Down - January 2, 9:45PM-9:50PM ET -> Down at 0.522 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in Seoul (Incheon) be -8°C on January 2? -> Yes at 0.762 ($5.00)
 - 2026-12-03 ladder_gap: No above 68,000 + every range above, BTC December 5 -> No 68,000 at 0.994 ($4.97)
-- 2027-01-02 coin_flip: Solana Up or Down - January 2, 4:20AM-4:25AM ET -> Up at 0.512 ($5.00)
+- 2027-01-02 coin_flip: Cavaliers vs. Hornets: O/U 206.5 -> Over at 0.779 ($5.00)
 - 2027-01-01 temp_observed_low: Will the lowest temperature in Moscow be 0°C on January 1? -> Yes at 0.812 ($5.00)
-- 2027-01-02 coin_flip: Hyperliquid Up or Down - January 1, 10:35PM-10:40PM ET -> Down at 0.512 ($5.00)
+- 2027-01-02 coin_flip: XRP Up or Down - January 2, 7:00AM-7:05AM ET -> Up at 0.512 ($5.00)
 
 ## AI check (move_ai, move_ai_clean)
 
 Today: 0 checks, $0.00 of OpenAI credit (limit $1.00 a day). Since the start: 352 checks ($34.03 spent in all); on 209 the AI beat the price by 5c or more and 202 were bought (the rest found no seller at that price); 0 failed. The AI saw betting odds while searching on 96 of the 352 it answered. 3 checks from the first version (19 Nov) are left out here and in the AI strategies' results: a bug sent each of them another market's question.
-- All checked markets, 348 with a result: AI error 0.242, market price 0.181 (lower is better; always saying 50% scores 0.250); the AI was closer on 107.
+- All checked markets, 349 with a result: AI error 0.241, market price 0.180 (lower is better; always saying 50% scores 0.250); the AI was closer on 107.
 - Checks where it saw no betting odds, 255 with a result: AI error 0.234, market price 0.182 (lower is better; always saying 50% scores 0.250); the AI was closer on 78.
-4 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
+3 more checked markets are waiting for their result. A few dozen results say little; read this after 100 or more.
 
 ## Stopped strategies (results kept)
 
@@ -108,6 +108,6 @@ These failed their test (or could no longer pass it), so they make no new trades
 
 No near-gaps today.
 
-Runs in the last 24 hours: 36 (36 with a problem).
+Runs in the last 24 hours: 37 (37 with a problem).
 Latest problem: 14 position(s) ended more than 30 days ago and Polymarket has still not settled their market
 9 open position(s) ended more than 3 days ago, but Polymarket has not settled their markets yet (a result still being counted, or a postponed match). They are settled when it does.
